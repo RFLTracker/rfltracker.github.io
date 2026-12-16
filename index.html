@@ -132,7 +132,7 @@ button,input,select{font-family:inherit}
 .nav button:hover{background:#383940}
 .nav button.active{
  background:linear-gradient(100deg,#5865f2,#6659df);
- border:0;color:white;box-shadow:0 5px 18px #5865f244
+ border:0;color:white;box-shadow:none
 }
 .main{background:#303136}
 .topbar{
@@ -236,8 +236,8 @@ footer{padding:35px}
 .fixtures-strip{background:#171922;border:1px solid #292d3a;border-radius:12px;margin:18px 30px 0;padding:12px 16px;overflow:hidden}
 .fixtures-strip-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;font-size:11px;font-weight:800;letter-spacing:1.5px;color:#a9a4ff}
 .fixtures-strip-head span:last-child{color:#9296a8;font-size:10px}
-.fixtures-window{overflow:hidden;width:100%}
-.fixtures-track{display:flex;gap:12px;width:max-content;animation:fixturesMove 45s linear infinite}
+.fixtures-window{overflow:visible;width:100%}
+.fixtures-track{display:flex;gap:12px;width:max-content;animation:none;flex-wrap:wrap}
 .fixtures-track:hover{animation-play-state:paused}
 .fixture-card{min-width:230px;background:#202330;border:1px solid #303548;border-radius:9px;padding:10px 13px}
 .fixture-group{font-size:10px;color:#aaa5ff;font-weight:800;letter-spacing:1px;margin-bottom:7px}
@@ -254,7 +254,7 @@ footer{padding:35px}
 .sidebar{
  position:sticky;top:0;width:100%;height:auto;min-height:76px;
  padding:10px 4%;display:flex;align-items:center;gap:35px;
- z-index:30;background:#202126;border:0;border-bottom:1px solid #414249;
+ z-index:30;background:#303136;border:0;border-bottom:1px solid #414249;
 }
 .brand{height:48px;margin:0;padding:0;flex-shrink:0}
 .brand img{width:145px;max-height:42px}
@@ -267,7 +267,7 @@ footer{padding:35px}
 .nav button:hover{background:#383940;color:white}
 .nav button.active{
  background:#383940;color:white;border:0;
- box-shadow:inset 0 -2px #777cff;
+ box-shadow:none;
 }
 .sidebar-footer,.nav-label{display:none}
 .main{margin:0;width:100%;min-width:0}
@@ -281,14 +281,14 @@ footer{padding:35px}
  .brand img{width:115px;max-height:32px}
  .nav{
   display:flex;height:auto;justify-content:flex-start;
-  gap:5px;overflow-x:auto;scrollbar-width:none;padding-bottom:3px;
+  gap:5px;overflow-x:auto;scrollbar-width:none;padding-bottom:3px;scroll-behavior:auto;
  }
  .nav::-webkit-scrollbar{display:none}
  .nav button{
   flex:0 0 auto;width:auto;padding:10px 13px;
   font-size:12px;white-space:nowrap;
  }
- .nav button.active{border:0;border-bottom:2px solid #777cff}
+ .nav button.active{border:0;border-bottom:0}
  .main{margin:0;width:100%;padding-bottom:0}
  .topbar{height:60px;padding:0 13px}
 }
