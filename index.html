@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -6,7 +5,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#090d16">
 <title>RFL | Roblox Football League</title>
-
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 body{background:#090d16;color:#f4f6fb;font-family:Arial,sans-serif}
@@ -14,56 +12,63 @@ a{text-decoration:none;color:inherit}
 header{height:76px;background:#0e1420;border-bottom:1px solid #202a3a;display:flex;align-items:center;justify-content:space-between;padding:0 6%;position:sticky;top:0;z-index:10}
 .logo{font-size:27px;font-weight:900;letter-spacing:2px}
 .logo span{color:#6688ff}
-nav{display:flex;gap:27px}
-nav a{font-size:13px;color:#aab5c8;transition:.2s}
-nav a:hover{color:#fff}
-.hero{padding:35px 6% 45px}
-.banner{width:100%;height:390px;object-fit:cover;object-position:center;border-radius:12px;border:1px solid #26334a;display:block}
-.hero-info{padding:30px 5px 10px}
+nav{display:flex;gap:25px}
+nav a{font-size:13px;color:#aab5c8}
+nav a:hover{color:white}
+main{max-width:1350px;margin:auto}
+.hero{padding:35px 6% 25px}
+.banner{width:100%;height:350px;object-fit:cover;object-position:center;border-radius:12px;border:1px solid #26334a}
+.hero-info{padding:25px 5px}
 .tag{font-size:11px;color:#7895ff;letter-spacing:3px;font-weight:bold}
 h1{font-size:clamp(29px,5vw,49px);margin:13px 0}
 .hero-info p{color:#99a5ba;font-size:14px;line-height:1.7}
 .status{display:inline-block;margin-top:18px;background:#14243a;color:#8ba7ff;padding:9px 13px;border-radius:5px;font-size:11px;font-weight:bold}
-main{max-width:1350px;margin:auto}
-.section{padding:35px 6%}
-.section-title{display:flex;justify-content:space-between;align-items:center;margin-bottom:22px}
+.section{padding:30px 6%}
+.section-title{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px}
 .section-title h2{font-size:21px}
 .section-title span{font-size:11px;color:#71809a}
-.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}
-.card{background:#111a29;border:1px solid #253047;padding:24px;border-radius:9px;transition:.2s}
-.card:hover{border-color:#6385ff;transform:translateY(-3px)}
-.card .number{font-size:25px;font-weight:bold;color:#7895ff;margin-bottom:10px}
-.card h3{font-size:14px;margin-bottom:8px}
-.card p{font-size:12px;color:#8e9bb0;line-height:1.5}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.card,.player{background:#111a29;border:1px solid #253047;border-radius:9px;padding:18px}
+.card h3{font-size:15px;margin-bottom:8px}
+.card p{font-size:12px;color:#8e9bb0;line-height:1.6}
+.number{font-size:25px;font-weight:bold;color:#7895ff;margin-bottom:10px}
 .panel{background:#101827;border:1px solid #253047;border-radius:9px;overflow:hidden}
-.panel-head{padding:20px;border-bottom:1px solid #253047;display:flex;justify-content:space-between;align-items:center}
+.panel-head{padding:18px;border-bottom:1px solid #253047;display:flex;justify-content:space-between}
 .panel-head h3{font-size:15px}
 .panel-head span{font-size:11px;color:#8192ac}
-.empty{padding:40px 20px;text-align:center;color:#8190a8;font-size:13px;line-height:1.8}
-.empty strong{display:block;color:#dce4f2;font-size:15px;margin-bottom:8px}
-.quick-links{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
-.quick{padding:22px;background:#111a29;border:1px solid #253047;border-radius:8px}
-.quick h3{font-size:14px;margin-bottom:9px}
-.quick p{font-size:12px;color:#8e9bb0}
-footer{margin-top:40px;padding:35px 6%;border-top:1px solid #202a3a;text-align:center;color:#71809a;font-size:11px;line-height:2}
+.empty{padding:30px;text-align:center;color:#8190a8;font-size:13px;line-height:1.8}
+.club-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}
+.club{background:#111a29;border:1px solid #253047;border-radius:9px;padding:18px}
+.club h3{font-size:16px;margin-bottom:9px}
+.club p{font-size:12px;color:#9aa8bd;line-height:1.8}
+.club-count{font-size:11px;color:#7895ff;margin-top:12px}
+.search{width:100%;background:#111a29;border:1px solid #253047;border-radius:7px;padding:13px;color:white;margin-bottom:16px;outline:none}
+.search:focus{border-color:#6688ff}
+.player-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}
+.player{display:flex;gap:13px;align-items:center;min-width:0}
+.avatar{width:58px;height:58px;border-radius:8px;object-fit:cover;background:#202a3a;flex-shrink:0}
+.player-info{min-width:0}
+.player-info h3{font-size:14px;overflow-wrap:anywhere}
+.player-info p{font-size:11px;color:#8e9bb0;margin-top:5px;line-height:1.5}
+.stats{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.stat{background:#19253a;border-radius:5px;padding:6px 8px;font-size:10px;color:#aebddd}
+footer{margin-top:35px;padding:30px 6%;border-top:1px solid #202a3a;text-align:center;color:#71809a;font-size:11px;line-height:2}
 footer strong{color:#dce4f2}
 @media(max-width:700px){
-header{height:65px;padding:0 5%}
-.logo{font-size:23px}
-nav{gap:13px}
+header{height:65px;padding:0 4%}
+.logo{font-size:22px}
+nav{gap:11px}
 nav a{font-size:10px}
-.hero{padding:20px 4% 25px}
-.banner{height:210px}
-.section{padding:25px 4%}
-.cards{grid-template-columns:repeat(2,1fr);gap:10px}
-.card{padding:17px}
-.quick-links{grid-template-columns:1fr}
+.hero{padding:20px 4%}
+.banner{height:205px}
+.section{padding:24px 4%}
+.cards{grid-template-columns:repeat(2,1fr);gap:9px}
+.club-grid,.player-grid{grid-template-columns:1fr}
+.card{padding:14px}
 }
 </style>
 </head>
-
 <body>
-
 <header>
 <div class="logo">RFL<span>.</span></div>
 <nav>
@@ -75,125 +80,136 @@ nav a{font-size:10px}
 </header>
 
 <main>
-
 <section class="hero" id="home">
-<img class="banner"
-src="127%20Sem%20T%C3%ADtulo_20261214223241.jpg"
-alt="RFL Roblox Football League"
-onerror="this.style.display='none'">
-
+<img class="banner" src="127%20Sem%20T%C3%ADtulo_20261214223241.jpg" alt="RFL Roblox Football League">
 <div class="hero-info">
 <div class="tag">OFFICIAL WEBSITE</div>
 <h1>ROBLOX FOOTBALL LEAGUE</h1>
-<p>The home of Roblox football. Follow competitions,
-clubs, players and the latest results from RFL.</p>
+<p>The home of Roblox football. Follow competitions, clubs and players from RFL.</p>
 <div class="status">RFL — OFFICIAL LEAGUE</div>
 </div>
 </section>
 
 <section class="section" id="league">
-<div class="section-title">
-<h2>League Center</h2>
-<span>RFL DATABASE</span>
-</div>
-
+<div class="section-title"><h2>League Center</h2><span>LIVE DATABASE</span></div>
 <div class="cards">
-<div class="card">
-<div class="number">01</div>
-<h3>Standings</h3>
-<p>League table and club positions.</p>
-</div>
-<div class="card">
-<div class="number">02</div>
-<h3>Clubs</h3>
-<p>Explore the official RFL clubs.</p>
-</div>
-<div class="card">
-<div class="number">03</div>
-<h3>Players</h3>
-<p>Player profiles and statistics.</p>
-</div>
-<div class="card">
-<div class="number">04</div>
-<h3>Matches</h3>
-<p>Fixtures and match results.</p>
-</div>
+<div class="card"><div class="number" id="clubTotal">—</div><h3>Clubs</h3><p>Registered RFL clubs.</p></div>
+<div class="card"><div class="number" id="playerTotal">—</div><h3>Players</h3><p>Players in club squads.</p></div>
+<div class="card"><div class="number" id="goalTotal">—</div><h3>Goals</h3><p>Goals recorded in the database.</p></div>
+<div class="card"><div class="number" id="assistTotal">—</div><h3>Assists</h3><p>Assists recorded in the database.</p></div>
 </div>
 </section>
 
 <section class="section">
-<div class="section-title">
-<h2>League Standings</h2>
-<span>CLASSIFICATION</span>
-</div>
+<div class="section-title"><h2>League Standings</h2><span>CLASSIFICATION</span></div>
 <div class="panel">
-<div class="panel-head">
-<h3>RFL Table</h3>
-<span>OFFICIAL DATA</span>
-</div>
-<div class="empty">
-<strong>Classification coming soon</strong>
-The official league standings will appear here.
-</div>
+<div class="panel-head"><h3>RFL Table</h3><span>OFFICIAL DATA</span></div>
+<div class="empty" id="standings">Loading classification...</div>
 </div>
 </section>
 
 <section class="section" id="clubs">
-<div class="section-title">
-<h2>Clubs</h2>
-<span>CLUB DIRECTORY</span>
-</div>
-<div class="panel">
-<div class="empty">
-<strong>RFL Clubs</strong>
-Official club profiles will be added here.
-</div>
+<div class="section-title"><h2>Clubs</h2><span>CLUB DIRECTORY</span></div>
+<div class="club-grid" id="clubList">
+<div class="empty">Loading clubs...</div>
 </div>
 </section>
 
 <section class="section" id="players">
-<div class="section-title">
-<h2>Players</h2>
-<span>PLAYER DATABASE</span>
-</div>
-<div class="panel">
-<div class="empty">
-<strong>Player Statistics</strong>
-Goals, assists, appearances and player profiles will appear here.
-</div>
+<div class="section-title"><h2>Players</h2><span>PLAYER DATABASE</span></div>
+<input class="search" id="playerSearch" placeholder="Search player or club...">
+<div class="player-grid" id="playerList">
+<div class="empty">Loading players...</div>
 </div>
 </section>
-
-<section class="section">
-<div class="section-title">
-<h2>Competition Center</h2>
-<span>RFL</span>
-</div>
-<div class="quick-links">
-<div class="quick">
-<h3>Fixtures</h3>
-<p>Upcoming league matches.</p>
-</div>
-<div class="quick">
-<h3>Results</h3>
-<p>Official match results.</p>
-</div>
-<div class="quick">
-<h3>Statistics</h3>
-<p>League and player statistics.</p>
-</div>
-</div>
-</section>
-
 </main>
 
 <footer>
-<strong>RFL — ROBLOX FOOTBALL LEAGUE</strong>
-<br>
-Official League Website
-<br>
+<strong>RFL — ROBLOX FOOTBALL LEAGUE</strong><br>
+Official League Website<br>
 © RFL. All rights reserved.
 </footer>
 
+<script>
+async function carregarDados(){
+ const clubList=document.getElementById('clubList');
+ const playerList=document.getElementById('playerList');
+
+ try{
+  const resposta=await fetch('./public-data.json?v='+Date.now());
+  if(!resposta.ok) throw new Error('Could not load public-data.json');
+  const dados=await resposta.json();
+  const clubes=Object.values(dados.clubes||{});
+  const jogadores=Object.values(dados.jogadores||{});
+
+  document.getElementById('clubTotal').textContent=clubes.length;
+  document.getElementById('playerTotal').textContent=jogadores.length;
+
+  const gols=jogadores.reduce((s,p)=>s+Number(p.estatisticas?.goals||0),0);
+  const assistencias=jogadores.reduce((s,p)=>s+Number(p.estatisticas?.assists||0),0);
+  document.getElementById('goalTotal').textContent=gols;
+  document.getElementById('assistTotal').textContent=assistencias;
+
+  clubList.innerHTML=clubes.map(clube=>`
+   <article class="club">
+    <h3>${escapar(clube.nome)}</h3>
+    <p>Stadium: ${escapar(clube.estadio||'Not registered')}<br>
+    Manager: ${escapar(clube.manager?.displayName||clube.manager?.username||'Not registered')}</p>
+    <div class="club-count">${(clube.jogadores||[]).length} players</div>
+   </article>
+  `).join('');
+
+  const classificacao=clubes.filter(c=>c.classificacao);
+  document.getElementById('standings').innerHTML=classificacao.length
+   ? 'Classification data available.'
+   : '<strong>Classification not available yet</strong><br>The official standings will appear when the league data is registered.';
+
+  function mostrarJogadores(lista){
+   playerList.innerHTML=lista.length?lista.map(p=>`
+    <article class="player">
+     <img class="avatar" src="${urlFoto(p.foto)}" alt=""
+      onerror="this.style.display='none'">
+     <div class="player-info">
+      <h3>${escapar(p.displayName||p.username||'Player')}</h3>
+      <p>@${escapar(p.username||'')}<br>${escapar(p.clube||'')} · ${escapar(p.posicao||'Position not set')}</p>
+      <div class="stats">
+       <span class="stat">Goals: ${Number(p.estatisticas?.goals||0)}</span>
+       <span class="stat">Assists: ${Number(p.estatisticas?.assists||0)}</span>
+       <span class="stat">Matches: ${Number(p.estatisticas?.matches||0)}</span>
+      </div>
+     </div>
+    </article>
+   `).join(''):'<div class="empty">No players found.</div>';
+  }
+
+  mostrarJogadores(jogadores);
+  document.getElementById('playerSearch').addEventListener('input',e=>{
+   const termo=e.target.value.toLowerCase();
+   mostrarJogadores(jogadores.filter(p=>
+    (p.displayName||'').toLowerCase().includes(termo)||
+    (p.username||'').toLowerCase().includes(termo)||
+    (p.clube||'').toLowerCase().includes(termo)
+   ));
+  });
+
+ }catch(erro){
+  clubList.innerHTML='<div class="empty">Could not load club data.</div>';
+  playerList.innerHTML='<div class="empty">Could not load player data.</div>';
+  document.getElementById('standings').textContent='Could not load classification.';
+  console.error(erro);
+ }
+}
+
+function escapar(valor){
+ return String(valor??'').replace(/[&<>"']/g,c=>({
+  '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'
+ }[c]));
+}
+function urlFoto(valor){
+ const url=String(valor||'');
+ return /^https:\/\/[^"'<> ]+$/i.test(url)?escapar(url):'';
+}
+carregarDados();
+</script>
 </body>
 </html>
