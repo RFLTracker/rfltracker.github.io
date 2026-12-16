@@ -382,15 +382,22 @@ const avatar=p=>/^https:\/\/[^"'<> ]+$/i.test(p?.foto||'')?esc(p.foto):'';
 const playerName=p=>p.displayName||p.username||'Jogador';
 
 function go(page){
+ const target=$(page);
+ if(!target)return;
  document.querySelectorAll('.page').forEach(x=>x.classList.remove('active'));
- $(page).classList.add('active');
+ target.classList.add('active');
  document.querySelectorAll('[data-page]').forEach(b=>b.classList.toggle('active',b.dataset.page===page));
  const names={dashboard:'Dashboard',clubs:'Clubes',players:'Jogadores',rankings:'Rankings',standings:'Classificação',detail:'Perfil'};
  $('pageName').textContent=names[page]||'RFL';
  $('searchResults').style.display='none';
  window.scrollTo(0,0);
 }
-document.querySelectorAll('[data-page]').forEach(b=>b.onclick=()=>go(b.dataset.page));
+document.addEventListener('click',e=>{
+ const b=e.target.closest('button[data-page]');
+ if(!b)return;
+ e.preventDefault();
+ go(b.dataset.page);
+});
 
 function playerCard(p){
  return `<article class="player-card" data-player="${esc(p.robloxId)}">
