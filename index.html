@@ -292,6 +292,50 @@ footer{padding:35px}
  .main{margin:0;width:100%;padding-bottom:0}
  .topbar{height:60px;padding:0 13px}
 }
+
+/* FIXTURES RFL - faixa manual */
+.fixtures-strip{
+ background:#303136!important;
+ border:1px solid #414249!important;
+ border-radius:10px;
+ margin:10px 30px 0;
+ padding:9px 12px;
+ overflow:hidden;
+}
+.fixtures-strip-head{color:#f1f1f3!important}
+.fixtures-strip-head span:last-child{color:#c5c6ce!important}
+.fixtures-window{
+ overflow-x:auto!important;
+ overflow-y:hidden!important;
+ width:100%;
+ touch-action:pan-x;
+ -webkit-overflow-scrolling:touch;
+ scrollbar-width:none;
+}
+.fixtures-window::-webkit-scrollbar{display:none}
+.fixtures-track{
+ display:flex!important;
+ gap:10px;
+ width:max-content;
+ flex-wrap:nowrap!important;
+ animation:none!important;
+ transform:none!important;
+}
+.fixture-card{
+ flex:0 0 230px;
+ min-width:230px;
+ background:#292a30!important;
+ border:1px solid #414249!important;
+ border-radius:9px;
+}
+.fixture-group{color:#d5d6dc!important}
+.fixture-teams{color:#f5f5f7!important}
+.fixture-teams span{color:#c5c6ce!important}
+.fixture-date{color:#c5c6ce!important}
+@media(max-width:700px){
+ .fixtures-strip{margin:10px 10px 0}
+}
+
 </style>
 </head>
 <body>
@@ -413,6 +457,8 @@ const playerName=p=>p.displayName||p.username||'Jogador';
 function go(page){
  const target=$(page);
  if(!target)return;
+ const fixturesStrip=document.querySelector('.fixtures-strip');
+ if(fixturesStrip)fixturesStrip.style.display=page==='dashboard'?'block':'none';
  document.querySelectorAll('.page').forEach(x=>x.classList.remove('active'));
  target.classList.add('active');
  document.querySelectorAll('[data-page]').forEach(b=>b.classList.toggle('active',b.dataset.page===page));
@@ -529,7 +575,7 @@ function renderFixtures(fixtures){
   <div class="fixture-teams">${esc(f.casa||'Clube')} <span>×</span> ${esc(f.fora||'Clube')}</div>
   <div class="fixture-date">${esc(f.data||'Data a definir')} · ${esc(f.horario||'Horário a definir')}</div>
  </article>`).join('');
- track.innerHTML=cards+cards;
+ track.innerHTML=cards;
  if(jogos.length===1)track.style.animation='none';
 }
 
