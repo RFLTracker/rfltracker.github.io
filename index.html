@@ -248,34 +248,63 @@ footer{padding:35px}
 @keyframes fixturesMove{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 @media(prefers-reduced-motion:reduce){.fixtures-track{animation:none}}
 
+
+/* NAVEGACAO SUPERIOR RFL */
+.app{display:block;min-height:100vh}
+.sidebar{
+ position:sticky;top:0;width:100%;height:auto;min-height:76px;
+ padding:10px 4%;display:flex;align-items:center;gap:35px;
+ z-index:30;background:#202126;border:0;border-bottom:1px solid #414249;
+}
+.brand{height:48px;margin:0;padding:0;flex-shrink:0}
+.brand img{width:145px;max-height:42px}
+.nav{display:flex;align-items:center;gap:7px;min-width:0}
+.nav button{
+ width:auto;white-space:nowrap;margin:0;padding:12px 16px;
+ border:0;border-radius:8px;background:transparent;
+ color:#b8bac5;font-size:13px;font-weight:700;
+}
+.nav button:hover{background:#383940;color:white}
+.nav button.active{
+ background:#383940;color:white;border:0;
+ box-shadow:inset 0 -2px #777cff;
+}
+.sidebar-footer,.nav-label{display:none}
+.main{margin:0;width:100%;min-width:0}
+.topbar{position:relative}
+@media(max-width:650px){
+ .sidebar{
+  position:sticky;top:0;width:100%;height:auto;min-height:unset;
+  padding:9px 10px;display:block;overflow:hidden;
+ }
+ .brand{display:flex;height:37px;margin:0 0 7px 5px}
+ .brand img{width:115px;max-height:32px}
+ .nav{
+  display:flex;height:auto;justify-content:flex-start;
+  gap:5px;overflow-x:auto;scrollbar-width:none;padding-bottom:3px;
+ }
+ .nav::-webkit-scrollbar{display:none}
+ .nav button{
+  flex:0 0 auto;width:auto;padding:10px 13px;
+  font-size:12px;white-space:nowrap;
+ }
+ .nav button.active{border:0;border-bottom:2px solid #777cff}
+ .main{margin:0;width:100%;padding-bottom:0}
+ .topbar{height:60px;padding:0 13px}
+}
 </style>
 </head>
 <body>
 <div class="app">
 <aside class="sidebar">
 <div class="brand"><img src="sofascore-logo.png" alt="RFL"></div>
-<div class="nav-label">MENU PRINCIPAL</div>
 <nav class="nav">
-<button class="active" data-page="dashboard"><span class="nav-icon">⌂</span>Início</button>
-
-<details class="nav-group" open>
-<summary>♧ Equipes</summary>
-<div class="nav-submenu">
-<button data-page="clubs">Todas as equipes</button>
+<button class="active" data-page="dashboard">Início</button>
+<button data-page="clubs">Equipes</button>
 <button data-page="standings">Classificação</button>
-</div>
-</details>
-
-<details class="nav-group" open>
-<summary>♙ Jogadores</summary>
-<div class="nav-submenu">
-<button data-page="players">Todos os jogadores</button>
-</div>
-</details>
-
-<button data-page="rankings"><span class="nav-icon">♜</span>Rankings</button>
+<button data-page="players">Jogadores</button>
+<button data-page="rankings">Rankings</button>
 </nav>
-<div class="sidebar-footer">RFL TRACKER · DATABASE</div>
 </aside>
 
 <div class="main">
