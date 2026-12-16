@@ -110,6 +110,128 @@ footer{text-align:center;color:var(--muted);font-size:10px;padding:30px}
 .two-columns{grid-template-columns:1fr}
 .heading h2{font-size:19px}
 }
+
+/* ===== NOVO VISUAL RFL TRACKER ===== */
+:root{
+ --bg:#303136;
+ --side:#202126;
+ --panel:#292a30;
+ --border:#414249;
+ --text:#f1f1f3;
+ --muted:#a0a1aa;
+ --blue:#5865f2;
+ --hover:#383940;
+ --purple:#777cff;
+}
+body{background:var(--bg);color:var(--text);font-family:Arial,sans-serif}
+button,input,select{font-family:inherit}
+.sidebar{background:#202126;border-color:#393a41}
+.brand{margin-bottom:18px}
+.brand img{width:170px}
+.nav button{border-radius:9px;padding:13px;margin:4px 0;font-weight:600;transition:.2s}
+.nav button:hover{background:#383940}
+.nav button.active{
+ background:linear-gradient(100deg,#5865f2,#6659df);
+ border:0;color:white;box-shadow:0 5px 18px #5865f244
+}
+.main{background:#303136}
+.topbar{
+ background:#202126;border-color:#393a41;
+ height:76px;padding:0 24px;gap:16px
+}
+.page-name{font-size:18px}
+.global-search input{
+ background:#303136;border:1px solid #414249;
+ border-radius:30px;padding:14px 18px;font-size:14px
+}
+.global-search input:focus{border-color:#777cff}
+.content{max-width:1500px;padding:28px}
+.heading{margin-bottom:24px}
+.heading h2{font-size:24px;letter-spacing:-.5px}
+.heading p{font-size:13px}
+.panel,.stat-card,.club-card,.player-card{
+ background:linear-gradient(145deg,#2c2d33,#28292f);
+ border:1px solid #414249;border-radius:16px;
+ box-shadow:0 5px 15px #00000012
+}
+.panel-title{padding:18px 20px}
+.panel-title h3{font-size:15px}
+.stat-card{padding:20px;min-height:115px}
+.stat-card span{letter-spacing:1px;font-weight:700}
+.stat-card strong{font-size:30px}
+.club-grid{gap:16px}
+.club-card{padding:20px;transition:transform .2s,border-color .2s}
+.club-card:hover,.player-card:hover{
+ transform:translateY(-2px);border-color:#777cff
+}
+.club-card h3{font-size:17px}
+.club-card .count{font-weight:700;color:#a6adff}
+.player-list{gap:12px}
+.player-card{padding:15px;border-radius:13px}
+.avatar{width:55px;height:55px;border-radius:50%}
+.player-number{background:#393b59;border-radius:8px;padding:8px 10px}
+.toolbar input,.toolbar select{
+ border-radius:25px;padding:13px 17px;background:#292a30
+}
+.back{border-radius:10px;padding:11px 17px;background:#292a30}
+.badge{border-radius:20px;padding:7px 11px}
+.detail-stat{border-radius:12px;background:#202126}
+.search-results{border-radius:14px;background:#24252b}
+.search-results button{padding:14px}
+.search-results button:hover{background:#383940}
+table th{letter-spacing:.7px}
+table td{padding:16px 13px}
+tbody tr:hover{background:#383940}
+footer{padding:35px}
+@media(max-width:950px){
+ .content{padding:22px}
+ .club-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:650px){
+ .sidebar{
+  height:66px;background:#202126;
+  border-top:1px solid #414249
+ }
+ .topbar{height:65px;padding:0 14px}
+ .content{padding:20px 14px 25px}
+ .heading h2{font-size:21px}
+ .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .stat-card{border-radius:13px;min-height:105px}
+ .stat-card strong{font-size:25px}
+ .club-grid,.player-list{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .club-card{padding:14px}
+ .club-card h3{font-size:14px}
+ .player-card{gap:9px;padding:10px}
+ .avatar{width:42px;height:42px}
+ .player-info strong{font-size:12px}
+ .player-number{font-size:11px;padding:6px}
+ .detail-stats{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:390px){
+ .club-grid,.player-list{grid-template-columns:1fr}
+}
+
+
+/* MENU EXPANSIVEL RFL */
+.nav-group{margin:5px 0;border-radius:9px;overflow:hidden}
+.nav-group summary{
+  list-style:none;cursor:pointer;padding:13px 12px;
+  color:#c7c8d0;font-size:14px;font-weight:700;
+  border-radius:9px;transition:.2s
+}
+.nav-group summary::-webkit-details-marker{display:none}
+.nav-group summary:hover{background:#383940;color:white}
+.nav-group summary::after{content:"⌄";float:right;color:#999}
+.nav-group[open] summary::after{content:"⌃"}
+.nav-submenu{padding:2px 0 5px 12px}
+.nav-submenu button{
+  width:100%;text-align:left;border:0;background:transparent;
+  color:#aeb0bb;padding:10px 12px;border-radius:7px;
+  font-size:13px;cursor:pointer
+}
+.nav-submenu button:hover{background:#383940;color:white}
+.nav-submenu button.active{background:#383940;color:#fff}
+
 </style>
 </head>
 <body>
@@ -118,9 +240,23 @@ footer{text-align:center;color:var(--muted);font-size:10px;padding:30px}
 <div class="brand"><img src="rfl-sofascore-logo.png" alt="RFL"></div>
 <div class="nav-label">MENU PRINCIPAL</div>
 <nav class="nav">
-<button class="active" data-page="dashboard"><span class="nav-icon">⌂</span>Dashboard</button>
-<button data-page="clubs"><span class="nav-icon">♧</span>Clubes</button>
-<button data-page="players"><span class="nav-icon">♙</span>Jogadores</button>
+<button class="active" data-page="dashboard"><span class="nav-icon">⌂</span>Início</button>
+
+<details class="nav-group" open>
+<summary>♧ Equipes</summary>
+<div class="nav-submenu">
+<button data-page="clubs">Todas as equipes</button>
+<button data-page="standings">Classificação</button>
+</div>
+</details>
+
+<details class="nav-group" open>
+<summary>♙ Jogadores</summary>
+<div class="nav-submenu">
+<button data-page="players">Todos os jogadores</button>
+</div>
+</details>
+
 <button data-page="rankings"><span class="nav-icon">♜</span>Rankings</button>
 </nav>
 <div class="sidebar-footer">RFL TRACKER · DATABASE</div>
@@ -176,6 +312,20 @@ footer{text-align:center;color:var(--muted);font-size:10px;padding:30px}
 <div class="player-list" id="playerGrid"></div>
 </section>
 
+
+<section class="page" id="standings">
+  <div class="heading">
+    <div><h2>Classificação</h2><p>Tabela oficial da RFL</p></div>
+    <span class="badge">TEMPORADA</span>
+  </div>
+  <div class="panel">
+    <div class="panel-title"><h3>Classificação dos clubes</h3></div>
+    <div class="panel-body" style="padding:24px;text-align:center;color:var(--muted)">
+      <h3>Classificação indisponível</h3>
+      <p>Nenhuma pontuação foi cadastrada até o momento.</p>
+    </div>
+  </div>
+</section>
 <section class="page" id="rankings">
 <div class="heading"><div><h2>Rankings</h2><p>Estatísticas individuais da liga</p></div></div>
 <div class="toolbar"><select id="rankingType">
@@ -207,7 +357,7 @@ function go(page){
  document.querySelectorAll('.page').forEach(x=>x.classList.remove('active'));
  $(page).classList.add('active');
  document.querySelectorAll('[data-page]').forEach(b=>b.classList.toggle('active',b.dataset.page===page));
- const names={dashboard:'Dashboard',clubs:'Clubes',players:'Jogadores',rankings:'Rankings',detail:'Perfil'};
+ const names={dashboard:'Dashboard',clubs:'Clubes',players:'Jogadores',rankings:'Rankings',standings:'Classificação',detail:'Perfil'};
  $('pageName').textContent=names[page]||'RFL';
  $('searchResults').style.display='none';
  window.scrollTo(0,0);
