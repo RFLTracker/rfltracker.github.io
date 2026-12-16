@@ -1,0 +1,233 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10131b">
+  <meta name="description" content="RFL Roblox Football League - Official Website">
+  <title>RFL | Roblox Football League</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #10131b;
+      color: #fff;
+      font-family: Arial, sans-serif;
+    }
+
+    header {
+      height: 75px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 7%;
+      background: #151923;
+      border-bottom: 1px solid #272d3a;
+    }
+
+    .logo {
+      font-size: 23px;
+      font-weight: 900;
+      letter-spacing: 2px;
+    }
+
+    .logo span {
+      color: #627cff;
+    }
+
+    nav {
+      display: flex;
+      gap: 25px;
+    }
+
+    nav a {
+      color: #aab2c5;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    nav a:hover {
+      color: white;
+    }
+
+    .hero {
+      padding: 100px 7%;
+      background: linear-gradient(110deg, #171e32, #10131b);
+      border-bottom: 1px solid #272d3a;
+    }
+
+    .tag {
+      color: #8295ff;
+      font-size: 12px;
+      font-weight: bold;
+      letter-spacing: 3px;
+    }
+
+    h1 {
+      font-size: clamp(35px, 6vw, 65px);
+      margin: 20px 0;
+      max-width: 750px;
+      line-height: 1.1;
+    }
+
+    .hero p {
+      color: #aab2c5;
+      max-width: 500px;
+      line-height: 1.7;
+    }
+
+    .button {
+      display: inline-block;
+      margin-top: 30px;
+      padding: 14px 24px;
+      background: #627cff;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: bold;
+      font-size: 13px;
+    }
+
+    .section {
+      padding: 55px 7%;
+    }
+
+    .section h2 {
+      font-size: 25px;
+      margin-bottom: 25px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 15px;
+    }
+
+    .card {
+      background: #191e29;
+      border: 1px solid #292f3e;
+      padding: 25px;
+      border-radius: 8px;
+      transition: .2s;
+    }
+
+    .card:hover {
+      border-color: #627cff;
+      transform: translateY(-3px);
+    }
+
+    .card h3 {
+      font-size: 16px;
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      color: #929bad;
+      font-size: 13px;
+    }
+
+    footer {
+      padding: 30px 7%;
+      border-top: 1px solid #272d3a;
+      color: #7f899c;
+      font-size: 12px;
+      text-align: center;
+    }
+
+    @media (max-width: 700px) {
+      header {
+        padding: 0 5%;
+      }
+
+      nav {
+        gap: 12px;
+      }
+
+      nav a {
+        font-size: 11px;
+      }
+
+      .hero {
+        padding: 75px 6%;
+      }
+
+      .section {
+        padding: 40px 6%;
+      }
+
+      .cards {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">RFL<span>.</span></div>
+
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#league">League</a>
+      <a href="#clubs">Clubs</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="tag">OFFICIAL LEAGUE WEBSITE</div>
+
+      <h1>ROBLOX<br>FOOTBALL LEAGUE</h1>
+
+      <p>
+        Welcome to RFL. Follow clubs, players,
+        competitions and everything happening
+        in the world of Roblox football.
+      </p>
+
+      <a href="#league" class="button">EXPLORE RFL</a>
+    </section>
+
+    <section class="section" id="league">
+      <h2>League Center</h2>
+
+      <div class="cards">
+        <div class="card">
+          <h3>Standings</h3>
+          <p>League classification and points.</p>
+        </div>
+
+        <div class="card" id="clubs">
+          <h3>Clubs</h3>
+          <p>Discover all RFL clubs.</p>
+        </div>
+
+        <div class="card">
+          <h3>Players</h3>
+          <p>Player profiles and statistics.</p>
+        </div>
+
+        <div class="card">
+          <h3>Matches</h3>
+          <p>Fixtures and match results.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    RFL — ROBLOX FOOTBALL LEAGUE
+    <br><br>
+    All rights reserved.
+  </footer>
+
+</body>
+  </html>
+  
