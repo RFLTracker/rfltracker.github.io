@@ -1891,5 +1891,64 @@
       },
       "clube": "Sérvia"
     }
-  }
+  },
+  "fixtures": [
+    {
+      "grupo": "A",
+      "casa": "França",
+      "fora": "Suécia",
+      "data": "18/12",
+      "horario": "16:00"
+    },
+    {
+      "grupo": "A",
+      "casa": "Hungria",
+      "fora": "Portugal",
+      "data": "18/12",
+      "horario": "19:00"
+    },
+    {
+      "grupo": "B",
+      "casa": "Croácia",
+      "fora": "Suíça",
+      "data": "19/12",
+      "horario": "17:00"
+    },
+    {
+      "grupo": "B",
+      "casa": "Sérvia",
+      "fora": "Espanha",
+      "data": "19/12",
+      "horario": "20:00"
+    },
+    {
+      "grupo": "C",
+      "casa": "Alemanha",
+      "fora": "Noruega",
+      "data": "20/12",
+      "horario": "15:00"
+    },
+    {
+      "grupo": "C",
+      "casa": "Romênia",
+      "fora": "Inglaterra",
+      "data": "20/12",
+      "horario": "19:30"
+    },
+    {
+      "grupo": "D",
+      "casa": "Dinamarca",
+      "fora": "Itália",
+      "data": "22/12",
+      "horario": "17:00"
+    },
+    {
+      "grupo": "D",
+      "casa": "Holanda",
+      "fora": "Turquia",
+      "data": "22/12",
+      "horario": "19:40"
+    }
+  ],
+  "fixturesAtualizadoEm": "2026-12-16T22:58:38.109Z"
 }

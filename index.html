@@ -232,6 +232,22 @@ footer{padding:35px}
 .nav-submenu button:hover{background:#383940;color:white}
 .nav-submenu button.active{background:#383940;color:#fff}
 
+
+.fixtures-strip{background:#171922;border:1px solid #292d3a;border-radius:12px;margin:18px 30px 0;padding:12px 16px;overflow:hidden}
+.fixtures-strip-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;font-size:11px;font-weight:800;letter-spacing:1.5px;color:#a9a4ff}
+.fixtures-strip-head span:last-child{color:#9296a8;font-size:10px}
+.fixtures-window{overflow:hidden;width:100%}
+.fixtures-track{display:flex;gap:12px;width:max-content;animation:fixturesMove 45s linear infinite}
+.fixtures-track:hover{animation-play-state:paused}
+.fixture-card{min-width:230px;background:#202330;border:1px solid #303548;border-radius:9px;padding:10px 13px}
+.fixture-group{font-size:10px;color:#aaa5ff;font-weight:800;letter-spacing:1px;margin-bottom:7px}
+.fixture-teams{font-size:13px;font-weight:750;color:#f0f1f7;white-space:nowrap}
+.fixture-teams span{color:#999db0;margin:0 5px}
+.fixture-date{font-size:11px;color:#a4a8b8;margin-top:7px}
+.fixture-empty{font-size:12px;color:#a4a8b8;padding:10px}
+@keyframes fixturesMove{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.fixtures-track{animation:none}}
+
 </style>
 </head>
 <body>
@@ -270,6 +286,18 @@ footer{padding:35px}
 <div class="search-results" id="searchResults"></div>
 </div>
 </header>
+
+<section class="fixtures-strip" aria-label="Próximas partidas">
+  <div class="fixtures-strip-head">
+    <span>FIXTURES</span>
+    <span id="fixturesCount">0 PARTIDAS</span>
+  </div>
+  <div class="fixtures-window">
+    <div class="fixtures-track" id="fixturesTrack">
+      <div class="fixture-empty">Carregando partidas...</div>
+    </div>
+  </div>
+</section>
 
 <main class="content">
 <section class="page active" id="dashboard">
@@ -448,11 +476,33 @@ $('positionFilter').addEventListener('change',renderPlayers);
 $('clubFilter').addEventListener('change',renderPlayers);
 $('rankingType').addEventListener('change',renderRanking);
 
+
+function renderFixtures(fixtures){
+ const track=$('fixturesTrack');
+ const count=$('fixturesCount');
+ if(!track||!count)return;
+ const jogos=Array.isArray(fixtures)?fixtures:[];
+ count.textContent=jogos.length+' PARTIDAS';
+ if(!jogos.length){
+  track.innerHTML='<div class="fixture-empty">Nenhuma partida disponível.</div>';
+  track.style.animation='none';
+  return;
+ }
+ const cards=jogos.map(f=>`<article class="fixture-card">
+  <div class="fixture-group">GROUP ${esc(f.grupo||'-')}</div>
+  <div class="fixture-teams">${esc(f.casa||'Clube')} <span>×</span> ${esc(f.fora||'Clube')}</div>
+  <div class="fixture-date">${esc(f.data||'Data a definir')} · ${esc(f.horario||'Horário a definir')}</div>
+ </article>`).join('');
+ track.innerHTML=cards+cards;
+ if(jogos.length===1)track.style.animation='none';
+}
+
 async function init(){
  try{
  const r=await fetch('./public-data.json?v='+Date.now());
  if(!r.ok)throw Error('Arquivo public-data.json não encontrado');
  const d=await r.json();
+ renderFixtures(d.fixtures||[]);
  DB.clubs=Object.values(d.clubes||{});
  DB.players=Object.values(d.jogadores||{});
  $('totalClubs').textContent=DB.clubs.length;
