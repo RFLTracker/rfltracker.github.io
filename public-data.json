@@ -1,10 +1,11 @@
 {
-  "atualizadoEm": "2026-12-16T19:03:59.152Z",
+  "atualizadoEm": "2026-12-17T12:30:51.522Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
       "local": "",
       "estadio": "",
+      "jogos": [],
       "manager": {
         "username": "renaneslei",
         "displayName": "jjcatata",
@@ -170,6 +171,7 @@
       "nome": "Suécia",
       "local": "",
       "estadio": "Strawberry Arena",
+      "jogos": [],
       "manager": {
         "username": "rvvgall",
         "displayName": "rvvgall",
@@ -243,6 +245,23 @@
             "matches": 0
           },
           "clube": "Suécia"
+        },
+        {
+          "robloxId": "10154745263",
+          "username": "jazordss",
+          "displayName": "jazords",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-389DECF140C6B3EB850A5A9108BD8683-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "cm",
+          "funcao": "Titular",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "clube": "Suécia"
         }
       ]
     },
@@ -250,6 +269,7 @@
       "nome": "Holanda",
       "local": "",
       "estadio": "",
+      "jogos": [],
       "manager": {
         "username": "roblox_user_7405446031",
         "displayName": "sahurnelas",
@@ -289,6 +309,40 @@
             "matches": 0
           },
           "clube": "Holanda"
+        },
+        {
+          "robloxId": "11815556311",
+          "username": "jpipua7",
+          "displayName": "VVKNSJP",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-E275B6B47D2A2B58D7F20C7FC66CE2F3-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "st",
+          "funcao": "Titular",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "clube": "Holanda"
+        },
+        {
+          "robloxId": "6088735538",
+          "username": "jvzkkjjj",
+          "displayName": "Jotavezx",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-5642E01B788C684B1F176585C484E6A3-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "cb",
+          "funcao": "Titular",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "clube": "Holanda"
         }
       ]
     },
@@ -296,6 +350,7 @@
       "nome": "Alemanha",
       "local": "",
       "estadio": "",
+      "jogos": [],
       "manager": {
         "username": "creigh_tps1",
         "displayName": "InfectedByPato",
@@ -410,6 +465,7 @@
       "nome": "Turquia",
       "local": "",
       "estadio": "",
+      "jogos": [],
       "manager": {
         "username": "mps_topdemais",
         "displayName": "snowwwxz",
@@ -541,6 +597,7 @@
       "nome": "Inglaterra",
       "local": "",
       "estadio": "Wembley Stadium",
+      "jogos": [],
       "manager": {
         "username": "jottatcs4",
         "displayName": "jotta",
@@ -638,6 +695,7 @@
       "nome": "Dinamarca",
       "local": "",
       "estadio": "Parken Stadium",
+      "jogos": [],
       "manager": {
         "username": "ANTHONY2002C",
         "displayName": "mcotti",
@@ -660,6 +718,40 @@
             "matches": 0
           },
           "clube": "Dinamarca"
+        },
+        {
+          "robloxId": "12205496085",
+          "username": "m3nezez_tcs",
+          "displayName": "m3nezez_tcs",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-7909B631C0345A5283AF358A2F328DF8-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "goleiro",
+          "funcao": "Titular",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "clube": "Dinamarca"
+        },
+        {
+          "robloxId": "5051610562",
+          "username": "Joao_88715",
+          "displayName": "Joao_88715",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-64061DC3C582DC015EB84B8E7EDAB379-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "zagueiro",
+          "funcao": "Titular",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "clube": "Dinamarca"
         }
       ]
     },
@@ -667,6 +759,7 @@
       "nome": "Suiça",
       "local": "",
       "estadio": "",
+      "jogos": [],
       "manager": {
         "username": "Raeder2537",
         "displayName": "Btu",
@@ -791,6 +884,23 @@
             "matches": 0
           },
           "clube": "Suiça"
+        },
+        {
+          "robloxId": "3014421036",
+          "username": "SPROUT944",
+          "displayName": "Cardoso",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-1E0AA8A4FFF6B0721B801C45E373CCD6-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "seila",
+          "funcao": "Titular",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "clube": "Suiça"
         }
       ]
     },
@@ -798,17 +908,37 @@
       "nome": "Portugal",
       "local": "",
       "estadio": "",
+      "jogos": [],
       "manager": {
         "username": "rip_shidou321",
         "displayName": "ArthurGostoso",
         "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-1757D94E4BBC0C0BFDA809CB399E1F36-Png/150/150/AvatarHeadshot/Png/noFilter"
       },
-      "jogadores": []
+      "jogadores": [
+        {
+          "robloxId": "1602328988",
+          "username": "capeloo354",
+          "displayName": "Capelaa",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-7C8C2BAD6D3168144074B67532B8E663-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "mc",
+          "funcao": "Titular",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "clube": "Portugal"
+        }
+      ]
     },
     "espanha": {
       "nome": "Espanha",
       "local": "",
       "estadio": "",
+      "jogos": [],
       "manager": {
         "username": "noobao589",
         "displayName": "Kzin",
@@ -872,6 +1002,7 @@
       "nome": "França",
       "local": "",
       "estadio": "",
+      "jogos": [],
       "manager": {
         "username": "kaique566700",
         "displayName": "Enaljack",
@@ -935,6 +1066,7 @@
       "nome": "Noruega",
       "local": "",
       "estadio": "Ullevaal Stadion",
+      "jogos": [],
       "manager": {
         "username": "Yukiymiupia",
         "displayName": "Yukiymiupia",
@@ -946,6 +1078,7 @@
       "nome": "Hungria",
       "local": "",
       "estadio": "",
+      "jogos": [],
       "manager": {
         "username": "Ronaldinhogaucho5825",
         "displayName": "Genius",
@@ -957,17 +1090,37 @@
       "nome": "Croácia",
       "local": "",
       "estadio": "Stadion Maksimir",
+      "jogos": [],
       "manager": {
         "username": "Gab26rielAlves",
         "displayName": "Duck",
         "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-007C033CAD7B2BA5A12D11BC15647ADD-Png/150/150/AvatarHeadshot/Png/noFilter"
       },
-      "jogadores": []
+      "jogadores": [
+        {
+          "robloxId": "212265504",
+          "username": "SuperGabrielPvp",
+          "displayName": "Blade",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-A6963B8D8A76B9059DD0D3F1047A1C29-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "st",
+          "funcao": "Titular",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "clube": "Croácia"
+        }
+      ]
     },
     "romnia": {
       "nome": "Romênia",
       "local": "",
       "estadio": "",
+      "jogos": [],
       "manager": {
         "username": "aairaan",
         "displayName": "Cruel",
@@ -997,6 +1150,7 @@
       "nome": "Sérvia",
       "local": "",
       "estadio": "",
+      "jogos": [],
       "manager": {
         "username": "mpzin_tcs777",
         "displayName": "Flowxx",
@@ -1036,11 +1190,62 @@
             "matches": 0
           },
           "clube": "Sérvia"
+        },
+        {
+          "robloxId": "12190808823",
+          "username": "Messinhosousxzback",
+          "displayName": "Messinhosousxzback",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-E3FE639767119378680B5CB52BF6D470-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "CB",
+          "funcao": "Titular",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "clube": "Sérvia"
+        },
+        {
+          "robloxId": "12127292114",
+          "username": "JoaoFaelz",
+          "displayName": "MobileSkiller",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-ACBC3C71024B2B45F70E8462BA26EF23-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "GK",
+          "funcao": "Titular",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "clube": "Sérvia"
         }
       ]
     }
   },
   "jogadores": {
+    "212265504": {
+      "robloxId": "212265504",
+      "username": "SuperGabrielPvp",
+      "displayName": "Blade",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-A6963B8D8A76B9059DD0D3F1047A1C29-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "st",
+      "funcao": "Titular",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "clube": "Croácia"
+    },
     "244879256": {
       "robloxId": "244879256",
       "username": "arnodio",
@@ -1142,6 +1347,23 @@
         "matches": 0
       },
       "clube": "Alemanha"
+    },
+    "1602328988": {
+      "robloxId": "1602328988",
+      "username": "capeloo354",
+      "displayName": "Capelaa",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-7C8C2BAD6D3168144074B67532B8E663-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "mc",
+      "funcao": "Titular",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "clube": "Portugal"
     },
     "1678728348": {
       "robloxId": "1678728348",
@@ -1278,6 +1500,23 @@
         "matches": 0
       },
       "clube": "Alemanha"
+    },
+    "3014421036": {
+      "robloxId": "3014421036",
+      "username": "SPROUT944",
+      "displayName": "Cardoso",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-1E0AA8A4FFF6B0721B801C45E373CCD6-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "seila",
+      "funcao": "Titular",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "clube": "Suiça"
     },
     "3263148897": {
       "robloxId": "3263148897",
@@ -1449,6 +1688,23 @@
       },
       "clube": "Suécia"
     },
+    "10154745263": {
+      "robloxId": "10154745263",
+      "username": "jazordss",
+      "displayName": "jazords",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-389DECF140C6B3EB850A5A9108BD8683-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "cm",
+      "funcao": "Titular",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "clube": "Suécia"
+    },
     "7331027516": {
       "robloxId": "7331027516",
       "username": "Juninho45250",
@@ -1472,6 +1728,40 @@
       "displayName": "Inuteis",
       "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-626109BC6A14315B38B29929F705FB3B-Png/150/150/AvatarHeadshot/Png/noFilter",
       "posicao": "st",
+      "funcao": "Titular",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "clube": "Holanda"
+    },
+    "11815556311": {
+      "robloxId": "11815556311",
+      "username": "jpipua7",
+      "displayName": "VVKNSJP",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-E275B6B47D2A2B58D7F20C7FC66CE2F3-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "st",
+      "funcao": "Titular",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "clube": "Holanda"
+    },
+    "6088735538": {
+      "robloxId": "6088735538",
+      "username": "jvzkkjjj",
+      "displayName": "Jotavezx",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-5642E01B788C684B1F176585C484E6A3-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "cb",
       "funcao": "Titular",
       "estatisticas": {
         "goals": 0,
@@ -1687,6 +1977,40 @@
       },
       "clube": "Dinamarca"
     },
+    "12205496085": {
+      "robloxId": "12205496085",
+      "username": "m3nezez_tcs",
+      "displayName": "m3nezez_tcs",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-7909B631C0345A5283AF358A2F328DF8-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "goleiro",
+      "funcao": "Titular",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "clube": "Dinamarca"
+    },
+    "5051610562": {
+      "robloxId": "5051610562",
+      "username": "Joao_88715",
+      "displayName": "Joao_88715",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-64061DC3C582DC015EB84B8E7EDAB379-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "zagueiro",
+      "funcao": "Titular",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "clube": "Dinamarca"
+    },
     "10473283046": {
       "robloxId": "10473283046",
       "username": "vlasicla",
@@ -1890,65 +2214,40 @@
         "matches": 0
       },
       "clube": "Sérvia"
+    },
+    "12190808823": {
+      "robloxId": "12190808823",
+      "username": "Messinhosousxzback",
+      "displayName": "Messinhosousxzback",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-E3FE639767119378680B5CB52BF6D470-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "CB",
+      "funcao": "Titular",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "clube": "Sérvia"
+    },
+    "12127292114": {
+      "robloxId": "12127292114",
+      "username": "JoaoFaelz",
+      "displayName": "MobileSkiller",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-ACBC3C71024B2B45F70E8462BA26EF23-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "GK",
+      "funcao": "Titular",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "clube": "Sérvia"
     }
-  },
-  "fixtures": [
-    {
-      "grupo": "A",
-      "casa": "França",
-      "fora": "Suécia",
-      "data": "18/12",
-      "horario": "16:00"
-    },
-    {
-      "grupo": "A",
-      "casa": "Hungria",
-      "fora": "Portugal",
-      "data": "18/12",
-      "horario": "19:00"
-    },
-    {
-      "grupo": "B",
-      "casa": "Croácia",
-      "fora": "Suíça",
-      "data": "19/12",
-      "horario": "17:00"
-    },
-    {
-      "grupo": "B",
-      "casa": "Sérvia",
-      "fora": "Espanha",
-      "data": "19/12",
-      "horario": "20:00"
-    },
-    {
-      "grupo": "C",
-      "casa": "Alemanha",
-      "fora": "Noruega",
-      "data": "20/12",
-      "horario": "15:00"
-    },
-    {
-      "grupo": "C",
-      "casa": "Romênia",
-      "fora": "Inglaterra",
-      "data": "20/12",
-      "horario": "19:30"
-    },
-    {
-      "grupo": "D",
-      "casa": "Dinamarca",
-      "fora": "Itália",
-      "data": "22/12",
-      "horario": "17:00"
-    },
-    {
-      "grupo": "D",
-      "casa": "Holanda",
-      "fora": "Turquia",
-      "data": "22/12",
-      "horario": "19:40"
-    }
-  ],
-  "fixturesAtualizadoEm": "2026-12-16T22:58:38.109Z"
+  }
 }
