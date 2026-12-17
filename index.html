@@ -2222,8 +2222,8 @@ button:focus,button:focus-visible {
     <div class="nav-submenu">
       <button data-page="players">Todos os jogadores</button>
       <button data-page="rankings">Classificação ao vivo</button>
-      <button type="button" data-coming="leaders">Líderes estatísticos</button>
-      <button type="button" data-coming="comparison">Comparações</button>
+      <button data-page="leaders">Líderes estatísticos</button>
+      <button type="button" data-page="comparison">Comparações</button>
     </div>
   </details>
 
@@ -2232,8 +2232,8 @@ button:focus,button:focus-visible {
     <div class="nav-submenu">
       <button data-page="clubs">Todas as equipes</button>
       <button data-page="standings">Classificação ao vivo</button>
-      <button type="button" data-coming="head-to-head">Confronto direto</button>
-      <button type="button" data-coming="squad">Montagem de esquadrão</button>
+      <button type="button" data-page="head-to-head">Confronto direto</button>
+      <button type="button" data-page="squad">Montagem de esquadrão</button>
     </div>
   </details>
 
@@ -2313,6 +2313,46 @@ button:focus,button:focus-visible {
 </section>
 
 
+
+<section class="page" id="comparison">
+  <div class="heading"><div><h2>Comparações</h2><p>Compare os números de dois jogadores</p></div></div>
+  <div class="toolbar">
+    <select id="comparePlayerA"><option value="">Selecione o jogador 1</option></select>
+    <select id="comparePlayerB"><option value="">Selecione o jogador 2</option></select>
+  </div>
+  <div class="panel"><div class="table-wrap">
+    <table>
+      <thead><tr><th>ESTATÍSTICA</th><th id="compareNameA">JOGADOR 1</th><th id="compareNameB">JOGADOR 2</th></tr></thead>
+      <tbody id="comparisonTable"><tr><td colspan="3">Selecione dois jogadores.</td></tr></tbody>
+    </table>
+  </div></div>
+</section>
+
+<section class="page" id="head-to-head">
+  <div class="heading"><div><h2>Confronto direto</h2><p>Histórico de partidas entre equipes</p></div></div>
+  <div class="toolbar">
+    <select id="headClubA"><option value="">Selecione a equipe 1</option></select>
+    <select id="headClubB"><option value="">Selecione a equipe 2</option></select>
+  </div>
+  <div class="panel"><div class="panel-body" id="headToHeadContent" style="padding:24px;text-align:center;color:var(--muted)">
+    Selecione duas equipes.
+  </div></div>
+</section>
+
+<section class="page" id="squad">
+  <div class="heading"><div><h2>Montagem de esquadrão</h2><p>Monte sua seleção com jogadores cadastrados</p></div></div>
+  <div class="toolbar">
+    <select id="squadPlayer"><option value="">Selecione um jogador</option></select>
+    <button type="button" id="addSquadPlayer">Adicionar jogador</button>
+  </div>
+  <div class="panel">
+    <div class="panel-title"><h3>Meu esquadrão</h3><span id="squadCount">0 jogadores</span></div>
+    <div class="panel-body" id="squadList" style="padding:16px">
+      <p style="text-align:center;color:var(--muted)">Adicione jogadores para montar seu esquadrão.</p>
+    </div>
+  </div>
+</section>
+
 <section class="page" id="standings">
   <div class="heading">
     <div><h2>Classificação</h2><p></p></div>
@@ -2333,7 +2373,29 @@ button:focus,button:focus-visible {
 <option value="matches">Jogos</option><option value="cleansheets">Clean sheets</option>
 <option value="motm">Man of the Match</option><option value="mentions">Menções</option>
 </select></div>
-<div class="panel"><div class="table-wrap"><table><thead><tr><th>#</th><th>JOGADOR</th><th>CLUBE</th><th>VALOR</th></tr></thead><tbody id="rankingTable"></tbody></table></div></div>
+<div class="panel"><div class="table-wrap"><table><thead><tr><th>#</th><th>JOGADOR</th><th>CLUBE</th><th id="rankingValueHeader">GOLS</th></tr></thead><tbody id="rankingTable"></tbody></table></div></div>
+</section>
+
+<section class="page" id="leaders">
+<div class="heading"><div><h2>Líderes estatísticos</h2><p>Os melhores números da RFL</p></div></div>
+<div class="toolbar">
+<select id="leadersType">
+<option value="goals">Gols</option>
+<option value="assists">Assistências</option>
+<option value="matches">Jogos</option>
+<option value="cleansheets">Clean sheets</option>
+<option value="motm">Man of the Match</option>
+<option value="mentions">Menções</option>
+</select>
+</div>
+<div class="panel">
+<div class="table-wrap">
+<table>
+<thead><tr><th>#</th><th>JOGADOR</th><th>CLUBE</th><th id="leadersValueHeader">GOLS</th></tr></thead>
+<tbody id="leadersTable"></tbody>
+</table>
+</div>
+</div>
 </section>
 
 <section class="page" id="competitions">
@@ -2362,7 +2424,7 @@ button:focus,button:focus-visible {
 </div>
 
 <script>
-let DB={clubs:[],players:[]};
+let DB={clubs:[],players:[],matches:[],selectedSquad:[]};
 const $=id=>document.getElementById(id);
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const num=(p,k)=>Number(p?.estatisticas?.[k]||0);
@@ -2385,9 +2447,9 @@ function go(page){
  document.querySelectorAll('.page').forEach(x=>x.classList.remove('active'));
  target.classList.add('active');
  document.querySelectorAll('[data-page]').forEach(b=>b.classList.toggle('active',b.dataset.page===page));
- const names={dashboard:'Dashboard',clubs:'Clubes',players:'Jogadores',rankings:'Rankings',standings:'Classificação',competitions:'Competições',detail:'Perfil'};
+ const names={dashboard:'Dashboard',clubs:'Clubes',players:'Jogadores',rankings:'Rankings',leaders:'Líderes estatísticos',standings:'Classificação',comparison:'Comparações','head-to-head':'Confronto direto',squad:'Montagem de esquadrão',competitions:'Competições',detail:'Perfil'};
  $('pageName').setAttribute('aria-label',names[page]||'RFL');
- const breadcrumbNames={dashboard:'',clubs:'Equipes',players:'Jogadores',rankings:'Rankings',standings:'Classificação',competitions:'Competições',detail:'Perfil'};
+ const breadcrumbNames={dashboard:'',clubs:'Equipes',players:'Jogadores',rankings:'Rankings',leaders:'Líderes estatísticos',standings:'Classificação',comparison:'Comparações','head-to-head':'Confronto direto',squad:'Montagem de esquadrão',competitions:'Competições',detail:'Perfil'};
  const breadcrumbCurrent=$('breadcrumbCurrent');
  if(breadcrumbCurrent)breadcrumbCurrent.textContent=breadcrumbNames[page]||'';
  const breadcrumbSeparator=$('breadcrumbSeparator');
@@ -2473,9 +2535,98 @@ function renderClubs(){
 }
 function renderRanking(){
  const k=$('rankingType').value;
+ const labels={goals:'GOLS',assists:'ASSISTÊNCIAS',matches:'JOGOS',cleansheets:'CLEAN SHEETS',motm:'MAN OF THE MATCH',mentions:'MENÇÕES'};
+ $('rankingValueHeader').textContent=labels[k]||'VALOR';
  const list=[...DB.players].sort((a,b)=>num(b,k)-num(a,k));
- $('rankingTable').innerHTML=list.slice(0,50).map((p,i)=>`<tr><td class="rank">${i+1}</td><td><div class="ranking-player-cell">${avatar(p)?`<img class="ranking-player-avatar" src="${avatar(p)}" alt="">`:'<span class="ranking-player-avatar"></span>'}<span>${esc(playerName(p))}<small>@${esc(p.username)}</small></span></div></td><td>${esc(p.clube)}</td><td><b>${num(p,k)}</b></td></tr>`).join('');
+ $('rankingTable').innerHTML=list.slice(0,76).map((p,i)=>`<tr><td class="rank">${i+1}</td><td><div class="ranking-player-cell">${avatar(p)?`<img class="ranking-player-avatar" src="${avatar(p)}" alt="">`:'<span class="ranking-player-avatar"></span>'}<span>${esc(playerName(p))}<small>@${esc(p.username)}</small></span></div></td><td>${esc(p.clube)}</td><td><b>${num(p,k)}</b></td></tr>`).join('');
 }
+function renderLeaders(){
+ const k=$('leadersType').value;
+ const labels={goals:'GOLS',assists:'ASSISTÊNCIAS',matches:'JOGOS',cleansheets:'CLEAN SHEETS',motm:'MAN OF THE MATCH',mentions:'MENÇÕES'};
+ $('leadersValueHeader').textContent=labels[k]||'VALOR';
+ const list=[...DB.players].sort((a,b)=>num(b,k)-num(a,k));
+ $('leadersTable').innerHTML=list.slice(0,76).map((p,i)=>`<tr><td class="rank">${i+1}</td><td><div class="ranking-player-cell">${avatar(p)?`<img class="ranking-player-avatar" src="${avatar(p)}" alt="">`:'<span class="ranking-player-avatar"></span>'}<span>${esc(playerName(p))}<small>@${esc(p.username)}</small></span></div></td><td>${esc(p.clube)}</td><td><b>${num(p,k)}</b></td></tr>`).join('')||'<tr><td colspan="4">Nenhum jogador cadastrado.</td></tr>';
+}
+$('leadersType').addEventListener('change',renderLeaders);
+
+
+function fillPageSelectors(){
+ const playerOptions=DB.players.map(p=>`<option value="${esc(p.robloxId)}">${esc(playerName(p))} (@${esc(p.username)})</option>`).join('');
+ ['comparePlayerA','comparePlayerB','squadPlayer'].forEach(id=>{
+  $(id).innerHTML='<option value="">Selecione um jogador</option>'+playerOptions;
+ });
+ const clubOptions=DB.clubs.map(c=>`<option value="${esc(c.nome)}">${esc(c.nome)}</option>`).join('');
+ ['headClubA','headClubB'].forEach(id=>{
+  $(id).innerHTML='<option value="">Selecione uma equipe</option>'+clubOptions;
+ });
+}
+
+function renderComparison(){
+ const a=DB.players.find(p=>String(p.robloxId)===$('comparePlayerA').value);
+ const b=DB.players.find(p=>String(p.robloxId)===$('comparePlayerB').value);
+ $('compareNameA').textContent=a?playerName(a):'JOGADOR 1';
+ $('compareNameB').textContent=b?playerName(b):'JOGADOR 2';
+ if(!a||!b){
+  $('comparisonTable').innerHTML='<tr><td colspan="3">Selecione dois jogadores para comparar.</td></tr>';
+  return;
+ }
+ const stats=[['Gols','goals'],['Assistências','assists'],['Jogos','matches'],['Clean sheets','cleansheets'],['Man of the Match','motm'],['Menções','mentions']];
+ $('comparisonTable').innerHTML=stats.map(([label,key])=>`<tr><td>${label}</td><td>${num(a,key)}</td><td>${num(b,key)}</td></tr>`).join('');
+}
+
+function renderHeadToHead(){
+ const a=$('headClubA').value;
+ const b=$('headClubB').value;
+ const box=$('headToHeadContent');
+ if(!a||!b){
+  box.textContent='Selecione duas equipes para consultar o confronto.';
+  return;
+ }
+ if(a===b){
+  box.textContent='Selecione duas equipes diferentes.';
+  return;
+ }
+ if(!DB.matches.length){
+  box.textContent='Ainda não há partidas registradas para este confronto.';
+  return;
+ }
+ box.textContent='Não há resultados de confronto disponíveis em um formato reconhecido.';
+}
+
+function renderSquad(){
+ const list=$('squadList');
+ $('squadCount').textContent=DB.selectedSquad.length+' jogadores';
+ if(!DB.selectedSquad.length){
+  list.innerHTML='<p style="text-align:center;color:var(--muted)">Adicione jogadores para montar seu esquadrão.</p>';
+  return;
+ }
+ list.innerHTML=DB.selectedSquad.map(id=>{
+  const p=DB.players.find(x=>String(x.robloxId)===String(id));
+  if(!p)return '';
+  return `<div style="display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--border)">
+   <span>${esc(playerName(p))} <small>@${esc(p.username)} · ${esc(p.clube)}</small></span>
+   <button type="button" data-remove-squad="${esc(id)}">Remover</button>
+  </div>`;
+ }).join('');
+}
+
+$('comparePlayerA').addEventListener('change',renderComparison);
+$('comparePlayerB').addEventListener('change',renderComparison);
+$('headClubA').addEventListener('change',renderHeadToHead);
+$('headClubB').addEventListener('change',renderHeadToHead);
+$('addSquadPlayer').addEventListener('click',()=>{
+ const id=$('squadPlayer').value;
+ if(!id||DB.selectedSquad.includes(id))return;
+ DB.selectedSquad.push(id);
+ renderSquad();
+});
+$('squadList').addEventListener('click',e=>{
+ const b=e.target.closest('[data-remove-squad]');
+ if(!b)return;
+ DB.selectedSquad=DB.selectedSquad.filter(id=>String(id)!==b.dataset.removeSquad);
+ renderSquad();
+});
+
 function globalSearch(){
  const q=$('globalSearch').value.toLowerCase().trim(),box=$('searchResults');
  if(!q){box.style.display='none';return}
@@ -2631,6 +2782,9 @@ async function init(){
  renderFixtures(d.fixtures||[]);
  DB.clubs=Object.values(d.clubes||{});
  DB.players=Object.values(d.jogadores||{});
+ DB.matches=Array.isArray(d.partidas)?d.partidas:[];
+ fillPageSelectors();
+ renderComparison();renderHeadToHead();renderSquad();
  renderEurocopa(d.fixtures||[]);
  $('totalClubs').textContent=DB.clubs.length;
  $('totalPlayers').textContent=DB.players.length;
@@ -2644,7 +2798,7 @@ async function init(){
  $('updatedAt').textContent=d.atualizadoEm?'Atualizado em '+new Date(d.atualizadoEm).toLocaleString('pt-BR'):'Data não informada';
  [...new Set(DB.players.map(p=>p.posicao).filter(Boolean))].sort().forEach(v=>$('positionFilter').add(new Option(v,v)));
  DB.clubs.forEach(c=>$('clubFilter').add(new Option(c.nome,c.nome)));
- renderClubs();renderPlayers();renderRanking();
+ renderClubs();renderPlayers();renderRanking();renderLeaders();
  }catch(e){
  $('updatedAt').textContent='Erro ao carregar os dados: '+e.message;
  console.error(e);
