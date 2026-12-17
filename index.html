@@ -1584,5 +1584,65 @@ async function init(){
 }
 init();
 </script>
+<style>
+
+/* RFL — TIPOGRAFIA E VISUAL LIMPO */
+html, body, body *, button, input, select, textarea {
+  font-family: 'Inter', Arial, sans-serif !important;
+}
+
+body {
+  font-weight: 400 !important;
+}
+
+h1, h2, h3, h4, h5, h6,
+.panel-title, .fixtures-strip-head {
+  font-weight: 700 !important;
+}
+
+small, .muted, .secondary, .subtitle {
+  color: #b8bbc7 !important;
+  font-weight: 400 !important;
+}
+
+/* Remove blocos e realces escuros */
+.fixture-card, .fixtures-strip,
+[class*="card"], [class*="fixture"],
+[class*="tab"], [class*="badge"],
+[class*="stat"], [class*="roster"],
+[class*="player-row"], .panel, .panel-title {
+  background-color: transparent !important;
+  background-image: none !important;
+  box-shadow: none !important;
+  text-shadow: none !important;
+  outline: none !important;
+  border-color: transparent !important;
+}
+
+/* Remove fundos internos sem apagar imagens e avatares */
+.fixture-card *, .fixtures-strip *,
+[class*="card"] *, [class*="fixture"] *,
+[class*="tab"] *, [class*="stat"] *,
+[class*="roster"] *, [class*="player-row"] * {
+  background-color: transparent !important;
+  background-image: none !important;
+  box-shadow: none !important;
+  text-shadow: none !important;
+}
+
+.fixture-card img, .fixtures-strip img,
+[class*="card"] img, [class*="avatar"] img {
+  background: initial !important;
+}
+
+/* Cor dos números */
+.stat-card strong, .detail-stat strong,
+.stat-value, .fixture-score, .score,
+.rank, .player-number, .count,
+[class*="number"], [class*="score"], [class*="rank"] {
+  color: hsl(233,91%,59%) !important;
+}
+
+</style>
 </body>
 </html>
