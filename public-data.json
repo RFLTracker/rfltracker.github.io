@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-17T13:05:23.006Z",
-  "atualizadoEm": "2026-12-17T14:36:55.793Z",
+  "atualizadoEm": "2026-12-17T14:41:14.855Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -1031,6 +1031,23 @@
           "displayName": "Ney",
           "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-87599A4F5A5B37B4EEBE3A98E6615B89-Png/150/150/AvatarHeadshot/Png/noFilter",
           "posicao": "atk",
+          "funcao": "Titular",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "clube": "Portugal"
+        },
+        {
+          "robloxId": "12117352329",
+          "username": "oCechh",
+          "displayName": "PetrC3ch",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-E4FAF4D804633AC629E6B662F2503050-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "gk",
           "funcao": "Titular",
           "estatisticas": {
             "goals": 0,
@@ -2246,6 +2263,23 @@
       "displayName": "Ney",
       "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-87599A4F5A5B37B4EEBE3A98E6615B89-Png/150/150/AvatarHeadshot/Png/noFilter",
       "posicao": "atk",
+      "funcao": "Titular",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "clube": "Portugal"
+    },
+    "12117352329": {
+      "robloxId": "12117352329",
+      "username": "oCechh",
+      "displayName": "PetrC3ch",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-E4FAF4D804633AC629E6B662F2503050-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "gk",
       "funcao": "Titular",
       "estatisticas": {
         "goals": 0,
