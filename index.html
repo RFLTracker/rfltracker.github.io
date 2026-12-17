@@ -459,7 +459,14 @@ footer{padding:35px}
  .fixture-crest{width:20px;height:20px;flex-basis:20px}
  .fixture-side strong{font-size:10px}
 }
-</style>
+
+/* MENU E ESCUDO EURO 2024 */
+.nav-crest{width:20px;height:20px;object-fit:contain;vertical-align:middle;margin-right:9px}
+.nav-submenu button[data-page="competitions"]{display:flex;align-items:center}
+.competition-title-row{display:flex;align-items:center;gap:15px}
+.competition-crest{width:58px;height:58px;object-fit:contain;flex:0 0 58px}
+.competition-title-row h2{margin:0}
+\n</style>
 </head>
 <body>
 <div class="app">
@@ -469,17 +476,18 @@ footer{padding:35px}
 <div class="menu-brand"><img src="sofascore-logo.png" alt="RFL"><button id="menuClose" aria-label="Fechar menu">×</button></div>
 <nav class="nav">
 <button class="active" data-page="dashboard">Início</button>
-<details class="nav-group" open>
-<summary>Área de clubes</summary>
-<div class="nav-submenu">
 <button data-page="clubs">Clubes</button>
-<button data-page="competitions">Competições</button>
 <button data-page="standings">Classificação</button>
 
+<details class="nav-group">
+<summary>Competições</summary>
+<div class="nav-submenu">
+<button data-page="competitions"><img class="nav-crest" src="https://assets.football-logos.cc/logos/tournaments/700x700/uefa-euro-2024.58440669.png" alt="">Eurocopa</button>
 </div>
 </details>
+
 <details class="nav-group">
-<summary>Área de jogadores</summary>
+<summary>Jogadores</summary>
 <div class="nav-submenu">
 <button data-page="players">Jogadores</button>
 <button data-page="rankings">Rankings</button>
@@ -582,7 +590,10 @@ footer{padding:35px}
 <div class="competition-card">
  <div class="competition-cover">
   <span class="competition-label">TORNEIO INTERNACIONAL</span>
+  <div class="competition-title-row">
+  <img class="competition-crest" src="https://assets.football-logos.cc/logos/tournaments/700x700/uefa-euro-2024.58440669.png" alt="Escudo da Euro 2024">
   <h2>Eurocopa</h2>
+ </div>
   <p>Competição entre seleções</p>
  </div>
  <div class="competition-body">
