@@ -1446,6 +1446,67 @@ footer{
   }
 }
 
+
+
+/* EURO 2024 — FASE DE GRUPOS */
+.competition-card{max-width:1100px;background:#f4f6fb;color:#172b50;border:0;border-radius:14px;overflow:hidden}
+.competition-cover{min-height:250px;padding:30px;background:linear-gradient(100deg,rgba(5,27,76,.94),rgba(13,76,145,.72)),url("assets/euro24-banner.png") center/cover no-repeat;display:flex;flex-direction:column;justify-content:flex-end}
+.competition-title-row{display:flex;align-items:center;gap:16px}
+.competition-crest{width:66px;height:66px;object-fit:contain;background:#fff;border-radius:10px;padding:5px}
+.competition-cover h2{font-size:34px;color:#fff;margin:0}
+.competition-cover p{color:#dceaff;margin:10px 0 0}
+.competition-body{padding:22px;background:#f4f6fb}
+.euro-group{padding:20px;margin:0 0 18px;background:#fff;border:1px solid #dce4f0;border-radius:12px}
+.euro-group-title{font-size:17px;font-weight:900;letter-spacing:.5px;color:#124b91;margin-bottom:16px;padding-bottom:12px;border-bottom:2px solid #e4ebf5}
+.euro-teams{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.euro-team{background:#f7f9fd;border:1px solid #e1e8f2;border-radius:10px;padding:12px;color:#172b50}
+.euro-team-head{display:flex;align-items:center;gap:10px;min-height:38px}
+.euro-team-head strong{font-size:14px;color:#173e70}
+.euro-team-head small{color:#64758d}
+.euro-crest{width:34px;height:34px;object-fit:contain}
+.euro-roster{margin-top:10px}
+.euro-player{border-top:1px solid #e2e8f1}
+.euro-player b{color:#1b3558}
+.euro-player small{color:#718198}
+.euro-matches-title{font-size:12px;font-weight:900;letter-spacing:1px;color:#164f91;margin:22px 0 10px}
+.euro-matches{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.euro-match{padding:14px;background:#edf3fb;border:1px solid #dce6f3;border-radius:9px;color:#18385f}
+.euro-match div{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:13px}
+.euro-match div span{color:#6683a8}
+.euro-match small{color:#637994}
+@media(max-width:650px){
+ .competition-cover{min-height:210px;padding:20px}
+ .competition-cover h2{font-size:26px}
+ .competition-crest{width:52px;height:52px}
+ .competition-body{padding:12px}
+ .euro-group{padding:14px}
+ .euro-teams,.euro-matches{grid-template-columns:1fr}
+}
+
+
+
+/* EURO 2024 — CONTADORES E SEÇÕES */
+.euro-overview{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:26px}
+.euro-overview-card{background:#fff;border:1px solid #dce4f0;border-radius:10px;padding:17px;text-align:center}
+.euro-overview-card strong{display:block;font-size:27px;color:#124b91}
+.euro-overview-card span{font-size:10px;letter-spacing:1px;font-weight:800;color:#64758d}
+.euro-section-heading{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:8px 0 15px;color:#164f91;font-size:14px;font-weight:900}
+.euro-section-heading small{font-size:9px;letter-spacing:1px;color:#718198}
+@media(max-width:500px){.euro-overview{gap:7px}.euro-overview-card{padding:12px 5px}.euro-overview-card strong{font-size:23px}.euro-section-heading{align-items:flex-start;flex-direction:column}}
+
+
+
+/* EURO 2024 — CLASSIFICAÇÃO DOS GRUPOS */
+.euro-table-wrap{overflow-x:auto;margin:0 0 18px;background:#fff;border:1px solid #dce4f0;border-radius:9px}
+.euro-table{width:100%;min-width:480px;border-collapse:collapse;color:#294361;font-size:12px}
+.euro-table th{padding:11px 9px;background:#eaf1fa;color:#59718f;font-size:9px;letter-spacing:.6px;text-align:center}
+.euro-table th:first-child,.euro-table td:first-child{text-align:left}
+.euro-table td{padding:10px 9px;border-top:1px solid #e8edf4;text-align:center}
+.euro-table td strong{color:#124b91;font-size:14px}
+.euro-table-team{display:flex;align-items:center;gap:8px;white-space:nowrap}
+.euro-table-team img{width:23px;height:23px;object-fit:contain}
+.euro-table-team b{color:#173e70;font-size:11px}
+
 </style>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -2399,15 +2460,17 @@ button:focus,button:focus-visible {
 </section>
 
 <section class="page" id="competitions">
-<div class="heading"><div><h2>Competições</h2><p></p></div><span class="badge">RFL</span></div>
 <div class="competition-card">
  <div class="competition-cover">
-
+  <div class="competition-label">RFL INTERNATIONAL TOURNAMENT</div>
   <div class="competition-title-row">
-  <img class="competition-crest" src="https://assets.football-logos.cc/logos/tournaments/700x700/uefa-euro-2024.58440669.png" alt="Escudo da Euro 2024">
-  <h2>Eurocopa</h2>
- </div>
-  <p></p>
+   <img class="competition-crest" src="https://assets.football-logos.cc/logos/tournaments/700x700/uefa-euro-2024.58440669.png" alt="Logo EURO 2024">
+   <div>
+    <h2>EURO 2024</h2>
+    <p>A competição internacional de seleções da RFL</p>
+   </div>
+  </div>
+  <p class="competition-season">TEMPORADA 2024 · FASE DE GRUPOS</p>
  </div>
  <div class="competition-body">
   <div id="eurocupContent"><p class="competition-empty">Carregando seleções e partidas...</p></div>
@@ -2743,9 +2806,29 @@ function renderEurocopa(fixtures){
    if(!groups[group].teams.some(x=>euroKey(x)===euroKey(team)))groups[group].teams.push(team);
   });
  });
- root.innerHTML=Object.entries(groups).sort((a,b)=>a[0].localeCompare(b[0])).map(([group,data])=>`
+ const totalTeams=new Set(Object.values(groups).flatMap(g=>g.teams.map(euroKey))).size;
+ const totalGroups=Object.keys(groups).length;
+ const totalMatches=jogos.length;
+ const overview=`
+  <div class="euro-overview">
+   <div class="euro-overview-card"><strong>${totalTeams}</strong><span>SELEÇÕES</span></div>
+   <div class="euro-overview-card"><strong>${totalGroups}</strong><span>GRUPOS</span></div>
+   <div class="euro-overview-card"><strong>${totalMatches}</strong><span>PARTIDAS</span></div>
+  </div>
+  <div class="euro-section-heading"><span>FASE DE GRUPOS</span><small>VISÃO GERAL DA COMPETIÇÃO</small></div>`;
+ root.innerHTML=overview+Object.entries(groups).sort((a,b)=>a[0].localeCompare(b[0])).map(([group,data])=>`
   <section class="euro-group">
    <div class="euro-group-title">GRUPO ${esc(group)}</div>
+   <div class="euro-table-wrap">
+    <table class="euro-table">
+     <thead><tr><th>SELEÇÃO</th><th>PTS</th><th>J</th><th>V</th><th>E</th><th>D</th><th>SG</th></tr></thead>
+     <tbody>${data.teams.slice().sort((a,b)=>a.localeCompare(b)).map(team=>`
+      <tr>
+       <td><span class="euro-table-team"><img data-euro-table-crest="${esc(team)}" alt=""><b>${esc(team)}</b></span></td>
+       <td><strong>0</strong></td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td>
+      </tr>`).join('')}</tbody>
+    </table>
+   </div>
    <div class="euro-teams">${data.teams.map(team=>{
     const club=euroClub(team);
     const players=club?.jogadores||[];
@@ -2772,6 +2855,7 @@ function renderEurocopa(fixtures){
     </div>`).join('')}</div>
   </section>`).join('');
  root.querySelectorAll('[data-euro-crest]').forEach(img=>loadEuroCrest(img,img.dataset.euroCrest));
+ root.querySelectorAll('[data-euro-table-crest]').forEach(img=>loadEuroCrest(img,img.dataset.euroTableCrest));
 }
 
 async function init(){
