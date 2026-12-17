@@ -3835,8 +3835,87 @@ body, body * {
 .page .home-welcome > p {
   display:none!important;
 }
+
+/* CORREÇÃO DEFINITIVA: FIXTURES SEM NENHUMA BORDA */
+.fixtures-strip,
+.fixtures-strip *,
+.fixtures-strip *::before,
+.fixtures-strip *::after,
+.fixture-card,
+.fixture-card:last-child {
+    border: 0 !important;
+    outline: 0 !important;
+    box-shadow: none !important;
+}
+.fixtures-strip,
+.fixtures-strip-head,
+.fixtures-window,
+.fixtures-track,
+.fixture-card {
+    border-radius: 0 !important;
+}
+
+
+/* RFL - FIX DEFINITIVO DAS FIXTURES */
+.fixtures-strip,
+.fixtures-strip *,
+.fixtures-strip *::before,
+.fixtures-strip *::after,
+.fixtures-strip .fixture-card,
+.fixtures-strip .fixture-card:last-child {
+  border: 0 !important;
+  border-width: 0 !important;
+  border-style: none !important;
+  outline: 0 !important;
+  box-shadow: none !important;
+  border-image: none !important;
+}
+.fixtures-strip {
+  background: #2b2d31 !important;
+  border-radius: 0 !important;
+}
+.fixtures-strip-head,
+.fixtures-window,
+.fixtures-track,
+.fixture-card {
+  background: #2b2d31 !important;
+  border-radius: 0 !important;
+}
+.fixture-card {
+  border-right: 0 !important;
+  border-bottom: 0 !important;
+}
+
+/* Hambúrguer fora dos contêineres da página */
+html > #menuToggle {
+  position: fixed !important;
+  top: 16px !important;
+  left: 16px !important;
+  right: auto !important;
+  bottom: auto !important;
+  z-index: 2147483647 !important;
+  transform: none !important;
+  margin: 0 !important;
+}
+@media(max-width:650px) {
+  html > #menuToggle {
+    top: 11px !important;
+    left: 12px !important;
+  }
+}
+
 </style>
 
+
+
+<script id="rfl-hamburger-root-fix">
+(() => {
+  const button = document.getElementById('menuToggle');
+  if (button && button.parentElement !== document.documentElement) {
+    document.documentElement.appendChild(button);
+  }
+})();
+</script>
 
 </body>
 </html>
