@@ -20,7 +20,7 @@
 :root{
 --bg:#303136;--side:#292a30;--panel:#292a30;
 --border:#414249;--text:#f1f1f3;--muted:#a0a1aa;
---blue:#5865f2;--hover:#383940;
+--blue:#72b7ff;--hover:#383940;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 body{background:var(--bg);color:var(--text);font-family:Arial,sans-serif;font-size:14px}
@@ -68,7 +68,7 @@ input:focus,select:focus{border-color:var(--blue)}
 .club-card:hover{border-color:var(--blue);background:var(--hover)}
 .club-card h3{font-size:15px;margin-bottom:12px}
 .club-card p{font-size:12px;color:var(--muted);line-height:1.8}
-.club-card .count{margin-top:13px;color:#929cff;font-size:11px}
+.club-card .count{margin-top:13px;color:#a8d4ff;font-size:11px}
 .toolbar{display:flex;gap:9px;margin-bottom:16px;flex-wrap:wrap}
 .toolbar input{flex:1;min-width:170px}
 .toolbar select{background:#202126;color:white;border:1px solid var(--border);border-radius:6px;padding:10px;min-width:130px}
@@ -79,13 +79,13 @@ input:focus,select:focus{border-color:var(--blue)}
 .player-info{min-width:0;flex:1}
 .player-info strong{font-size:13px;display:block;overflow-wrap:anywhere}
 .player-info span{font-size:11px;color:var(--muted);display:block;margin-top:5px}
-.player-number{font-size:13px;font-weight:bold;color:#a6adff}
+.player-number{font-size:13px;font-weight:bold;color:#acd5ff}
 .table-wrap{overflow-x:auto}
 table{border-collapse:collapse;width:100%;min-width:450px}
 th{text-align:left;color:var(--muted);font-size:10px;font-weight:normal;padding:13px;border-bottom:1px solid var(--border)}
 td{padding:13px;border-bottom:1px solid var(--border);font-size:12px}
 tbody tr:hover{background:var(--hover)}
-.rank{color:#a6adff;font-weight:bold}
+.rank{color:#acd5ff;font-weight:bold}
 .empty{padding:35px;text-align:center;color:var(--muted)}
 .detail-head{display:flex;align-items:center;gap:17px;padding:20px}
 .detail-head img{width:75px;height:75px;border-radius:8px;object-fit:cover}
@@ -96,7 +96,7 @@ tbody tr:hover{background:var(--hover)}
 .detail-stat span{display:block;color:var(--muted);font-size:10px}
 .detail-stat strong{display:block;margin-top:8px;font-size:20px}
 .back{background:none;border:1px solid var(--border);color:white;border-radius:5px;padding:9px 13px}
-.badge{background:#363846;color:#b4b9ff;padding:5px 8px;border-radius:4px;font-size:10px}
+.badge{background:#363846;color:#c3e0ff;padding:5px 8px;border-radius:4px;font-size:10px}
 footer{text-align:center;color:var(--muted);font-size:10px;padding:30px}
 .mobile-menu{display:none}
 @media(max-width:950px){
@@ -131,9 +131,9 @@ footer{text-align:center;color:var(--muted);font-size:10px;padding:30px}
  --border:#414249;
  --text:#f1f1f3;
  --muted:#a0a1aa;
- --blue:#5865f2;
+ --blue:#72b7ff;
  --hover:#383940;
- --purple:#777cff;
+ --purple:#80baff;
 }
 body{background:var(--bg);color:var(--text);font-family:Arial,sans-serif}
 button,input,select{font-family:inherit}
@@ -143,7 +143,7 @@ button,input,select{font-family:inherit}
 .nav button{border-radius:9px;padding:13px;margin:4px 0;font-weight:600;transition:.2s}
 .nav button:hover{background:#383940}
 .nav button.active{
- background:linear-gradient(100deg,#5865f2,#6659df);
+ background:linear-gradient(100deg,#72b7ff,#559fe8);
  border:0;color:white;box-shadow:none
 }
 .main{background:#303136}
@@ -156,7 +156,7 @@ button,input,select{font-family:inherit}
  background:#303136;border:1px solid #414249;
  border-radius:30px;padding:14px 18px;font-size:14px
 }
-.global-search input:focus{border-color:#777cff}
+.global-search input:focus{border-color:#80baff}
 .content{max-width:1500px;padding:28px}
 .heading{margin-bottom:24px}
 .heading h2{font-size:24px;letter-spacing:-.5px}
@@ -174,14 +174,14 @@ button,input,select{font-family:inherit}
 .club-grid{gap:16px}
 .club-card{padding:20px;transition:transform .2s,border-color .2s}
 .club-card:hover,.player-card:hover{
- transform:translateY(-2px);border-color:#777cff
+ transform:translateY(-2px);border-color:#80baff
 }
 .club-card h3{font-size:17px}
-.club-card .count{font-weight:700;color:#a6adff}
+.club-card .count{font-weight:700;color:#acd5ff}
 .player-list{gap:12px}
 .player-card{padding:15px;border-radius:13px}
 .avatar{width:55px;height:55px;border-radius:50%}
-.player-number{background:#393b59;border-radius:8px;padding:8px 10px}
+.player-number{background:#34475d;border-radius:8px;padding:8px 10px}
 .toolbar input,.toolbar select{
  border-radius:25px;padding:13px 17px;background:#292a30
 }
@@ -246,7 +246,7 @@ footer{padding:35px}
 
 
 .fixtures-strip{background:#171922;border:1px solid #292d3a;border-radius:12px;margin:18px 30px 0;padding:12px 16px;overflow:hidden}
-.fixtures-strip-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;font-size:11px;font-weight:800;letter-spacing:1.5px;color:#a9a4ff}
+.fixtures-strip-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;font-size:11px;font-weight:800;letter-spacing:1.5px;color:#a8d2fa}
 .fixtures-strip-head span:last-child{color:#9296a8;font-size:10px}
 .fixtures-window{overflow:visible;width:100%}
 .fixtures-track{display:flex;gap:12px;width:max-content;animation:none;flex-wrap:wrap}
@@ -377,9 +377,9 @@ footer{padding:35px}
 .page-name{display:flex;align-items:center}
 .sofascore-mark{width:112px;height:30px;object-fit:contain;filter:grayscale(1) brightness(0) invert(1)}
 .home-welcome{padding:25px 0 28px}
-.home-kicker{font-size:10px;letter-spacing:2px;font-weight:800;color:#929cff}
+.home-kicker{font-size:10px;letter-spacing:2px;font-weight:800;color:#a8d4ff}
 .home-welcome h2{font-size:30px;letter-spacing:1px;margin:10px 0 7px}
-.home-welcome h2 span{color:#7885ff}
+.home-welcome h2 span{color:#91c5ff}
 .home-welcome p{color:var(--muted);font-size:13px}
 .home-shortcuts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px;margin:8px 0 22px}
 .home-shortcut{display:flex;align-items:center;gap:12px;min-width:0;padding:18px 15px;background:var(--panel);border:1px solid var(--border);border-radius:10px;color:var(--text);text-align:left}
@@ -388,12 +388,12 @@ footer{padding:35px}
 .shortcut-info{display:flex;flex:1;min-width:0;flex-direction:column;gap:5px}
 .shortcut-info strong{font-size:14px}
 .shortcut-info small{font-size:11px;color:var(--muted)}
-.shortcut-number{font-size:21px;font-weight:800;color:#929cff}
+.shortcut-number{font-size:21px;font-weight:800;color:#a8d4ff}
 .shortcut-arrow{font-size:22px;color:var(--muted)}
 .home-latest{max-width:650px}
 .competition-card{max-width:850px;background:var(--panel);border:1px solid var(--border);border-radius:12px;overflow:hidden}
 .competition-cover{padding:30px;background:linear-gradient(120deg,#20243a,#303b70)}
-.competition-label{font-size:10px;letter-spacing:1.5px;color:#b8beff;font-weight:800}
+.competition-label{font-size:10px;letter-spacing:1.5px;color:#c3e0ff;font-weight:800}
 .competition-cover h2{font-size:28px;margin:12px 0 5px}
 .competition-cover p{color:#c5c9e8;font-size:13px}
 .competition-body{padding:20px}
@@ -423,7 +423,7 @@ footer{padding:35px}
 \n
 /* RFL EUROCOPA */
 .euro-group{padding:18px 0;border-bottom:1px solid var(--border)}
-.euro-group-title,.euro-matches-title{font-size:11px;font-weight:800;letter-spacing:1.3px;color:#a9a4ff;margin-bottom:13px}
+.euro-group-title,.euro-matches-title{font-size:11px;font-weight:800;letter-spacing:1.3px;color:#a8d2fa;margin-bottom:13px}
 .euro-teams{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 .euro-team{min-width:0;border:1px solid var(--border);border-radius:10px;padding:12px;background:var(--panel)}
 .euro-team-head{display:flex;align-items:center;gap:9px;min-height:36px}
@@ -464,7 +464,7 @@ footer{padding:35px}
 .fixture-side strong{font-size:11px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .fixture-side-away{justify-content:flex-end}
 .fixture-crest{width:23px;height:23px;object-fit:contain;flex:0 0 23px}
-.fixture-time{font-size:11px;font-weight:800;color:#a6adff;white-space:nowrap}
+.fixture-time{font-size:11px;font-weight:800;color:#acd5ff;white-space:nowrap}
 .fixture-teams span{margin:0!important}
 @media(max-width:700px){
  .club-detail-crest{width:23px;height:23px;flex-basis:23px}
@@ -533,7 +533,7 @@ footer{padding:35px}
   border-radius:10px;
 }
 .badge{
-  border:1px solid #777cff35;
+  border:1px solid #80baff35;
 }
 @media(max-width:650px){
   .panel-title{padding:15px}
@@ -582,7 +582,7 @@ table tbody tr:hover{background:#363740}
   padding:14px;
 }
 .club-card:hover,.player-card:hover{
-  border-color:#777cff;
+  border-color:#80baff;
   background:#32333c;
   box-shadow:0 8px 20px #00000030;
 }
@@ -608,9 +608,9 @@ table tbody tr:hover{background:#363740}
 }
 .global-search input:hover{border-color:#62636d}
 .global-search input:focus{
-  border-color:#777cff;
+  border-color:#80baff;
   background:#25262c;
-  box-shadow:0 0 0 3px #777cff20,0 4px 14px #0002;
+  box-shadow:0 0 0 3px #80baff20,0 4px 14px #0002;
 }
 .search-results{
   top:calc(100% + 9px);
@@ -649,7 +649,7 @@ button,input,select,.club-card,.player-card,.panel,.stat-card{
 .global-search input:focus,.field:focus,.toolbar input:focus,
 .toolbar select:focus{
   border-color:var(--blue);
-  box-shadow:0 0 0 3px rgba(88,101,242,.16);
+  box-shadow:0 0 0 3px rgba(114,183,255,.16);
 }
 .panel-title{
   background:linear-gradient(90deg,rgba(255,255,255,.018),transparent);
@@ -673,7 +673,35 @@ button:focus-visible,.club-card:focus-visible,
   .club-card:hover,.player-card:hover{transform:none}
 }
 
+
+/* RFL — ACABAMENTO TIPOGRÁFICO E AZUL */
+:root{
+  --blue:#72b7ff;
+}
+body :is(
+  .stat-card strong,
+  .detail-stat strong,
+  .player-number,
+  .rank,
+  td b,
+  .shortcut-number,
+  .count,
+  .badge,
+  .fixture-time,
+  .euro-team-head small
+){
+  font-family:'DM Serif Display',Georgia,serif!important;
+  font-weight:400!important;
+  font-variant-numeric:lining-nums tabular-nums;
+  letter-spacing:.025em;
+}
+
 </style>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&display=swap" rel="stylesheet">
+
 </head>
 <body>
 <button class="hamburger" id="menuToggle" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span><span></span></button>
@@ -759,7 +787,7 @@ button:focus-visible,.club-card:focus-visible,
 </section>
 
 <section class="page" id="players">
-<div class="heading"><div><h2>Jogadores</h2><p>Banco de dados dos atletas registrados</p></div><span class="badge" id="playerTotalBadge">0 jogadores</span></div>
+<div class="heading"><div><h2>Jogadores</h2><p>Atletas registrados</p></div><span class="badge" id="playerTotalBadge">0 jogadores</span></div>
 <div class="toolbar">
 <input class="field" id="playerSearch" placeholder="Nome, usuário ou clube...">
 <select id="positionFilter"><option value="">Todas as posições</option></select>
@@ -859,7 +887,7 @@ function playerCard(p){
  <img class="avatar" src="${avatar(p)}" onerror="this.style.opacity='.25'" alt="">
  <div class="player-info"><strong>${esc(playerName(p))}</strong>
  <span>@${esc(p.username)} · ${esc(p.clube)} · ${esc(p.posicao||'Sem posição')}</span></div>
- <div class="player-number">${num(p,'goals')} ⚽</div></article>`;
+ <div class="player-number">${num(p,'goals')}</div></article>`;
 }
 function clubCard(c){
  const crest=teamCrestUrl(c.nome);
@@ -919,7 +947,7 @@ function globalSearch(){
  if(!q){box.style.display='none';return}
  const ps=DB.players.filter(p=>(playerName(p)+' '+p.username+' '+p.clube).toLowerCase().includes(q)).slice(0,6);
  const cs=DB.clubs.filter(c=>c.nome.toLowerCase().includes(q)).slice(0,4);
- const results=[...cs.map(c=>`<button data-global-club="${esc(c.nome)}">${teamCrestUrl(c.nome)?`<img class="global-club-crest" src="${teamCrestUrl(c.nome)}" alt="" onerror="this.style.display='none'">`:'<span>♧</span>'}<span>${esc(c.nome)}<small style="display:block;color:var(--muted)">Clube</small></span></button>`),
+ const results=[...cs.map(c=>`<button data-global-club="${esc(c.nome)}">${teamCrestUrl(c.nome)?`<img class="global-club-crest" src="${teamCrestUrl(c.nome)}" alt="" onerror="this.style.display='none'">`:''}<span>${esc(c.nome)}<small style="display:block;color:var(--muted)">Clube</small></span></button>`),
  ...ps.map(p=>`<button data-global-player="${esc(p.robloxId)}"><img src="${avatar(p)}" alt=""><span>${esc(playerName(p))}<small style="display:block;color:var(--muted)">${esc(p.clube)}</small></span></button>`)];
  box.innerHTML=results.join('')||'<div class="empty">Nenhum resultado encontrado.</div>';
  box.style.display='block';
