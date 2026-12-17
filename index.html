@@ -396,7 +396,7 @@ footer{padding:35px}
 .home-ranking{width:100%;max-width:950px}
 .home-ranking table{min-width:0}
 .home-ranking th,.home-ranking td{padding:15px 18px}
-.hamburger{position:fixed!important;top:16px!important;left:16px!important;z-index:100!important}
+.hamburger{position:fixed!important;top:16px!important;left:16px!important;z-index:58!important}
 .topbar{padding-left:75px!important}
 @media(max-width:650px){
  .hamburger{top:11px!important;left:12px!important}
@@ -404,7 +404,39 @@ footer{padding:35px}
  .home-banner{border-radius:9px}
  .home-ranking th,.home-ranking td{padding:12px 9px}
 }
-\n</style>
+\n
+/* RFL - fotos no ranking inicial */
+.home-player-cell{display:flex;align-items:center;gap:10px;min-width:0}
+.home-player-avatar{width:34px;height:34px;flex:0 0 34px;border-radius:50%;object-fit:cover;background:#292a30}
+\n
+/* RFL EUROCOPA */
+.euro-group{padding:18px 0;border-bottom:1px solid var(--border)}
+.euro-group-title,.euro-matches-title{font-size:11px;font-weight:800;letter-spacing:1.3px;color:#a9a4ff;margin-bottom:13px}
+.euro-teams{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.euro-team{min-width:0;border:1px solid var(--border);border-radius:10px;padding:12px;background:var(--panel)}
+.euro-team-head{display:flex;align-items:center;gap:9px;min-height:36px}
+.euro-team-head strong{font-size:14px}
+.euro-team-head small{margin-left:auto;color:var(--muted);font-size:10px;white-space:nowrap}
+.euro-crest{width:30px;height:30px;object-fit:contain}
+.euro-roster{margin-top:10px}
+.euro-player{display:flex;align-items:center;gap:9px;padding:7px 0;border-top:1px solid var(--border);min-width:0}
+.euro-player img,.euro-player-placeholder{width:30px;height:30px;flex:0 0 30px;border-radius:50%;object-fit:cover;background:#292a30}
+.euro-player span{display:flex;flex:1;min-width:0;flex-direction:column}
+.euro-player b{font-size:12px;overflow:hidden;text-overflow:ellipsis}
+.euro-player small{font-size:10px;color:var(--muted)}
+.euro-matches-title{margin-top:17px}
+.euro-matches{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.euro-match{padding:11px 0;border-bottom:1px solid var(--border)}
+.euro-match div{display:flex;align-items:center;gap:9px;font-size:12px}
+.euro-match div span{color:var(--muted)}
+.euro-match small{display:block;color:var(--muted);font-size:10px;margin-top:6px}
+@media(max-width:650px){.euro-teams,.euro-matches{grid-template-columns:1fr}}
+/* FIXTURES MINIMALISTAS */
+.fixtures-strip{background:transparent!important;border:0!important;border-radius:0!important;padding:9px 0!important}
+.fixtures-strip-head{margin-bottom:12px!important}
+.fixture-card{background:transparent!important;border:0!important;border-bottom:1px solid var(--border)!important;border-radius:0!important;padding:10px 8px!important}
+
+</style>
 </head>
 <body>
 <div class="app">
@@ -531,8 +563,7 @@ footer{padding:35px}
   <p>Competição entre seleções</p>
  </div>
  <div class="competition-body">
-  <h3>Fase de grupos</h3>
-  <p class="competition-empty">Os grupos e as seleções serão cadastrados aqui.</p>
+  <div id="eurocupContent"><p class="competition-empty">Carregando seleções e partidas...</p></div>
  </div>
 </div>
 </section>
@@ -686,6 +717,86 @@ function renderFixtures(fixtures){
  if(jogos.length===1)track.style.animation='none';
 }
 
+
+function euroKey(value){
+ return String(value||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();
+}
+function euroClub(team){
+ const key=euroKey(team);
+ const aliases={
+  'suecia':'sucia',
+  'suica':'suia',
+  'holanda':'holanda'
+ };
+ const wanted=aliases[key]||key;
+ return DB.clubs.find(c=>{
+  const name=euroKey(c.nome);
+  return name===wanted || (aliases[name]||name)===wanted;
+ });
+}
+async function loadEuroCrest(img,team){
+ try{
+  const query=encodeURIComponent(team+' national football team crest');
+  const url='https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch='+query+'&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url&iiurlwidth=100&format=json&origin=*';
+  const response=await fetch(url);
+  if(!response.ok)throw Error('Busca indisponível');
+  const data=await response.json();
+  const pages=Object.values(data.query?.pages||{});
+  const preferred=pages.find(x=>/crest|logo|emblem|badge/i.test(x.title||''))||pages[0];
+  const image=preferred?.imageinfo?.[0]?.thumburl||preferred?.imageinfo?.[0]?.url;
+  if(image)img.src=image;
+ }catch(e){
+  img.style.display='none';
+ }
+}
+function renderEurocopa(fixtures){
+ const root=$('eurocupContent');
+ if(!root)return;
+ const jogos=Array.isArray(fixtures)?fixtures:[];
+ if(!jogos.length){
+  root.innerHTML='<p class="competition-empty">Nenhuma partida cadastrada.</p>';
+  return;
+ }
+ const groups={};
+ jogos.forEach(f=>{
+  const group=String(f.grupo||'-');
+  if(!groups[group])groups[group]={teams:[],matches:[]};
+  groups[group].matches.push(f);
+  [f.casa,f.fora].filter(Boolean).forEach(team=>{
+   if(!groups[group].teams.some(x=>euroKey(x)===euroKey(team)))groups[group].teams.push(team);
+  });
+ });
+ root.innerHTML=Object.entries(groups).sort((a,b)=>a[0].localeCompare(b[0])).map(([group,data])=>`
+  <section class="euro-group">
+   <div class="euro-group-title">GRUPO ${esc(group)}</div>
+   <div class="euro-teams">${data.teams.map(team=>{
+    const club=euroClub(team);
+    const players=club?.jogadores||[];
+    return `<article class="euro-team">
+     <div class="euro-team-head">
+      <img class="euro-crest" data-euro-crest="${esc(team)}" alt="">
+      <strong>${esc(team)}</strong>
+      <small>${players.length} jogadores</small>
+     </div>
+     <div class="euro-roster">${players.length?players.map(player=>`
+      <div class="euro-player">
+       ${avatar(player)?`<img src="${avatar(player)}" alt="">`:'<span class="euro-player-placeholder"></span>'}
+       <span><b>${esc(player.displayName||player.username||'Jogador')}</b><small>@${esc(player.username||'')}</small></span>
+       <small>${esc(player.funcao||player.posicao||'')}</small>
+      </div>`).join(''):'<p class="competition-empty">Nenhum jogador cadastrado.</p>'}
+     </div>
+    </article>`;
+   }).join('')}</div>
+   <div class="euro-matches-title">PARTIDAS</div>
+   <div class="euro-matches">${data.matches.map(f=>`
+    <div class="euro-match">
+     <div><b>${esc(f.casa||'Clube')}</b><span>×</span><b>${esc(f.fora||'Clube')}</b></div>
+     <small>${esc(f.data||'Data a definir')} · ${esc(f.horario||'Horário a definir')}</small>
+    </div>`).join('')}</div>
+  </section>`).join('');
+ root.querySelectorAll('[data-euro-crest]').forEach(img=>loadEuroCrest(img,img.dataset.euroCrest));
+}
+
 async function init(){
  try{
  const r=await fetch('./public-data.json?v='+Date.now());
@@ -694,6 +805,7 @@ async function init(){
  renderFixtures(d.fixtures||[]);
  DB.clubs=Object.values(d.clubes||{});
  DB.players=Object.values(d.jogadores||{});
+ renderEurocopa(d.fixtures||[]);
  $('totalClubs').textContent=DB.clubs.length;
  $('totalPlayers').textContent=DB.players.length;
  $('totalGoals').textContent=DB.players.reduce((s,p)=>s+num(p,'goals'),0);
@@ -702,7 +814,7 @@ async function init(){
  $('featuredClubs').innerHTML=DB.clubs.slice(0,6).map(c=>`<div style="padding:9px 0;border-bottom:1px solid var(--border);cursor:pointer" data-feature="${esc(c.nome)}">${esc(c.nome)} <span style="float:right;color:var(--muted)">${(c.jogadores||[]).length} jogadores</span></div>`).join('');
  $('featuredClubs').onclick=e=>{const c=e.target.closest('[data-feature]');if(c)showClub(c.dataset.feature)};
  const top=[...DB.players].sort((a,b)=>num(b,'goals')-num(a,'goals')).slice(0,5);
- $('topScorers').innerHTML=top.map(p=>`<tr><td>${esc(playerName(p))}</td><td>${esc(p.clube)}</td><td><b>${num(p,'goals')}</b></td></tr>`).join('');
+ $('topScorers').innerHTML=top.map(p=>`<tr><td><div class="home-player-cell">${avatar(p)?`<img class="home-player-avatar" src="${avatar(p)}" alt="">`:'<span class="home-player-avatar"></span>'}<span>${esc(playerName(p))}</span></div></td><td>${esc(p.clube)}</td><td><b>${num(p,'goals')}</b></td></tr>`).join('');
  $('updatedAt').textContent=d.atualizadoEm?'Atualizado em '+new Date(d.atualizadoEm).toLocaleString('pt-BR'):'Data não informada';
  [...new Set(DB.players.map(p=>p.posicao).filter(Boolean))].sort().forEach(v=>$('positionFilter').add(new Option(v,v)));
  DB.clubs.forEach(c=>$('clubFilter').add(new Option(c.nome,c.nome)));
