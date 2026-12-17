@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-17T13:05:23.006Z",
-  "atualizadoEm": "2026-12-17T23:17:34.271Z",
+  "atualizadoEm": "2026-12-17T23:59:18.278Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -1243,6 +1243,24 @@
           "displayName": "BabyCocomelon",
           "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-49252B2D3118094D4AE10D8E74CC743D-Png/150/150/AvatarHeadshot/Png/noFilter",
           "posicao": "gk/cb",
+          "funcao": "Titular",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "historicoTemporadas": [],
+          "clube": "Portugal"
+        },
+        {
+          "robloxId": "5092833173",
+          "username": "Wesleycalvo24",
+          "displayName": "haridad",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-51C461A468296E7E6D97D54515479276-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "cb",
           "funcao": "Titular",
           "estatisticas": {
             "goals": 0,
@@ -2897,6 +2915,24 @@
       "historicoTemporadas": [],
       "clube": "Portugal"
     },
+    "5092833173": {
+      "robloxId": "5092833173",
+      "username": "Wesleycalvo24",
+      "displayName": "haridad",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-51C461A468296E7E6D97D54515479276-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "cb",
+      "funcao": "Titular",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "historicoTemporadas": [],
+      "clube": "Portugal"
+    },
     "8022695345": {
       "robloxId": "8022695345",
       "username": "arthuzin9800",
@@ -3190,5 +3226,5 @@
   "classificacoes": {},
   "rankingResultados": [],
   "competicoes": [],
-  "resultadosAtualizadosEm": "2026-12-17T23:17:34.397Z"
+  "resultadosAtualizadosEm": "2026-12-17T23:59:18.401Z"
 }
