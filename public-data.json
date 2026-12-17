@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-17T13:05:23.006Z",
-  "atualizadoEm": "2026-12-17T18:21:38.741Z",
+  "atualizadoEm": "2026-12-17T18:35:38.582Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -1410,12 +1410,12 @@
           "posicao": "st",
           "funcao": "Titular",
           "estatisticas": {
-            "goals": 0,
+            "goals": 10,
             "assists": 0,
             "cleansheets": 0,
             "motm": 0,
             "mentions": 0,
-            "matches": 0
+            "matches": 1
           },
           "historicoTemporadas": [],
           "clube": "Croácia"
@@ -1638,6 +1638,24 @@
           },
           "historicoTemporadas": [],
           "clube": "Romênia"
+        },
+        {
+          "robloxId": "9534789642",
+          "username": "tharles818",
+          "displayName": "tharles_dj",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-2E516D83578B3278098CB41583707842-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "cb",
+          "funcao": "Reserva",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "historicoTemporadas": [],
+          "clube": "Romênia"
         }
       ]
     },
@@ -1682,12 +1700,12 @@
       "posicao": "st",
       "funcao": "Titular",
       "estatisticas": {
-        "goals": 0,
+        "goals": 10,
         "assists": 0,
         "cleansheets": 0,
         "motm": 0,
         "mentions": 0,
-        "matches": 0
+        "matches": 1
       },
       "historicoTemporadas": [],
       "clube": "Croácia"
@@ -3060,6 +3078,24 @@
       "historicoTemporadas": [],
       "clube": "Romênia"
     },
+    "9534789642": {
+      "robloxId": "9534789642",
+      "username": "tharles818",
+      "displayName": "tharles_dj",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-2E516D83578B3278098CB41583707842-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "cb",
+      "funcao": "Reserva",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "historicoTemporadas": [],
+      "clube": "Romênia"
+    },
     "11864492004": {
       "robloxId": "11864492004",
       "username": "Matheus_SkillerD10",
@@ -3083,5 +3119,5 @@
   "classificacoes": {},
   "rankingResultados": [],
   "competicoes": [],
-  "resultadosAtualizadosEm": "2026-12-17T18:21:38.921Z"
+  "resultadosAtualizadosEm": "2026-12-17T18:35:38.734Z"
 }
