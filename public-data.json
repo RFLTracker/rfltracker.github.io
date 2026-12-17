@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-17T13:05:23.006Z",
-  "atualizadoEm": "2026-12-17T17:33:17.719Z",
+  "atualizadoEm": "2026-12-17T17:39:32.539Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -1189,6 +1189,24 @@
           "displayName": "abcdefghijklopqrstuv",
           "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-688914EEE775F3A88B11A778AC069BA1-Png/150/150/AvatarHeadshot/Png/noFilter",
           "posicao": "mc",
+          "funcao": "Titular",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "historicoTemporadas": [],
+          "clube": "Portugal"
+        },
+        {
+          "robloxId": "5497632582",
+          "username": "gugunessofc",
+          "displayName": "guguness",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-EE7196B10B455D0F68709702DBE7CBD4-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "cb",
           "funcao": "Titular",
           "estatisticas": {
             "goals": 0,
@@ -2681,6 +2699,24 @@
       "historicoTemporadas": [],
       "clube": "Portugal"
     },
+    "5497632582": {
+      "robloxId": "5497632582",
+      "username": "gugunessofc",
+      "displayName": "guguness",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-EE7196B10B455D0F68709702DBE7CBD4-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "cb",
+      "funcao": "Titular",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "historicoTemporadas": [],
+      "clube": "Portugal"
+    },
     "8022695345": {
       "robloxId": "8022695345",
       "username": "arthuzin9800",
@@ -2866,5 +2902,5 @@
   "classificacoes": {},
   "rankingResultados": [],
   "competicoes": [],
-  "resultadosAtualizadosEm": "2026-12-17T17:33:17.842Z"
+  "resultadosAtualizadosEm": "2026-12-17T17:39:32.674Z"
 }
