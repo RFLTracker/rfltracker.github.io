@@ -1712,5 +1712,66 @@ small, .muted, .secondary, .subtitle {
 }
 
 </style>
+
+<style id="rfl-final-redesign">
+/* RFL26 FINAL REDESIGN */
+:root {
+  --bg:#1c1e26;
+  --side:#20222b;
+  --panel:#252832;
+  --border:#343845;
+  --text:#f1f3f8;
+  --muted:#a5aaba;
+  --blue:#6c7bff;
+}
+html,body {
+  background:var(--bg)!important;
+  color:var(--text)!important;
+  font-family:Inter,Roboto,Arial,sans-serif!important;
+}
+.sidebar,.topbar {
+  background:var(--side)!important;
+  border-color:var(--border)!important;
+}
+.content {max-width:1500px;padding:28px!important}
+.page-name,.heading h2 {font-weight:700!important}
+.panel,.stat-card,.club-card,.player-card {
+  background:var(--panel)!important;
+  border:1px solid var(--border)!important;
+  border-radius:12px!important;
+  box-shadow:none!important;
+}
+.club-card:hover,.player-card:hover {
+  background:var(--panel)!important;
+  border-color:var(--blue)!important;
+}
+.nav button {border-radius:9px!important}
+.nav button.active {
+  background:#4f5bd5!important;
+  color:#fff!important;
+  border-left:0!important;
+}
+.global-search input,.field {
+  border-radius:12px!important;
+  background:#252832!important;
+  border:1px solid var(--border)!important;
+}
+.fixtures-strip {
+  background:transparent!important;
+  border:0!important;
+  box-shadow:none!important;
+}
+.fixture-card {
+  background:var(--panel)!important;
+  border:1px solid var(--border)!important;
+  border-radius:10px!important;
+  box-shadow:none!important;
+}
+.stat-card strong,.detail-stat strong,.player-number,.rank,.count,
+.fixture-score,#rankingTable td:last-child {
+  color:hsl(233,91%,59%)!important;
+}
+</style>
+
 </body>
 </html>
