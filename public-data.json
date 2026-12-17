@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-17T13:05:23.006Z",
-  "atualizadoEm": "2026-12-17T14:43:30.422Z",
+  "atualizadoEm": "2026-12-17T15:12:16.981Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -1206,30 +1206,6 @@
         }
       ]
     },
-    "noruega": {
-      "nome": "Noruega",
-      "local": "",
-      "estadio": "Ullevaal Stadion",
-      "jogos": [],
-      "manager": {
-        "username": "Yukiymiupia",
-        "displayName": "Yukiymiupia",
-        "foto": null
-      },
-      "jogadores": []
-    },
-    "hungria": {
-      "nome": "Hungria",
-      "local": "",
-      "estadio": "",
-      "jogos": [],
-      "manager": {
-        "username": "Ronaldinhogaucho5825",
-        "displayName": "Genius",
-        "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-C26EE8D83B60ECEA65BDB82AA94790D7-Png/150/150/AvatarHeadshot/Png/noFilter"
-      },
-      "jogadores": []
-    },
     "crocia": {
       "nome": "Croácia",
       "local": "",
@@ -1257,36 +1233,6 @@
             "matches": 0
           },
           "clube": "Croácia"
-        }
-      ]
-    },
-    "romnia": {
-      "nome": "Romênia",
-      "local": "",
-      "estadio": "",
-      "jogos": [],
-      "manager": {
-        "username": "aairaan",
-        "displayName": "Cruel",
-        "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-38E7D26257AB81711CEC6EA26E8B4826-Png/150/150/AvatarHeadshot/Png/noFilter"
-      },
-      "jogadores": [
-        {
-          "robloxId": "11991044344",
-          "username": "Leonam_prime234",
-          "displayName": "Leonam_prime234",
-          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-003FBE483829B746455D59D58D391787-Png/150/150/AvatarHeadshot/Png/noFilter",
-          "posicao": "GK",
-          "funcao": "Titular",
-          "estatisticas": {
-            "goals": 0,
-            "assists": 0,
-            "cleansheets": 0,
-            "motm": 0,
-            "mentions": 0,
-            "matches": 0
-          },
-          "clube": "Romênia"
         }
       ]
     },
@@ -1370,6 +1316,48 @@
           "clube": "Sérvia"
         }
       ]
+    },
+    "noruega": {
+      "nome": "Noruega",
+      "local": "",
+      "estadio": "Ullevaal Stadion",
+      "jogos": [],
+      "manager": {
+        "username": "mzfee_07",
+        "displayName": "mzfe",
+        "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-1DCF16273094983D2F9346E6809B462A-Png/150/150/AvatarHeadshot/Png/noFilter"
+      },
+      "jogadores": [
+        {
+          "robloxId": "11254010234",
+          "username": "xxventin_021",
+          "displayName": "Monstrao",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-C480B76A1C7F09BFBBA28B7FDACCAC9C-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "gk",
+          "funcao": "Titular",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "clube": "Noruega"
+        }
+      ]
+    },
+    "hungria": {
+      "nome": "Hungria",
+      "local": "",
+      "estadio": "",
+      "jogos": [],
+      "manager": {
+        "username": "jwjdjahdbs",
+        "displayName": "Mega",
+        "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-32C4F9DC1EF00AB0DF55C3D6E01E8AA2-Png/150/150/AvatarHeadshot/Png/noFilter"
+      },
+      "jogadores": []
     }
   },
   "jogadores": {
@@ -2393,23 +2381,6 @@
       },
       "clube": "França"
     },
-    "11991044344": {
-      "robloxId": "11991044344",
-      "username": "Leonam_prime234",
-      "displayName": "Leonam_prime234",
-      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-003FBE483829B746455D59D58D391787-Png/150/150/AvatarHeadshot/Png/noFilter",
-      "posicao": "GK",
-      "funcao": "Titular",
-      "estatisticas": {
-        "goals": 0,
-        "assists": 0,
-        "cleansheets": 0,
-        "motm": 0,
-        "mentions": 0,
-        "matches": 0
-      },
-      "clube": "Romênia"
-    },
     "11884149682": {
       "robloxId": "11884149682",
       "username": "daniloo14253",
@@ -2477,6 +2448,23 @@
         "matches": 0
       },
       "clube": "Sérvia"
+    },
+    "11254010234": {
+      "robloxId": "11254010234",
+      "username": "xxventin_021",
+      "displayName": "Monstrao",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-C480B76A1C7F09BFBBA28B7FDACCAC9C-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "gk",
+      "funcao": "Titular",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "clube": "Noruega"
     }
   }
 }
