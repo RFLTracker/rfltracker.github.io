@@ -1880,6 +1880,188 @@ html, body, body * { font-family: 'Aksioma', sans-serif !important; }
 }
 
 </style>
+
+<style id="rfl-final-player-profile-adjustments">
+/* Popup pequeno e centralizado */
+.rfl-player-overlay {
+  position: fixed !important;
+  inset: 0 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding: 12px !important;
+  background: #000b !important;
+}
+.rfl-player-popup {
+  width: min(330px, calc(100vw - 28px)) !important;
+  max-width: 330px !important;
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: 82dvh !important;
+  border: 1px solid #414249 !important;
+  border-radius: 12px !important;
+  overflow-y: auto !important;
+}
+.rfl-player-banner { height: 82px !important; }
+.rfl-player-main { padding: 0 14px 13px !important; }
+.rfl-player-avatar {
+  width: 68px !important;
+  height: 68px !important;
+  margin-top: -34px !important;
+}
+.rfl-player-name { font-size: 17px !important; }
+.rfl-player-stats { margin-top: 12px !important; gap: 6px !important; }
+.rfl-player-stat { padding: 8px 5px !important; }
+.rfl-player-full {
+  display: block !important;
+  width: 100% !important;
+  margin-top: 12px !important;
+  padding: 7px 0 !important;
+  background: transparent !important;
+  color: #fff !important;
+  border: 0 !important;
+  text-align: right !important;
+}
+
+/* Jogadores em cinza, sem hover azul */
+#playerGrid .player-card,
+.player-list .player-card {
+  background: #303136 !important;
+  border-color: #414249 !important;
+}
+#playerGrid .player-card:hover,
+.player-list .player-card:hover {
+  background: #383940 !important;
+  border-color: #55565e !important;
+  transform: none !important;
+}
+#playerGrid .player-number,
+.player-list .player-number {
+  background: #414249 !important;
+  color: #e1e2e7 !important;
+}
+
+/* Fixtures com um único fundo */
+.fixtures-strip {
+  background: #292a30 !important;
+  border: 1px solid #414249 !important;
+  border-radius: 9px !important;
+}
+.fixtures-window, .fixtures-track, .fixture-card {
+  background: transparent !important;
+}
+.fixture-card { border: 0 !important; }
+
+/* Perfil completo */
+.rfl-fifa-profile { color: #e7e7eb; }
+.rfl-fifa-section {
+  margin-top: 16px;
+  padding: 15px;
+  background: #292a30;
+  border: 1px solid #414249;
+  border-radius: 10px;
+}
+.rfl-fifa-section h3 {
+  margin: 0 0 13px;
+  font-size: 13px;
+  color: #f0f0f2;
+}
+.rfl-radar-wrap { display: flex; justify-content: center; }
+.rfl-radar { width: 100%; max-width: 330px; overflow: visible; }
+.rfl-radar-ring {
+  fill: none;
+  stroke: #55565e;
+  stroke-width: 1;
+}
+.rfl-radar-axis { stroke: #484951; stroke-width: 1; }
+.rfl-radar-data {
+  fill: #7c83c8;
+  fill-opacity: .3;
+  stroke: #9ba1e8;
+  stroke-width: 2;
+}
+.rfl-radar-label {
+  fill: #c7c8d0;
+  font-size: 9px;
+  text-anchor: middle;
+  dominant-baseline: middle;
+}
+.rfl-position-field {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 8px;
+  padding: 14px 9px;
+  border: 1px solid #55565e;
+  border-radius: 8px;
+  background:
+    linear-gradient(90deg,transparent 49.7%,#ffffff22 50%,transparent 50.3%),
+    linear-gradient(#ffffff22 1px,transparent 1px),
+    #303b36;
+  background-size: 100% 100%,100% 50%,100% 100%;
+}
+.rfl-position {
+  min-height: 30px;
+  display: grid;
+  place-items: center;
+  border: 1px solid #ffffff35;
+  border-radius: 5px;
+  color: #d7d9dc;
+  font-size: 10px;
+  background: #ffffff0d;
+}
+.rfl-position[data-row="0"] { grid-column: 3; }
+.rfl-position[data-row="1"] { grid-column: 1; }
+.rfl-position[data-row="2"] { grid-column: 2; }
+.rfl-position[data-row="3"] { grid-column: 4; }
+.rfl-position[data-row="4"] { grid-column: 5; }
+.rfl-position[data-row="5"] { grid-column: 2; }
+.rfl-position[data-row="6"] { grid-column: 3; }
+.rfl-position[data-row="7"] { grid-column: 4; }
+.rfl-position[data-row="8"] { grid-column: 1; }
+.rfl-position[data-row="9"] { grid-column: 3; }
+.rfl-position[data-row="10"] { grid-column: 5; }
+.rfl-position.active {
+  background: #777da8;
+  border-color: #b8bce8;
+  color: white;
+  font-weight: 700;
+}
+.rfl-position-current {
+  margin: 10px 0 0;
+  color: #bfc0c8;
+  font-size: 11px;
+}
+.rfl-season-list { display: grid; gap: 9px; }
+.rfl-season {
+  padding: 11px;
+  background: #303136;
+  border: 1px solid #414249;
+  border-radius: 7px;
+}
+.rfl-season h4 { margin: 0 0 8px; font-size: 12px; }
+.rfl-season-clubs { display: flex; flex-wrap: wrap; gap: 7px; }
+.rfl-season-clubs span {
+  padding: 6px 9px;
+  background: #414249;
+  border-radius: 5px;
+  font-size: 11px;
+}
+.rfl-season-clubs small,.rfl-history-empty {
+  color: #aeb0b8;
+  font-size: 11px;
+}
+@media(max-width:700px) {
+  .rfl-player-overlay { padding: 12px !important; align-items: center !important; }
+  .rfl-player-popup {
+    width: min(330px, calc(100vw - 28px)) !important;
+    min-height: 0 !important;
+    max-height: 82dvh !important;
+    border-radius: 12px !important;
+  }
+  .rfl-player-banner { height: 82px !important; }
+}
+</style>
+
 </head>
 <body>
 <button class="hamburger" id="menuToggle" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span><span></span></button>
@@ -2873,36 +3055,121 @@ footer {
       ['Menções','mentions']
     ];
 
+    const values = stats.map(([label,key]) => {
+      const value = Math.max(0, Number(num(p,key)) || 0);
+      const max = Math.max(1, ...DB.players.map(x => Number(x.estatisticas?.[key]) || 0));
+      return {label, value, ratio: value / max};
+    });
+
+    const cx = 150, cy = 125, radius = 91;
+    const points = values.map((v,i) => {
+      const angle = -Math.PI/2 + i * Math.PI*2/values.length;
+      return `${cx + Math.cos(angle)*radius*v.ratio},${cy + Math.sin(angle)*radius*v.ratio}`;
+    }).join(' ');
+
+    const rings = [0.25,0.5,0.75,1].map(scale => {
+      const coords = values.map((_,i) => {
+        const angle = -Math.PI/2 + i * Math.PI*2/values.length;
+        return `${cx + Math.cos(angle)*radius*scale},${cy + Math.sin(angle)*radius*scale}`;
+      }).join(' ');
+      return `<polygon points="${coords}" class="rfl-radar-ring"/>`;
+    }).join('');
+
+    const radarLabels = values.map((v,i) => {
+      const angle = -Math.PI/2 + i * Math.PI*2/values.length;
+      const x = cx + Math.cos(angle)*115;
+      const y = cy + Math.sin(angle)*115;
+      return `<text x="${x}" y="${y}" class="rfl-radar-label">${v.label}</text>`;
+    }).join('');
+
+    const positions = [
+      ['GK','GOL'],['LB','LE'],['CB','ZAG'],['CB','ZAG'],['RB','LD'],
+      ['CDM','VOL'],['CM','MC'],['CAM','MEI'],
+      ['LW','PE'],['ST','ATA'],['RW','PD']
+    ];
+    const current = String(p.posicao || '').toUpperCase();
+    const positionGrid = positions.map(([code,label],i) => {
+      const active = current === code || (code === 'CB' && current === 'ZAG');
+      return `<span class="rfl-position ${active ? 'active' : ''}" data-row="${i}">${label}</span>`;
+    }).join('');
+
+    const seasons = Array.isArray(p.historicoTemporadas)
+      ? p.historicoTemporadas : [];
+
+    const seasonHTML = seasons.length
+      ? seasons.map(item => {
+          const season = typeof item === 'string' ? item : (item.temporada || item.season || 'Temporada');
+          const clubs = typeof item === 'object'
+            ? (Array.isArray(item.clubes) ? item.clubes : (item.clube ? [item.clube] : []))
+            : [];
+          const clubNames = clubs.map(c => typeof c === 'string' ? c : (c.nome || c.clube || ''))
+            .filter(Boolean);
+          return `<article class="rfl-season">
+            <h4>${esc(season)}</h4>
+            <div class="rfl-season-clubs">
+              ${clubNames.length
+                ? clubNames.map(c => `<span>${esc(c)}</span>`).join('')
+                : '<small>Nenhum clube registrado nesta temporada.</small>'}
+            </div>
+          </article>`;
+        }).join('')
+      : '<p class="rfl-history-empty">Nenhum histórico de temporadas registrado.</p>';
+
     $('detailContent').innerHTML = `
       <div class="rfl-fifa-profile">
         <button class="rfl-fifa-back" type="button" id="rflFifaBack">← Voltar</button>
+
         <section class="rfl-fifa-hero">
           <div class="rfl-fifa-player">
             <img src="${avatar(p)}" alt="" onerror="this.style.opacity='.25'">
-            <h2>${esc(playerName(p))}</h2>
-            <p>@${esc(p.username || '')}</p>
-            <p>${esc(p.clube || 'Clube não informado')}</p>
-            <p>${esc(p.posicao || 'Posição não definida')} · ${esc(p.funcao || 'Função não definida')}</p>
+            <div>
+              <h2>${esc(playerName(p))}</h2>
+              <p>@${esc(p.username || '')}</p>
+              <p>${esc(p.clube || 'Clube não informado')}</p>
+              <p>${esc(p.posicao || 'Posição não definida')} · ${esc(p.funcao || 'Função não definida')}</p>
+            </div>
           </div>
           <div class="rfl-fifa-overview">
             ${stats.slice(0,3).map(([label,key]) => `
               <div class="rfl-fifa-metric">
-                <strong>${num(p,key)}</strong>
-                <span>${label}</span>
-              </div>
-            `).join('')}
+                <strong>${num(p,key)}</strong><span>${label}</span>
+              </div>`).join('')}
           </div>
         </section>
+
+        <section class="rfl-fifa-section">
+          <h3>Rede de atributos</h3>
+          <div class="rfl-radar-wrap">
+            <svg class="rfl-radar" viewBox="0 0 300 250" role="img" aria-label="Gráfico de atributos">
+              ${rings}
+              ${values.map((_,i) => {
+                const a = -Math.PI/2 + i*Math.PI*2/values.length;
+                return `<line x1="${cx}" y1="${cy}" x2="${cx+Math.cos(a)*radius}" y2="${cy+Math.sin(a)*radius}" class="rfl-radar-axis"/>`;
+              }).join('')}
+              <polygon points="${points}" class="rfl-radar-data"/>
+              ${radarLabels}
+            </svg>
+          </div>
+        </section>
+
+        <section class="rfl-fifa-section">
+          <h3>Posições em campo</h3>
+          <div class="rfl-position-field">${positionGrid}</div>
+          <p class="rfl-position-current">Posição registrada: <strong>${esc(p.posicao || 'Não definida')}</strong></p>
+        </section>
+
         <section class="rfl-fifa-section">
           <h3>Estatísticas do jogador</h3>
           <div class="rfl-fifa-stats">
             ${stats.map(([label,key]) => `
-              <div class="rfl-fifa-stat">
-                <span>${label}</span>
-                <strong>${num(p,key)}</strong>
-              </div>
+              <div class="rfl-fifa-stat"><span>${label}</span><strong>${num(p,key)}</strong></div>
             `).join('')}
           </div>
+        </section>
+
+        <section class="rfl-fifa-section">
+          <h3>Histórico de clubes por temporada</h3>
+          <div class="rfl-season-list">${seasonHTML}</div>
         </section>
       </div>`;
 
