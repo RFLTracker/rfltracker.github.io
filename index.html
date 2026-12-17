@@ -499,7 +499,7 @@ footer{padding:35px}
 
 <section class="fixtures-strip" aria-label="Próximas partidas">
   <div class="fixtures-strip-head">
-    <span>FIXTURES</span>
+    <span></span>
     <span id="fixturesCount">0 PARTIDAS</span>
   </div>
   <div class="fixtures-window">
@@ -737,13 +737,13 @@ function renderFixtures(fixtures){
   const casa=f.casa||'Clube',fora=f.fora||'Clube';
   const crestCasa=teamCrestUrl(casa),crestFora=teamCrestUrl(fora);
   return `<article class="fixture-card">
-  <div class="fixture-group">GROUP ${esc(f.grupo||'-')}</div>
+  <div class="fixture-group">GRUPO ${esc(f.grupo||'-')}</div>
   <div class="fixture-teams">
    <div class="fixture-side">${crestCasa?`<img class="fixture-crest" src="${crestCasa}" alt="" onerror="this.style.display='none'">`:''}<strong>${esc(casa)}</strong></div>
    <span class="fixture-time">${esc(f.horario||'Horário')}</span>
    <div class="fixture-side fixture-side-away"><strong>${esc(fora)}</strong>${crestFora?`<img class="fixture-crest" src="${crestFora}" alt="" onerror="this.style.display='none'">`:''}</div>
   </div>
-  <div class="fixture-date">${esc(f.data||'Data a definir')}</div>
+  
  </article>`;
  }).join('');
  track.innerHTML=cards;
