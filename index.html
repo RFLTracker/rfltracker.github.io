@@ -441,7 +441,25 @@ footer{padding:35px}
 .ranking-player-avatar{width:36px;height:36px;flex:0 0 36px;border-radius:50%;object-fit:cover;background:#292a30}
 .ranking-player-cell span{display:flex;min-width:0;flex-direction:column}
 .ranking-player-cell small{color:var(--muted);font-size:10px;margin-top:4px}
-\n</style>
+\n/* ESCUDOS RFL */
+.club-card-title{display:flex;align-items:center;gap:10px}
+.club-crest{width:23px!important;height:23px!important;max-width:23px;object-fit:contain;flex:0 0 23px}
+.club-detail-title{display:flex;align-items:center;gap:16px}
+.club-detail-crest{width:23px!important;height:23px!important;min-width:23px;max-width:23px;object-fit:contain;flex:0 0 23px;border-radius:0!important}
+.global-club-crest{width:23px!important;height:23px!important;object-fit:contain;flex:0 0 23px}
+.fixture-teams{display:grid!important;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:7px;white-space:normal!important}
+.fixture-side{display:flex;align-items:center;gap:6px;min-width:0}
+.fixture-side strong{font-size:11px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.fixture-side-away{justify-content:flex-end}
+.fixture-crest{width:23px;height:23px;object-fit:contain;flex:0 0 23px}
+.fixture-time{font-size:11px;font-weight:800;color:#a6adff;white-space:nowrap}
+.fixture-teams span{margin:0!important}
+@media(max-width:700px){
+ .club-detail-crest{width:23px;height:23px;flex-basis:23px}
+ .fixture-crest{width:20px;height:20px;flex-basis:20px}
+ .fixture-side strong{font-size:10px}
+}
+</style>
 </head>
 <body>
 <div class="app">
@@ -856,23 +874,3 @@ init();
 </script>
 </body>
 </html>
-
-
-/* ESCUDOS RFL */
-.club-card-title{display:flex;align-items:center;gap:10px}
-.club-crest{width:23px!important;height:23px!important;max-width:23px;object-fit:contain;flex:0 0 23px}
-.club-detail-title{display:flex;align-items:center;gap:16px}
-.club-detail-crest{width:23px!important;height:23px!important;min-width:23px;max-width:23px;object-fit:contain;flex:0 0 23px;border-radius:0!important}
-.global-club-crest{width:23px!important;height:23px!important;object-fit:contain;flex:0 0 23px}
-.fixture-teams{display:grid!important;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:7px;white-space:normal!important}
-.fixture-side{display:flex;align-items:center;gap:6px;min-width:0}
-.fixture-side strong{font-size:11px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.fixture-side-away{justify-content:flex-end}
-.fixture-crest{width:23px;height:23px;object-fit:contain;flex:0 0 23px}
-.fixture-time{font-size:11px;font-weight:800;color:#a6adff;white-space:nowrap}
-.fixture-teams span{margin:0!important}
-@media(max-width:700px){
- .club-detail-crest{width:23px;height:23px;flex-basis:23px}
- .fixture-crest{width:20px;height:20px;flex-basis:20px}
- .fixture-side strong{font-size:10px}
-}
