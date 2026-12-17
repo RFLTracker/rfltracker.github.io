@@ -2072,6 +2072,45 @@ html, body, body * { font-family: 'Aksioma', sans-serif !important; }
 #breadcrumbCurrent{color:#fff}
 </style>
 
+
+<style id="rfl-mobile-tap-fix">
+.hamburger{
+ position:fixed!important;
+ top:16px!important;left:16px!important;
+ z-index:100!important;
+ -webkit-tap-highlight-color:transparent!important;
+ user-select:none!important;-webkit-user-select:none!important;
+ touch-action:manipulation;
+}
+@media(max-width:650px){
+ .hamburger{top:11px!important;left:12px!important}
+}
+button,.nav button,.rfl-breadcrumb button,.nav-group summary{
+ -webkit-tap-highlight-color:transparent!important;
+ -webkit-touch-callout:none!important;
+ user-select:none!important;
+ -webkit-user-select:none!important;
+}
+button:focus,button:focus-visible,
+.nav button:focus,.nav button:focus-visible,
+.rfl-breadcrumb button:focus,
+.rfl-breadcrumb button:focus-visible{
+ outline:none!important;
+ box-shadow:none!important;
+}
+.nav>button.active,.nav-submenu button.active{
+ background:#383940!important;
+ border:0!important;
+ box-shadow:none!important;
+}
+.rfl-breadcrumb{gap:8px}
+#breadcrumbCurrent:empty,
+.rfl-breadcrumb span:has(+ #breadcrumbCurrent:empty){display:none!important}
+.fixtures-strip,.fixtures-strip-head,.fixtures-window,.fixtures-track,.fixture-card{
+ border:0!important;
+}
+</style>
+
 </head>
 <body>
 <button class="hamburger" id="menuToggle" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span><span></span></button>
@@ -2235,7 +2274,7 @@ function go(page){
  document.querySelectorAll('[data-page]').forEach(b=>b.classList.toggle('active',b.dataset.page===page));
  const names={dashboard:'Dashboard',clubs:'Clubes',players:'Jogadores',rankings:'Rankings',standings:'Classificação',competitions:'Competições',detail:'Perfil'};
  $('pageName').setAttribute('aria-label',names[page]||'RFL');
- const breadcrumbNames={dashboard:'Jogos',clubs:'Equipes',players:'Jogadores',rankings:'Rankings',standings:'Classificação',competitions:'Competições',detail:'Perfil'};
+ const breadcrumbNames={dashboard:'',clubs:'Equipes',players:'Jogadores',rankings:'Rankings',standings:'Classificação',competitions:'Competições',detail:'Perfil'};
  const breadcrumbCurrent=$('breadcrumbCurrent');
  if(breadcrumbCurrent)breadcrumbCurrent.textContent=breadcrumbNames[page]||'RFL';
  const oldBack=$('backButton');
