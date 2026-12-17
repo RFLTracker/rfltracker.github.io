@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-17T13:05:23.006Z",
-  "atualizadoEm": "2026-12-17T17:08:19.642Z",
+  "atualizadoEm": "2026-12-17T17:18:28.037Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -1476,7 +1476,26 @@
         "displayName": "Mega",
         "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-32C4F9DC1EF00AB0DF55C3D6E01E8AA2-Png/150/150/AvatarHeadshot/Png/noFilter"
       },
-      "jogadores": []
+      "jogadores": [
+        {
+          "robloxId": "3763348754",
+          "username": "CAIOVEIGA5",
+          "displayName": "Caiomelhorcbdotcs",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-538B278AF1B886CC673F65A75370B8BD-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "cb",
+          "funcao": "Titular",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "historicoTemporadas": [],
+          "clube": "Romênia"
+        }
+      ]
     },
     "hungria": {
       "nome": "Hungria",
@@ -1887,6 +1906,24 @@
       },
       "historicoTemporadas": [],
       "clube": "Suiça"
+    },
+    "3763348754": {
+      "robloxId": "3763348754",
+      "username": "CAIOVEIGA5",
+      "displayName": "Caiomelhorcbdotcs",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-538B278AF1B886CC673F65A75370B8BD-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "cb",
+      "funcao": "Titular",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "historicoTemporadas": [],
+      "clube": "Romênia"
     },
     "4119732858": {
       "robloxId": "4119732858",
@@ -2721,5 +2758,5 @@
   "classificacoes": {},
   "rankingResultados": [],
   "competicoes": [],
-  "resultadosAtualizadosEm": "2026-12-17T17:08:19.750Z"
+  "resultadosAtualizadosEm": "2026-12-17T17:18:28.191Z"
 }
