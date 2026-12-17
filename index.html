@@ -3093,27 +3093,42 @@ footer {
       return `<span class="rfl-position ${active ? 'active' : ''}" data-row="${i}">${label}</span>`;
     }).join('');
 
-    const seasons = Array.isArray(p.historicoTemporadas)
-      ? p.historicoTemporadas : [];
-
-    const seasonHTML = seasons.length
-      ? seasons.map(item => {
-          const season = typeof item === 'string' ? item : (item.temporada || item.season || 'Temporada');
-          const clubs = typeof item === 'object'
-            ? (Array.isArray(item.clubes) ? item.clubes : (item.clube ? [item.clube] : []))
-            : [];
-          const clubNames = clubs.map(c => typeof c === 'string' ? c : (c.nome || c.clube || ''))
-            .filter(Boolean);
-          return `<article class="rfl-season">
-            <h4>${esc(season)}</h4>
-            <div class="rfl-season-clubs">
-              ${clubNames.length
-                ? clubNames.map(c => `<span>${esc(c)}</span>`).join('')
-                : '<small>Nenhum clube registrado nesta temporada.</small>'}
-            </div>
-          </article>`;
-        }).join('')
-      : '<p class="rfl-history-empty">Nenhum histórico de temporadas registrado.</p>';
+    const seasons = Array.isArray(p.historicoTemporadas) ? p.historicoTemporadas.slice() : [];
+    const normalizeClubs = item => {
+      const raw = item && typeof item === 'object'
+        ? (Array.isArray(item.clubes) ? item.clubes : (item.clube ? [item.clube] : [])) : [];
+      return raw.map(c => typeof c === 'string' ? c : (c.nome || c.clube || ''))
+        .map(c => String(c).trim()).filter(Boolean);
+    };
+    const currentClub = String(p.clube || '').trim();
+    if (!seasons.length) {
+      seasons.push({temporada:'Atual', clubes:[currentClub || 'Sem clube']});
+    } else if (currentClub && !seasons.some(item => normalizeClubs(item).includes(currentClub))) {
+      seasons.push({temporada:'Atual', clubes:[currentClub]});
+    }
+    const timeline = seasons.map((item,i) => ({
+      season: typeof item === 'string' ? item : (item.temporada || item.season || `Temporada ${i+1}`),
+      club: normalizeClubs(item).join(' / ') || 'Sem clube'
+    }));
+    const chartW = 560, chartH = 190, left = 34, right = 526;
+    const clubNames = [...new Set(timeline.map(x => x.club))];
+    const chartPoints = timeline.map((item,i) => {
+      const x = timeline.length === 1 ? chartW/2 : left + i*(right-left)/(timeline.length-1);
+      const y = 48 + clubNames.indexOf(item.club) * Math.min(25, 92/Math.max(1,clubNames.length-1));
+      return {...item,x,y};
+    });
+    const linePoints = chartPoints.map(pt => `${pt.x},${pt.y}`).join(' ');
+    const seasonHTML = `<div class="rfl-club-timeline">
+      <svg viewBox="0 0 ${chartW} ${chartH}" role="img" aria-label="Histórico de clubes por temporada">
+        <line x1="24" y1="150" x2="536" y2="150" class="rfl-timeline-axis"/>
+        ${chartPoints.length > 1 ? `<polyline points="${linePoints}" class="rfl-timeline-line"/>` : ''}
+        ${chartPoints.map(pt => `<g class="rfl-timeline-point">
+          <circle cx="${pt.x}" cy="${pt.y}" r="5"/>
+          <text x="${pt.x}" y="${Math.min(132,pt.y+22)}" text-anchor="middle">${esc(pt.club)}</text>
+          <text x="${pt.x}" y="174" text-anchor="middle" class="rfl-timeline-season">${esc(pt.season)}</text>
+        </g>`).join('')}
+      </svg>
+    </div>`;
 
     $('detailContent').innerHTML = `
       <div class="rfl-fifa-profile">
@@ -3152,11 +3167,6 @@ footer {
           </div>
         </section>
 
-        <section class="rfl-fifa-section">
-          <h3>Posições em campo</h3>
-          <div class="rfl-position-field">${positionGrid}</div>
-          <p class="rfl-position-current">Posição registrada: <strong>${esc(p.posicao || 'Não definida')}</strong></p>
-        </section>
 
         <section class="rfl-fifa-section">
           <h3>Estatísticas do jogador</h3>
@@ -3238,6 +3248,69 @@ footer {
 })();
 </script>
 
+
+
+<style id="rfl-discord-gray-final">
+.rfl-player-overlay {
+  background:rgba(0,0,0,.48)!important;
+  backdrop-filter:none!important;
+  -webkit-backdrop-filter:none!important;
+}
+.rfl-player-popup {
+  width:min(390px,calc(100vw - 32px))!important;
+  max-width:390px!important;
+}
+.rfl-player-main { padding-left:18px!important; padding-right:18px!important; }
+
+.rfl-fifa-stats {
+  display:flex!important; flex-direction:column!important; gap:8px!important;
+}
+.rfl-fifa-stat {
+  width:100%!important; display:flex!important; align-items:center!important;
+  justify-content:space-between!important; text-align:left!important;
+  padding:10px 13px!important;
+}
+
+/* Cinza Discord nos cartões e quadrados */
+:root {
+  --bg:#303136!important; --side:#303136!important;
+  --panel:#303136!important; --border:#414249!important; --hover:#383940!important;
+}
+body { background:#303136!important; }
+.panel,.club-card,.player-card,.stat-card,.detail-stat,.rfl-fifa-stat,
+.rfl-season,.rfl-player-stat,.search-results,.search-results button,
+.table-wrap tbody tr,.fixture-card,.competition-card,.rank-card,.roster-card,
+[class*="player-row"],[class*="club-row"],[class*="stat-box"],[class*="info-card"] {
+  background:#232428!important; background-image:none!important;
+  border-color:#414249!important; box-shadow:none!important;
+}
+.fixtures-strip { background:#303136!important; border:0!important; }
+.fixtures-track { background:transparent!important; }
+.fixture-card {
+  background:#232428!important; border:1px solid #414249!important;
+  border-radius:10px!important; padding:12px!important;
+}
+.fixture-group { color:#b5bac1!important; }
+
+.rfl-club-timeline {
+  width:100%; overflow-x:auto; background:#232428;
+  border:1px solid #414249; border-radius:10px; padding:8px;
+}
+.rfl-club-timeline svg { display:block; width:100%; min-width:300px; height:auto; }
+.rfl-timeline-axis { stroke:#414249; stroke-width:1.5; }
+.rfl-timeline-line {
+  fill:none; stroke:#8b8d94; stroke-width:2.5;
+  stroke-linecap:round; stroke-linejoin:round;
+}
+.rfl-timeline-point circle { fill:#b5bac1; stroke:#232428; stroke-width:2; }
+.rfl-timeline-point text { fill:#e3e5e8; font-size:10px; }
+.rfl-timeline-point .rfl-timeline-season { fill:#aeb2b9; font-size:9px; }
+
+.nav button.active,.nav-submenu button.active,.toolbar input,.toolbar select,
+.global-search input,.field,.back,.hamburger {
+  background-color:#383940!important; border-color:#414249!important;
+}
+</style>
 
 </body>
 </html>
