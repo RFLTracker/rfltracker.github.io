@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-17T13:05:23.006Z",
-  "atualizadoEm": "2026-12-17T17:57:32.948Z",
+  "atualizadoEm": "2026-12-17T17:58:46.670Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -1584,6 +1584,24 @@
           },
           "historicoTemporadas": [],
           "clube": "Romênia"
+        },
+        {
+          "robloxId": "4375439533",
+          "username": "Bananadoce162gotoso",
+          "displayName": "Unknown",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-B698A11EC2279670D528305FCE1A8EFB-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "gk",
+          "funcao": "Titular",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "historicoTemporadas": [],
+          "clube": "Romênia"
         }
       ]
     },
@@ -2932,11 +2950,29 @@
       },
       "historicoTemporadas": [],
       "clube": "Romênia"
+    },
+    "4375439533": {
+      "robloxId": "4375439533",
+      "username": "Bananadoce162gotoso",
+      "displayName": "Unknown",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-B698A11EC2279670D528305FCE1A8EFB-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "gk",
+      "funcao": "Titular",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "historicoTemporadas": [],
+      "clube": "Romênia"
     }
   },
   "partidas": [],
   "classificacoes": {},
   "rankingResultados": [],
   "competicoes": [],
-  "resultadosAtualizadosEm": "2026-12-17T17:57:33.084Z"
+  "resultadosAtualizadosEm": "2026-12-17T17:58:46.772Z"
 }
