@@ -3431,6 +3431,37 @@ footer {
     } else if (currentClub && !seasons.some(item => normalizeClubs(item).includes(currentClub))) {
       seasons.push({temporada:'Atual', clubes:[currentClub]});
     }
+    const positionKey = String(p.posicao || '').trim().toLowerCase();
+    const positionPeers = DB.players.filter(x =>
+      x !== p && String(x.posicao || '').trim().toLowerCase() === positionKey
+    );
+    const performanceGroups = {
+      attack: [['Gols','goals'],['Assistências','assists']],
+      defense: [['Clean sheets','cleansheets']],
+      overall: [['Jogos','matches'],['MOTM','motm'],['Menções','mentions']]
+    };
+    const averageFor = key => positionPeers.length
+      ? positionPeers.reduce((sum,x) => sum + num(x,key),0) / positionPeers.length
+      : 0;
+    const performanceHTML = Object.entries(performanceGroups).map(([group,items],index) => `
+      <div class="rfl-performance-group ${index === 0 ? 'active' : ''}" data-performance="${group}">
+        ${items.map(([label,key]) => {
+          const value = num(p,key);
+          const average = averageFor(key);
+          const max = Math.max(1,value,average);
+          return `<div class="rfl-performance-row">
+            <div class="rfl-performance-heading">
+              <span>${label}</span><strong>${value}</strong>
+            </div>
+            <div class="rfl-performance-track">
+              <span class="rfl-performance-player" style="width:${Math.min(100,value/max*100)}%"></span>
+              <span class="rfl-performance-average" style="left:${Math.min(100,average/max*100)}%"></span>
+            </div>
+            <small>Média da posição: ${average.toFixed(1)}</small>
+          </div>`;
+        }).join('')}
+      </div>`).join('');
+
     const timeline = seasons.map((item,i) => ({
       season: typeof item === 'string' ? item : (item.temporada || item.season || `Temporada ${i+1}`),
       club: normalizeClubs(item).join(' / ') || 'Sem clube'
@@ -3458,6 +3489,24 @@ footer {
     $('detailContent').innerHTML = `
       <div class="rfl-fifa-profile">
         <button class="rfl-fifa-back" type="button" id="rflFifaBack">← Voltar</button>
+
+
+        <section class="rfl-euro24-banner">
+          <div class="rfl-euro24-brand">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/UEFA_Euro_2024_logo.svg"
+                 alt="Logo oficial UEFA EURO 2024">
+            <div>
+              <span>GERMANY</span>
+              <strong>PLAYER PROFILE</strong>
+            </div>
+          </div>
+          <div class="rfl-euro24-player">
+            <span>${esc(p.clube || 'SELEÇÃO NÃO INFORMADA')}</span>
+            <h2>${esc(playerName(p))}</h2>
+            <p>@${esc(p.username || '')} · ${esc(p.posicao || 'Posição não definida')}</p>
+          </div>
+          <div class="rfl-euro24-season">EURO 2024</div>
+        </section>
 
         <section class="rfl-fifa-hero">
           <div class="rfl-fifa-player">
@@ -3493,6 +3542,27 @@ footer {
         </section>
 
 
+        <section class="rfl-fifa-section rfl-performance-analysis">
+          <div class="rfl-analysis-title">
+            <div><span>PLAYER ANALYTICS</span><h3>Análise de desempenho</h3></div>
+            <small>${positionPeers.length ? `Comparação com ${positionPeers.length} jogador(es) da mesma posição` : 'Sem outros jogadores da mesma posição'}</small>
+          </div>
+          <div class="rfl-performance-tabs">
+            <button type="button" class="active" data-performance-tab="attack">Ataque</button>
+            <button type="button" data-performance-tab="defense">Defesa</button>
+            <button type="button" data-performance-tab="overall">Geral</button>
+          </div>
+          ${performanceHTML}
+          <div class="rfl-analysis-extras">
+            <div><span>Forma recente</span><strong>Sem dados registrados</strong></div>
+            <div><span>Valor de mercado</span><strong>Sem dados registrados</strong></div>
+          </div>
+          <div class="rfl-analysis-legend">
+            <span><i class="rfl-legend-player"></i> Jogador</span>
+            <span><i class="rfl-legend-average"></i> Média da posição</span>
+          </div>
+        </section>
+
         <section class="rfl-fifa-section">
 
           <div class="rfl-fifa-stats">
@@ -3507,6 +3577,15 @@ footer {
           <div class="rfl-season-list">${seasonHTML}</div>
         </section>
       </div>`;
+
+    document.querySelectorAll('[data-performance-tab]').forEach(button => {
+      button.addEventListener('click', () => {
+        document.querySelectorAll('[data-performance-tab]').forEach(item => item.classList.remove('active'));
+        document.querySelectorAll('[data-performance]').forEach(item => item.classList.remove('active'));
+        button.classList.add('active');
+        document.querySelector(`[data-performance="${button.dataset.performanceTab}"]`)?.classList.add('active');
+      });
+    });
 
     $('rflFifaBack').addEventListener('click', () => go('players'));
     go('detail');
@@ -4225,5 +4304,111 @@ html > #menuToggle {
 }
 </style>
 
-</body>
+
+<style id="rfl-euro24-profile">
+.rfl-euro24-banner {
+  position:relative;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
+  min-height:220px;
+  margin:0 0 17px;
+  padding:25px 30px;
+  overflow:hidden;
+  border:1px solid #343b68;
+  border-radius:13px;
+  color:#fff;
+  background:
+    radial-gradient(ellipse at 85% 110%,#244d91 0,transparent 48%),
+    linear-gradient(115deg,#071344,#102d70 65%,#071344);
+}
+.rfl-euro24-brand {
+  display:flex;
+  align-items:center;
+  gap:15px;
+  z-index:1;
+}
+.rfl-euro24-brand img {
+  width:115px;
+  max-height:125px;
+  object-fit:contain;
+  filter:drop-shadow(0 3px 8px #0008);
+}
+.rfl-euro24-brand div {display:flex;flex-direction:column;gap:5px}
+.rfl-euro24-brand span {font-size:10px;letter-spacing:3px;color:#d8e4ff}
+.rfl-euro24-brand strong {font-size:12px;letter-spacing:1px}
+.rfl-euro24-player {
+  z-index:1;
+  text-align:right;
+}
+.rfl-euro24-player span {
+  font-size:10px;
+  letter-spacing:2px;
+  color:#d8e4ff;
+}
+.rfl-euro24-player h2 {
+  margin:7px 0;
+  font-size:clamp(22px,4vw,36px);
+  color:#fff;
+}
+.rfl-euro24-player p {margin:0;color:#d4def7;font-size:12px}
+.rfl-euro24-season {
+  position:absolute;
+  bottom:12px;
+  left:30px;
+  color:#ffffff80;
+  font-size:9px;
+  letter-spacing:3px;
+}
+@media(max-width:600px) {
+  .rfl-euro24-banner {
+    min-height:190px;
+    padding:18px;
+    align-items:flex-start;
+    flex-direction:column;
+    gap:12px;
+  }
+  .rfl-euro24-brand img {width:76px;max-height:85px}
+  .rfl-euro24-player {text-align:left}
+  .rfl-euro24-season {left:auto;right:15px}
+}
+</style>
+
+
+<style id="rfl-performance-analysis-style">
+.rfl-performance-analysis {padding:22px !important}
+.rfl-analysis-title {display:flex;justify-content:space-between;align-items:flex-end;gap:12px;margin-bottom:20px}
+.rfl-analysis-title span {font-size:9px;letter-spacing:2px;color:#a9b8df}
+.rfl-analysis-title h3 {margin:5px 0 0;color:#fff;font-size:20px}
+.rfl-analysis-title small {color:#a5a5ad;font-size:11px;text-align:right}
+.rfl-performance-tabs {display:flex;gap:8px;margin-bottom:20px}
+.rfl-performance-tabs button {border:1px solid #414249;background:#2b2d31;color:#ddd;padding:9px 17px;border-radius:7px;cursor:pointer}
+.rfl-performance-tabs button.active {background:#244d91;border-color:#527ac0;color:#fff}
+.rfl-performance-group {display:none}
+.rfl-performance-group.active {display:block}
+.rfl-performance-row {margin:17px 0}
+.rfl-performance-heading {display:flex;justify-content:space-between;color:#eee;font-size:13px;margin-bottom:8px}
+.rfl-performance-track {height:9px;border-radius:20px;background:#17181b;position:relative;overflow:visible}
+.rfl-performance-player {display:block;height:100%;border-radius:20px;background:linear-gradient(90deg,#315da8,#7ba5ed)}
+.rfl-performance-average {position:absolute;top:-4px;width:3px;height:17px;background:#f0c66b;border-radius:3px}
+.rfl-performance-row small {display:block;color:#a5a5ad;font-size:10px;margin-top:7px}
+.rfl-analysis-extras {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:24px}
+.rfl-analysis-extras div {background:#222328;border:1px solid #383940;border-radius:9px;padding:14px}
+.rfl-analysis-extras span,.rfl-analysis-extras strong {display:block}
+.rfl-analysis-extras span {color:#aaa;font-size:11px;margin-bottom:8px}
+.rfl-analysis-extras strong {color:#e5e5e8;font-size:12px}
+.rfl-analysis-legend {display:flex;gap:18px;margin-top:17px;color:#aaa;font-size:10px}
+.rfl-analysis-legend span {display:flex;align-items:center;gap:6px}
+.rfl-analysis-legend i {width:9px;height:9px;border-radius:50%;display:inline-block}
+.rfl-legend-player {background:#7ba5ed}
+.rfl-legend-average {background:#f0c66b}
+@media(max-width:600px) {
+  .rfl-analysis-title {align-items:flex-start;flex-direction:column}
+  .rfl-analysis-title small {text-align:left}
+  .rfl-analysis-extras {grid-template-columns:1fr}
+  .rfl-performance-tabs button {flex:1;padding:9px 5px}
+}
+</style>
+\n</body>
 </html>
