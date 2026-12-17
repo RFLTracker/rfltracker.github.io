@@ -777,6 +777,28 @@ h1::after,
   box-shadow:none!important;
 }
 
+
+/* Remover linhas e detalhes azuis decorativos de títulos e números */
+.badge::before,
+.badge::after,
+.stat-card::before,
+.stat-card::after,
+.stat-card strong::before,
+.stat-card strong::after,
+.detail-stat::before,
+.detail-stat::after,
+.detail-stat strong::before,
+.detail-stat strong::after,
+.season::before,
+.season::after,
+h1::after,h2::after,h3::after {
+  content:none!important;
+  display:none!important;
+  background:none!important;
+  box-shadow:none!important;
+  border:0!important;
+}
+
 </style>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
