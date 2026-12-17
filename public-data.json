@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-17T13:05:23.006Z",
-  "atualizadoEm": "2026-12-17T17:08:15.237Z",
+  "atualizadoEm": "2026-12-17T17:08:19.642Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -1171,6 +1171,24 @@
           "displayName": "Yashin",
           "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-AEE44491FB801D12EB7F0C89819DB813-Png/150/150/AvatarHeadshot/Png/noFilter",
           "posicao": "cb",
+          "funcao": "Titular",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "historicoTemporadas": [],
+          "clube": "Portugal"
+        },
+        {
+          "robloxId": "7658866618",
+          "username": "Art_bisonho",
+          "displayName": "abcdefghijklopqrstuv",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-688914EEE775F3A88B11A778AC069BA1-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "mc",
           "funcao": "Titular",
           "estatisticas": {
             "goals": 0,
@@ -2536,6 +2554,24 @@
       "historicoTemporadas": [],
       "clube": "Portugal"
     },
+    "7658866618": {
+      "robloxId": "7658866618",
+      "username": "Art_bisonho",
+      "displayName": "abcdefghijklopqrstuv",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-688914EEE775F3A88B11A778AC069BA1-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "mc",
+      "funcao": "Titular",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "historicoTemporadas": [],
+      "clube": "Portugal"
+    },
     "8022695345": {
       "robloxId": "8022695345",
       "username": "arthuzin9800",
@@ -2685,5 +2721,5 @@
   "classificacoes": {},
   "rankingResultados": [],
   "competicoes": [],
-  "resultadosAtualizadosEm": "2026-12-17T17:08:15.389Z"
+  "resultadosAtualizadosEm": "2026-12-17T17:08:19.750Z"
 }
