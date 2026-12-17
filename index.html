@@ -436,7 +436,12 @@ footer{padding:35px}
 .fixtures-strip-head{margin-bottom:12px!important}
 .fixture-card{background:transparent!important;border:0!important;border-bottom:1px solid var(--border)!important;border-radius:0!important;padding:10px 8px!important}
 
-</style>
+
+.ranking-player-cell{display:flex;align-items:center;gap:10px;min-width:0}
+.ranking-player-avatar{width:36px;height:36px;flex:0 0 36px;border-radius:50%;object-fit:cover;background:#292a30}
+.ranking-player-cell span{display:flex;min-width:0;flex-direction:column}
+.ranking-player-cell small{color:var(--muted);font-size:10px;margin-top:4px}
+\n</style>
 </head>
 <body>
 <div class="app">
@@ -586,6 +591,7 @@ const playerName=p=>p.displayName||p.username||'Jogador';
 
 
 const menuToggle=$('menuToggle'),mainMenu=$('mainMenu'),menuBackdrop=$('menuBackdrop');
+document.body.appendChild(menuToggle);
 function closeMenu(){mainMenu.classList.remove('menu-open');menuBackdrop.classList.remove('visible');menuToggle.setAttribute('aria-expanded','false')}
 menuToggle.addEventListener('click',()=>{const open=!mainMenu.classList.contains('menu-open');mainMenu.classList.toggle('menu-open',open);menuBackdrop.classList.toggle('visible',open);menuToggle.setAttribute('aria-expanded',String(open))});
 $('menuClose').addEventListener('click',closeMenu);
@@ -669,7 +675,7 @@ function renderClubs(){
 function renderRanking(){
  const k=$('rankingType').value;
  const list=[...DB.players].sort((a,b)=>num(b,k)-num(a,k));
- $('rankingTable').innerHTML=list.slice(0,50).map((p,i)=>`<tr><td class="rank">${i+1}</td><td>${esc(playerName(p))}<br><small style="color:var(--muted)">@${esc(p.username)}</small></td><td>${esc(p.clube)}</td><td><b>${num(p,k)}</b></td></tr>`).join('');
+ $('rankingTable').innerHTML=list.slice(0,50).map((p,i)=>`<tr><td class="rank">${i+1}</td><td><div class="ranking-player-cell">${avatar(p)?`<img class="ranking-player-avatar" src="${avatar(p)}" alt="">`:'<span class="ranking-player-avatar"></span>'}<span>${esc(playerName(p))}<small>@${esc(p.username)}</small></span></div></td><td>${esc(p.clube)}</td><td><b>${num(p,k)}</b></td></tr>`).join('');
 }
 function globalSearch(){
  const q=$('globalSearch').value.toLowerCase().trim(),box=$('searchResults');
@@ -735,19 +741,29 @@ function euroClub(team){
  });
 }
 async function loadEuroCrest(img,team){
- try{
-  const query=encodeURIComponent(team+' national football team crest');
-  const url='https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch='+query+'&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url&iiurlwidth=100&format=json&origin=*';
-  const response=await fetch(url);
-  if(!response.ok)throw Error('Busca indisponível');
-  const data=await response.json();
-  const pages=Object.values(data.query?.pages||{});
-  const preferred=pages.find(x=>/crest|logo|emblem|badge/i.test(x.title||''))||pages[0];
-  const image=preferred?.imageinfo?.[0]?.thumburl||preferred?.imageinfo?.[0]?.url;
-  if(image)img.src=image;
- }catch(e){
-  img.style.display='none';
- }
+ const key=euroKey(team);
+ const crests={
+  'franca':'france-national-team',
+  'alemanha':'germany-national-team',
+  'inglaterra':'england-national-team',
+  'italia':'italy-national-team',
+  'holanda':'netherlands-national-team-dutch',
+  'turquia':'turkey-national-team',
+  'suecia':'sweden-national-team',
+  'portugal':'portugal-national-team',
+  'espanha':'spain-national-team',
+  'croacia':'croatia-national-team',
+  'suica':'switzerland-national-team',
+  'servia':'serbia-national-team',
+  'noruega':'norway-national-team',
+  'hungria':'hungary-national-team',
+  'romania':'romania-national-team',
+  'dinamarca':'denmark-national-team'
+ };
+ const slug=crests[key];
+ if(!slug){img.style.display='none';return;}
+ img.src=`https://assets.footylogos.com/previews/${slug}/${slug}-logo-footylogos-1200.webp`;
+ img.onerror=()=>{img.style.display='none';};
 }
 function renderEurocopa(fixtures){
  const root=$('eurocupContent');
