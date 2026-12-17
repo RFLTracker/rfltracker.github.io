@@ -993,6 +993,62 @@ h3::before, h3::after, h4::before, h4::after,
   .stat-card strong { font-size: 23px !important; }
 }
 
+
+/* RFL — AJUSTE GLOBAL DE REALCES E NÚMEROS */
+
+/* Remover sublinhados e realces decorativos de todos os textos */
+*, *::before, *::after {
+  text-decoration: none !important;
+  text-decoration-line: none !important;
+}
+
+h1, h2, h3, h4, h5, h6,
+p, span, strong, small, label, a,
+.badge, .season, .heading, .panel-title,
+.stat-card, .detail-stat, th, td,
+.nav button, .nav-group summary {
+  text-decoration: none !important;
+  text-decoration-line: none !important;
+  background-image: none !important;
+  text-shadow: none !important;
+}
+
+/* Remover barras, riscos e quadrados decorativos */
+*::before, *::after {
+  text-decoration: none !important;
+}
+
+h1::before, h1::after,
+h2::before, h2::after,
+h3::before, h3::after,
+h4::before, h4::after,
+p::before, p::after,
+span::before, span::after,
+strong::before, strong::after,
+.badge::before, .badge::after,
+.season::before, .season::after,
+.heading::before, .heading::after,
+.stat-card::before, .stat-card::after,
+.stat-card strong::before, .stat-card strong::after,
+.detail-stat::before, .detail-stat::after {
+  content: none !important;
+  display: none !important;
+  border: 0 !important;
+  background: none !important;
+  box-shadow: none !important;
+}
+
+/* Cor padrão dos números */
+.stat-card strong,
+.detail-stat strong,
+.rank, .player-number, .count,
+#fixturesCount,
+table td .number,
+[class*="number"], [class*="count"],
+[class*="rank"] {
+  color: hsl(233,91%,59%) !important;
+}
+
 </style>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
