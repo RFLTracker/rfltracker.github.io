@@ -1236,7 +1236,58 @@ html, body, button, input, select, textarea {
 }
 
 </style>
-</head>
+
+<style id="rfl-final-fixes">
+/* Menu sem realce azul ao clicar */
+#rflNavigation button,
+#rflNavigation summary {
+  background: transparent !important;
+  color: #d5d8e2 !important;
+  border: 0 !important;
+  box-shadow: none !important;
+}
+#rflNavigation button.active,
+#rflNavigation button:hover,
+#rflNavigation .nav-submenu button.active,
+#rflNavigation summary:hover {
+  background: transparent !important;
+  color: #fff !important;
+}
+#rflNavigation .nav-submenu {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+#rflNavigation .nav-submenu button {
+  width: 94%;
+  justify-content: center;
+  text-align: center;
+  color: #c2c6d2 !important;
+}
+#rflNavigation .nav-submenu button.active {
+  background: transparent !important;
+  color: #fff !important;
+}
+/* Visual liso: sem blocos escuros, sombras ou realces */
+.panel, .stat-card, .club-card, .player-card,
+.fixture-card, .match-card, .rfl-club-info {
+  background: transparent !important;
+  box-shadow: none !important;
+}
+.panel, .stat-card, .club-card, .player-card,
+.fixture-card, .match-card {
+  border-color: transparent !important;
+}
+/* Azul somente nos valores numéricos */
+.stat-value, .player-number, .rfl-club-info strong {
+  color: #6c7bff !important;
+}
+.club-card-title, .player-info strong,
+.panel h2, .panel h3 {
+  color: #f1f2f6 !important;
+}
+</style>
+\n</head>
 <body>
 <button class="hamburger" id="menuToggle" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span><span></span></button>
 <div class="app">
@@ -1246,49 +1297,15 @@ html, body, button, input, select, textarea {
 
 <nav class="nav" id="rflNavigation">
   <button class="active" data-page="dashboard">Início</button>
-  <button data-page="dashboard">Combinações</button>
-
+  <button data-page="clubs">Equipes</button>
+  <button data-page="players">Jogadores</button>
+  <button data-page="standings">Classificação</button>
   <details class="nav-group">
-    <summary>Equipes <span>⌄</span></summary>
+    <summary>Competições</summary>
     <div class="nav-submenu">
-      <button data-page="clubs">Todas as equipes</button>
-      <button data-page="clubs">As 25 melhores equipes de todos os tempos</button>
-      <button data-page="clubs">Melhores XIs</button>
-      <button data-page="standings">Classificação ao vivo</button>
-      <button data-page="clubs">Montador de esquadrões</button>
-      <button data-page="clubs">Confronto direto entre clubes</button>
+      <button data-page="competitions" class="euro-nav">Eurocopa</button>
     </div>
   </details>
-
-  <details class="nav-group">
-    <summary>Jogadores <span>⌄</span></summary>
-    <div class="nav-submenu">
-      <button data-page="players">Todos os jogadores</button>
-      <button data-page="rankings">Classificação ao vivo</button>
-      <button data-page="rankings">Os 50 melhores de todos os tempos</button>
-      <button data-page="rankings">Líderes estatísticos</button>
-      <button data-page="rankings">Registros</button>
-      <button data-page="players">Cabeça a cabeça</button>
-    </div>
-  </details>
-
-  <button data-page="competitions">UEFA</button>
-
-  <details class="nav-group">
-    <summary>Competições <span>⌄</span></summary>
-    <div class="nav-submenu">
-      <button data-page="competitions">Principais competições</button>
-      <button data-page="competitions">Liga dos Campeões da UEFA</button>
-      <button data-page="competitions">Liga Europa da UEFA</button>
-      <button data-page="competitions">Premier League</button>
-      <button data-page="competitions">La Liga</button>
-      <button data-page="competitions">Bundesliga</button>
-      <button data-page="competitions">Série A</button>
-    </div>
-  </details>
-
-  <button data-page="competitions">VODs</button>
-  <button data-page="dashboard">Central de Carreiras</button>
 </nav>
 
 </aside>
