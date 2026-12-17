@@ -674,33 +674,105 @@ button:focus-visible,.club-card:focus-visible,
 }
 
 
-/* RFL — ACABAMENTO TIPOGRÁFICO E AZUL */
-:root{
-  --blue:#72b7ff;
+
+
+/* RFL — TIPOGRAFIA PROFISSIONAL */
+body, button, input, select, textarea {
+  font-family:'Barlow',Arial,sans-serif!important;
+  font-variant-numeric:tabular-nums;
 }
-body :is(
-  .stat-card strong,
-  .detail-stat strong,
-  .player-number,
-  .rank,
-  td b,
-  .shortcut-number,
-  .count,
-  .badge,
-  .fixture-time,
-  .euro-team-head small
-){
-  font-family:'DM Serif Display',Georgia,serif!important;
-  font-weight:400!important;
-  font-variant-numeric:lining-nums tabular-nums;
+
+h1,h2,h3,h4,
+.heading,
+.nav>button,
+.nav-group summary,
+.nav-submenu button,
+.menu-brand {
+  font-family:'Saira Semi Condensed','Barlow',sans-serif!important;
+  font-weight:700;
   letter-spacing:.025em;
+}
+
+.nav>button,
+.nav-group summary,
+.nav-submenu button {
+  font-size:15px!important;
+  min-height:43px;
+}
+
+.nav-submenu button {
+  padding:10px 13px!important;
+}
+
+.nav-group summary {
+  padding:11px 13px;
+}
+
+.shortcut-arrow {
+  font-size:17px!important;
+  opacity:.7;
+  font-weight:400;
+}
+
+.stat-card strong,
+.detail-stat strong,
+.stat-card span,
+.detail-stat span,
+table,
+.rank,
+.player-number,
+.count {
+  font-family:'Barlow',Arial,sans-serif!important;
+  font-variant-numeric:tabular-nums;
+}
+
+.stat-card strong,
+.detail-stat strong {
+  font-weight:700!important;
+  letter-spacing:.015em;
+}
+
+/* Sem bolinhas decorativas nas estatísticas */
+.stat-card strong::before,
+.stat-card strong::after,
+.detail-stat strong::before,
+.detail-stat strong::after {
+  content:none!important;
+  display:none!important;
+}
+
+/* Temporadas e competições com mais destaque */
+.badge,
+.badge-season,
+.season,
+[data-page="competitions"] {
+  font-family:'Saira Semi Condensed','Barlow',sans-serif!important;
+  font-size:16px!important;
+  font-weight:700!important;
+  letter-spacing:.07em;
+}
+
+/* Remover rodapé e créditos em todas as telas */
+footer,
+.sidebar-footer {
+  display:none!important;
+}
+
+/* Manter azul claro sem exageros */
+:root {
+  --blue:#72b7ff;
 }
 
 </style>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Barlow&display=swap" rel="stylesheet">
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700;800&family=Saira+Semi+Condensed:wght@500;600;700;800&display=swap" rel="stylesheet">
 
 </head>
 <body>
@@ -841,7 +913,7 @@ body :is(
 <div id="detailContent"></div>
 </section>
 </main>
-<footer>RFL — ROBLOX FOOTBALL LEAGUE</footer>
+
 </div>
 </div>
 
