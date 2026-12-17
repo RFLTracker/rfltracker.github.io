@@ -336,18 +336,55 @@ footer{padding:35px}
  .fixtures-strip{margin:10px 10px 0}
 }
 
+
+/* MENU HAMBURGUER RFL */
+.hamburger{position:fixed;top:17px;left:18px;z-index:61;width:42px;height:38px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:5px;background:#292a30;border:1px solid #414249;border-radius:8px}
+.hamburger span{display:block;width:19px;height:2px;background:#f1f1f3;border-radius:2px}
+.sidebar{position:fixed!important;inset:0 auto 0 0!important;width:285px!important;height:100vh!important;min-height:0!important;padding:18px 15px!important;display:block!important;background:#24252b!important;border-right:1px solid #414249!important;z-index:60!important;transform:translateX(-105%);transition:transform .22s ease;overflow-y:auto}
+.sidebar.menu-open{transform:translateX(0)}
+.menu-brand{height:52px;display:flex;align-items:center;justify-content:space-between;padding:0 7px;margin:0 0 20px}
+.menu-brand img{width:135px;max-height:40px;object-fit:contain}
+.menu-brand button{border:0;background:transparent;color:#c5c6ce;font-size:29px;padding:3px 8px}
+.menu-backdrop{position:fixed;inset:0;background:#0009;z-index:59;display:none}
+.menu-backdrop.visible{display:block}
+.nav{display:block!important;height:auto!important;overflow:visible!important;padding:0!important}
+.nav>button{width:100%!important;display:flex!important;justify-content:flex-start!important;flex-direction:row!important;padding:13px 12px!important;margin:3px 0!important;font-size:14px!important;color:#c5c6ce!important}
+.nav>button.active,.nav-submenu button.active{background:#383940!important;color:#fff!important;border:0!important}
+.nav-group{margin:7px 0;border-radius:8px;overflow:hidden}
+.nav-group summary{list-style:none;cursor:pointer;padding:14px 12px;color:#c5c6ce;font-size:14px;font-weight:700;border-radius:8px}
+.nav-group summary::-webkit-details-marker{display:none}
+.nav-group summary::after{content:'⌄';float:right;color:#9296a8;font-size:17px}
+.nav-group[open] summary::after{content:'⌃'}
+.nav-group summary:hover,.nav-submenu button:hover{background:#303136;color:#fff}
+.nav-submenu{padding:3px 0 7px 12px}
+.nav-submenu button{width:100%;display:block;text-align:left;border:0;background:transparent;color:#aeb0bb;padding:11px 12px;border-radius:7px;font-size:13px}
+@media(max-width:650px){.hamburger{top:11px;left:12px}.topbar{padding-left:64px!important}.sidebar{width:min(285px,85vw)!important}}
+
 </style>
 </head>
 <body>
 <div class="app">
-<aside class="sidebar">
-<div class="brand"><img src="sofascore-logo.png" alt="RFL"></div>
+<button class="hamburger" id="menuToggle" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span><span></span></button>
+<div class="menu-backdrop" id="menuBackdrop"></div>
+<aside class="sidebar" id="mainMenu">
+<div class="menu-brand"><img src="sofascore-logo.png" alt="RFL"><button id="menuClose" aria-label="Fechar menu">×</button></div>
 <nav class="nav">
 <button class="active" data-page="dashboard">Início</button>
-<button data-page="clubs">Equipes</button>
+<details class="nav-group" open>
+<summary>Área de clubes</summary>
+<div class="nav-submenu">
+<button data-page="clubs">Clubes</button>
 <button data-page="standings">Classificação</button>
+<button type="button" data-coming="competitions">Competições</button>
+</div>
+</details>
+<details class="nav-group">
+<summary>Área de jogadores</summary>
+<div class="nav-submenu">
 <button data-page="players">Jogadores</button>
 <button data-page="rankings">Rankings</button>
+</div>
+</details>
 </nav>
 </aside>
 
@@ -454,6 +491,13 @@ const num=(p,k)=>Number(p?.estatisticas?.[k]||0);
 const avatar=p=>/^https:\/\/[^"'<> ]+$/i.test(p?.foto||'')?esc(p.foto):'';
 const playerName=p=>p.displayName||p.username||'Jogador';
 
+
+const menuToggle=$('menuToggle'),mainMenu=$('mainMenu'),menuBackdrop=$('menuBackdrop');
+function closeMenu(){mainMenu.classList.remove('menu-open');menuBackdrop.classList.remove('visible');menuToggle.setAttribute('aria-expanded','false')}
+menuToggle.addEventListener('click',()=>{const open=!mainMenu.classList.contains('menu-open');mainMenu.classList.toggle('menu-open',open);menuBackdrop.classList.toggle('visible',open);menuToggle.setAttribute('aria-expanded',String(open))});
+$('menuClose').addEventListener('click',closeMenu);
+menuBackdrop.addEventListener('click',closeMenu);
+
 function go(page){
  const target=$(page);
  if(!target)return;
@@ -472,6 +516,7 @@ document.addEventListener('click',e=>{
  if(!b)return;
  e.preventDefault();
  go(b.dataset.page);
+ closeMenu();
 });
 
 function playerCard(p){
