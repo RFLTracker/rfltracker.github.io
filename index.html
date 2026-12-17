@@ -1049,6 +1049,64 @@ table td .number,
   color: hsl(233,91%,59%) !important;
 }
 
+
+/* RFL — CORREÇÃO FINAL */
+html, body, body *,
+button, input, select, textarea {
+  font-family: Inter, Arial, sans-serif !important;
+}
+
+/* Cards e fixtures sem realces */
+.fixture-card,
+.fixtures-strip,
+.stat-card,
+.detail-stat,
+.panel,
+[class*="card"] {
+  box-shadow: none !important;
+  text-shadow: none !important;
+  filter: none !important;
+  background-image: none !important;
+  outline: none !important;
+}
+
+/* Remove decorações claras sob textos */
+.fixture-card *,
+.fixtures-strip *,
+.stat-card *,
+.detail-stat *,
+.panel-title *,
+h1, h2, h3, h4, p, span, strong, label {
+  text-decoration: none !important;
+  text-shadow: none !important;
+  background-image: none !important;
+}
+
+/* Remove pseudo-elementos decorativos */
+.fixture-card::before,
+.fixture-card::after,
+.fixtures-strip::before,
+.fixtures-strip::after,
+.stat-card::before,
+.stat-card::after,
+.panel-title::before,
+.panel-title::after {
+  content: none !important;
+  display: none !important;
+}
+
+/* Números na cor solicitada */
+.stat-card strong,
+.detail-stat strong,
+.rank,
+.player-number,
+.count,
+[class*="number"],
+[class*="count"],
+[class*="rank"] {
+  color: hsl(233,91%,59%) !important;
+}
+
 </style>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -1064,6 +1122,52 @@ table td .number,
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+
+/* RFL — VISUAL LISO */
+* {
+  font-family: Inter, Arial, sans-serif !important;
+  text-decoration: none !important;
+  text-shadow: none !important;
+  box-shadow: none !important;
+  background-image: none !important;
+  filter: none !important;
+}
+
+/* Remove realces e efeitos dos cards e fixtures */
+.fixture-card, .fixtures-strip, .fixture,
+[class*="fixture"], [class*="card"],
+.stat-card, .panel, .match-card {
+  box-shadow: none !important;
+  text-shadow: none !important;
+  background-image: none !important;
+  filter: none !important;
+  outline: none !important;
+}
+
+/* Remove barras, brilhos e enfeites sob os elementos */
+*::before, *::after {
+  box-shadow: none !important;
+  text-shadow: none !important;
+  background-image: none !important;
+  filter: none !important;
+}
+
+/* Cor dos números */
+.stat-card strong,
+.detail-stat strong,
+.rank, .player-number, .count,
+#fixturesCount,
+[class*="number"], [class*="count"], [class*="rank"] {
+  color: hsl(233,91%,59%) !important;
+}
+
+/* Fonte */
+html, body, button, input, select, textarea {
+  font-family: Inter, Arial, sans-serif !important;
+}
+
+</style>
 </head>
 <body>
 <button class="hamburger" id="menuToggle" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span><span></span></button>
