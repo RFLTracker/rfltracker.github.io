@@ -1107,6 +1107,74 @@ h1, h2, h3, h4, p, span, strong, label {
   color: hsl(233,91%,59%) !important;
 }
 
+
+/* RFL26 — PRS / SOFASCORE DESIGN */
+:root {
+  --bg: #1c1e26;
+  --side: #20222b;
+  --panel: #252832;
+  --border: #343845;
+  --text: #f1f3f8;
+  --muted: #a5aaba;
+  --blue: #6c7bff;
+  --hover: #30364a;
+}
+
+html, body, button, input, select, textarea {
+  font-family: 'Inter', Roboto, Arial, sans-serif !important;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-size: 14px;
+}
+
+.sidebar, .topbar {
+  background: var(--side);
+}
+
+.nav button {
+  border-radius: 9px;
+  transition: background .15s ease;
+}
+
+.nav button.active {
+  background: #4f5bd5;
+  border-left: 0;
+  color: #fff;
+}
+
+.panel, .stat-card, .club-card, .player-card {
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  box-shadow: none;
+}
+
+.club-card:hover, .player-card:hover {
+  background: var(--panel);
+  border-color: var(--blue);
+}
+
+.global-search input, .field, .toolbar select {
+  border-radius: 10px;
+}
+
+.fixture-card {
+  border-radius: 10px;
+  box-shadow: none !important;
+}
+
+.stat-card strong,
+.detail-stat strong,
+.player-number,
+.rank,
+.count,
+.fixture-score,
+[class*="number"] {
+  color: hsl(233,91%,59%) !important;
+}
+
 </style>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
