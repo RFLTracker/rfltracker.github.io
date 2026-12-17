@@ -2216,9 +2216,27 @@ button:focus,button:focus-visible {
 
 <nav class="nav" id="rflNavigation">
   <button class="active" data-page="dashboard">Início</button>
-  <button data-page="clubs">Equipes</button>
-  <button data-page="players">Jogadores</button>
-  <button data-page="standings">Classificação</button>
+
+  <details class="nav-group">
+    <summary>Jogadores</summary>
+    <div class="nav-submenu">
+      <button data-page="players">Todos os jogadores</button>
+      <button data-page="rankings">Classificação ao vivo</button>
+      <button type="button" data-coming="leaders">Líderes estatísticos</button>
+      <button type="button" data-coming="comparison">Comparações</button>
+    </div>
+  </details>
+
+  <details class="nav-group">
+    <summary>Equipes</summary>
+    <div class="nav-submenu">
+      <button data-page="clubs">Todas as equipes</button>
+      <button data-page="standings">Classificação ao vivo</button>
+      <button type="button" data-coming="head-to-head">Confronto direto</button>
+      <button type="button" data-coming="squad">Montagem de esquadrão</button>
+    </div>
+  </details>
+
   <details class="nav-group">
     <summary>Competições</summary>
     <div class="nav-submenu">
