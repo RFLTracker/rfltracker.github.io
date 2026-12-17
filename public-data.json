@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-17T13:05:23.006Z",
-  "atualizadoEm": "2026-12-17T22:05:33.714Z",
+  "atualizadoEm": "2026-12-17T23:17:34.271Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -1419,6 +1419,24 @@
           },
           "historicoTemporadas": [],
           "clube": "Croácia"
+        },
+        {
+          "robloxId": "4773978669",
+          "username": "TPS_AX0",
+          "displayName": "ARKTPSEZ",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-2054AFD6B181042B584B116556E71222-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "m",
+          "funcao": "Titular",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "historicoTemporadas": [],
+          "clube": "Croácia"
         }
       ]
     },
@@ -1499,44 +1517,7 @@
         "displayName": "mzfe",
         "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-1DCF16273094983D2F9346E6809B462A-Png/150/150/AvatarHeadshot/Png/noFilter"
       },
-      "jogadores": [
-        {
-          "robloxId": "11254010234",
-          "username": "xxventin_021",
-          "displayName": "Monstrao",
-          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-C480B76A1C7F09BFBBA28B7FDACCAC9C-Png/150/150/AvatarHeadshot/Png/noFilter",
-          "posicao": "gk",
-          "funcao": "Titular",
-          "estatisticas": {
-            "goals": 0,
-            "assists": 0,
-            "cleansheets": 0,
-            "motm": 0,
-            "mentions": 0,
-            "matches": 0
-          },
-          "historicoTemporadas": [],
-          "clube": "Noruega"
-        },
-        {
-          "robloxId": "4904016028",
-          "username": "LUKIAS685",
-          "displayName": "LUKAS",
-          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-BCCC9F1AE8D648F45F22F307F09011AF-Png/150/150/AvatarHeadshot/Png/noFilter",
-          "posicao": "ST",
-          "funcao": "Reserva",
-          "estatisticas": {
-            "goals": 0,
-            "assists": 0,
-            "cleansheets": 0,
-            "motm": 0,
-            "mentions": 0,
-            "matches": 0
-          },
-          "historicoTemporadas": [],
-          "clube": "Noruega"
-        }
-      ]
+      "jogadores": []
     },
     "romnia": {
       "nome": "Romênia",
@@ -2988,6 +2969,24 @@
       "historicoTemporadas": [],
       "clube": "França"
     },
+    "4773978669": {
+      "robloxId": "4773978669",
+      "username": "TPS_AX0",
+      "displayName": "ARKTPSEZ",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-2054AFD6B181042B584B116556E71222-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "m",
+      "funcao": "Titular",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "historicoTemporadas": [],
+      "clube": "Croácia"
+    },
     "10642499200": {
       "robloxId": "10642499200",
       "username": "guiskhsiaa",
@@ -3041,42 +3040,6 @@
       },
       "historicoTemporadas": [],
       "clube": "Sérvia"
-    },
-    "11254010234": {
-      "robloxId": "11254010234",
-      "username": "xxventin_021",
-      "displayName": "Monstrao",
-      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-C480B76A1C7F09BFBBA28B7FDACCAC9C-Png/150/150/AvatarHeadshot/Png/noFilter",
-      "posicao": "gk",
-      "funcao": "Titular",
-      "estatisticas": {
-        "goals": 0,
-        "assists": 0,
-        "cleansheets": 0,
-        "motm": 0,
-        "mentions": 0,
-        "matches": 0
-      },
-      "historicoTemporadas": [],
-      "clube": "Noruega"
-    },
-    "4904016028": {
-      "robloxId": "4904016028",
-      "username": "LUKIAS685",
-      "displayName": "LUKAS",
-      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-BCCC9F1AE8D648F45F22F307F09011AF-Png/150/150/AvatarHeadshot/Png/noFilter",
-      "posicao": "ST",
-      "funcao": "Reserva",
-      "estatisticas": {
-        "goals": 0,
-        "assists": 0,
-        "cleansheets": 0,
-        "motm": 0,
-        "mentions": 0,
-        "matches": 0
-      },
-      "historicoTemporadas": [],
-      "clube": "Noruega"
     },
     "5013928326": {
       "robloxId": "5013928326",
@@ -3227,5 +3190,5 @@
   "classificacoes": {},
   "rankingResultados": [],
   "competicoes": [],
-  "resultadosAtualizadosEm": "2026-12-17T22:05:33.836Z"
+  "resultadosAtualizadosEm": "2026-12-17T23:17:34.397Z"
 }
