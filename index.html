@@ -3538,6 +3538,9 @@ footer {
             <span>Idade</span><strong>${age} anos</strong>
           </div>
           <div class="rfl-player-info">
+            <span>Posição</span><strong>${esc(p.posicao || p.funcao || 'Não definida')}</strong>
+          </div>
+          <div class="rfl-player-info">
             <span>Clube</span><strong>${esc(p.clube || 'Sem clube')}</strong>
           </div>
           <div class="rfl-player-stats">
@@ -4095,6 +4098,132 @@ html > #menuToggle {
   }
 })();
 </script>
+
+
+<style id="rfl-popup-blue-discord">
+.rfl-player-overlay {
+  background:rgba(0,0,0,.72)!important;
+  backdrop-filter:blur(3px)!important;
+}
+.rfl-player-popup {
+  width:min(430px,calc(100vw - 28px))!important;
+  max-width:430px!important;
+  max-height:90vh!important;
+  overflow-y:auto!important;
+  background:#232428!important;
+  border:1px solid #414249!important;
+  border-radius:16px!important;
+  box-shadow:0 18px 55px #0009!important;
+}
+.rfl-player-banner {
+  height:132px!important;
+  background:linear-gradient(115deg,#404eed,#5865f2 58%,#7289da)!important;
+}
+.rfl-player-close {
+  background:#232428cc!important;
+  color:#fff!important;
+  width:34px!important;
+  height:34px!important;
+  border-radius:50%!important;
+}
+.rfl-player-main {
+  padding:0 20px 20px!important;
+  text-align:left!important;
+}
+.rfl-player-avatar {
+  width:92px!important;
+  height:92px!important;
+  margin-top:-46px!important;
+  border:5px solid #232428!important;
+  background:#303136!important;
+}
+.rfl-player-name {
+  font-size:22px!important;
+  font-weight:800!important;
+  margin-top:9px!important;
+}
+.rfl-player-username {
+  color:#b5bac1!important;
+  font-size:13px!important;
+  margin-top:3px!important;
+}
+.rfl-player-info {
+  display:flex!important;
+  justify-content:space-between!important;
+  align-items:center!important;
+  gap:12px!important;
+  padding:10px 12px!important;
+  margin-top:8px!important;
+  background:#2b2d31!important;
+  border-radius:8px!important;
+}
+.rfl-player-info span {
+  color:#b5bac1!important;
+  font-size:13px!important;
+}
+.rfl-player-info strong {
+  color:#fff!important;
+  font-size:13px!important;
+  text-align:right!important;
+}
+.rfl-player-stats {
+  display:flex!important;
+  flex-direction:column!important;
+  gap:0!important;
+  margin-top:14px!important;
+  padding:0 12px!important;
+  background:#2b2d31!important;
+  border:1px solid #414249!important;
+  border-radius:12px!important;
+}
+.rfl-player-stat {
+  display:flex!important;
+  justify-content:space-between!important;
+  align-items:center!important;
+  padding:12px 2px!important;
+  border:0!important;
+  border-bottom:1px solid #414249!important;
+  border-radius:0!important;
+  background:transparent!important;
+}
+.rfl-player-stat:last-child {
+  border-bottom:0!important;
+}
+.rfl-player-stat strong {
+  color:#fff!important;
+  font-size:15px!important;
+}
+.rfl-player-stat span {
+  color:#b5bac1!important;
+  font-size:13px!important;
+  text-transform:none!important;
+}
+.rfl-player-full {
+  display:block!important;
+  width:100%!important;
+  margin-top:14px!important;
+  padding:13px!important;
+  border:0!important;
+  border-radius:9px!important;
+  background:#5865f2!important;
+  color:#fff!important;
+  font-size:14px!important;
+  font-weight:700!important;
+  text-align:center!important;
+}
+.rfl-player-full:active {
+  background:#4752c4!important;
+}
+@media(max-width:600px) {
+  .rfl-player-popup {
+    width:calc(100vw - 24px)!important;
+    max-height:88vh!important;
+    height:auto!important;
+    border-radius:16px!important;
+  }
+  .rfl-player-banner {height:125px!important}
+}
+</style>
 
 </body>
 </html>
