@@ -799,6 +799,51 @@ h1::after,h2::after,h3::after {
   border:0!important;
 }
 
+
+/* RFL — TIPOGRAFIA E REMOÇÃO DOS REALCES */
+body, button, input, select, textarea,
+h1, h2, h3, h4, .heading,
+.nav>button, .nav-group summary, .nav-submenu button,
+.menu-brand, .badge, .badge-season, .season,
+.stat-card, .stat-card strong, .stat-card span,
+.detail-stat, .detail-stat strong, .detail-stat span,
+table, .rank, .player-number, .count {
+  font-family: 'Inter', Arial, sans-serif !important;
+  letter-spacing: normal !important;
+}
+
+h1, h2, h3, h4, .heading, .menu-brand {
+  font-weight: 700 !important;
+}
+
+.badge, .badge-season, .season,
+.stat-card, .stat-card strong, .detail-stat,
+.detail-stat strong, h1, h2, h3, h4,
+.heading, .page-title, .hero-title, .main-title {
+  text-decoration: none !important;
+  background-image: none !important;
+}
+
+.badge::before, .badge::after,
+.badge-season::before, .badge-season::after,
+.season::before, .season::after,
+.stat-card::before, .stat-card::after,
+.stat-card strong::before, .stat-card strong::after,
+.detail-stat::before, .detail-stat::after,
+.detail-stat strong::before, .detail-stat strong::after,
+h1::before, h1::after, h2::before, h2::after,
+h3::before, h3::after, h4::before, h4::after,
+.heading::before, .heading::after,
+.page-title::before, .page-title::after,
+.hero-title::before, .hero-title::after,
+.main-title::before, .main-title::after {
+  content: none !important;
+  display: none !important;
+  border: 0 !important;
+  background: none !important;
+  box-shadow: none !important;
+}
+
 </style>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -810,6 +855,7 @@ h1::after,h2::after,h3::after {
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700;800&family=Saira+Semi+Condensed:wght@500;600;700;800&display=swap" rel="stylesheet">
 
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet>
 </head>
 <body>
 <button class="hamburger" id="menuToggle" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span><span></span></button>
