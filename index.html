@@ -1178,6 +1178,64 @@ body {
 
 
 
+
+/* AJUSTES GERAIS RFL */
+html,body,button,input,select,textarea{
+  font-family:'Vayu',sans-serif!important;
+}
+h1,h2,h3,h4,h5,h6,
+.nav button,.nav summary,
+.heading,.page-name,.panel-title,
+.home-welcome h2{
+  font-family:'Aksioma',sans-serif!important;
+}
+.fixtures-strip{
+  display:block!important;
+  visibility:visible!important;
+  background:#171922!important;
+  border:0!important;
+  border-radius:0!important;
+  box-shadow:none!important;
+  margin:10px 0 0!important;
+  padding:12px 10px!important;
+}
+.fixtures-track{
+  display:grid!important;
+  grid-template-columns:repeat(2,minmax(0,1fr))!important;
+  gap:0!important;
+}
+.fixture-card{
+  min-width:0!important;
+  background:transparent!important;
+  border:0!important;
+  border-bottom:1px solid var(--border)!important;
+  border-radius:0!important;
+  box-shadow:none!important;
+}
+.global-search input{
+  background:transparent!important;
+  border:0!important;
+  border-radius:0!important;
+  box-shadow:none!important;
+  outline:none!important;
+}
+.global-search input:focus{
+  border:0!important;
+  box-shadow:none!important;
+}
+footer{
+  background:transparent!important;
+  border:0!important;
+  box-shadow:none!important;
+}
+.competition-crest{
+  display:block!important;
+  visibility:visible!important;
+  width:58px!important;
+  height:58px!important;
+  object-fit:contain!important;
+}
+
 </style>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -1414,7 +1472,7 @@ html, body, button, input, select, textarea {
  <div class="competition-cover">
   <span class="competition-label">TORNEIO INTERNACIONAL</span>
   <div class="competition-title-row">
-  <img class="competition-crest" src="https://upload.wikimedia.org/wikipedia/en/8/8d/UEFA_Euro_2024_logo.svg" alt="Escudo da Euro 2024">
+  <img class="competition-crest" src="https://assets.football-logos.cc/logos/tournaments/700x700/uefa-euro-2024.58440669.png" alt="Escudo da Euro 2024">
   <h2>Eurocopa</h2>
  </div>
   <p>Competição entre seleções</p>
@@ -1894,7 +1952,7 @@ body{background:var(--bg)!important;color:var(--text)!important}
 }
 .stat-card strong,.detail-stat strong,.player-number,.rank,.count,
 #rankingTable td:last-child{color:hsl(233,91%,59%)!important}
-.fixtures-strip{display:none!important}
+
 @media(max-width:700px){
  .club-grid{grid-template-columns:1fr!important}
 }
