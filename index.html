@@ -3520,9 +3520,12 @@ footer {
 
     const overlay = document.createElement('div');
     overlay.className = 'rfl-player-overlay';
+
+    const seasonNumber = 1;
+    const age = 17 + seasonNumber - 1;
+
     overlay.innerHTML = `
-      <section class="rfl-player-popup" role="dialog" aria-modal="true"
-        aria-label="Perfil do jogador">
+      <section class="rfl-player-popup" role="dialog" aria-modal="true" aria-label="Perfil do jogador">
         <div class="rfl-player-banner">
           <button class="rfl-player-close" type="button" aria-label="Fechar">×</button>
         </div>
@@ -3531,10 +3534,16 @@ footer {
             onerror="this.style.opacity='.25'">
           <div class="rfl-player-name">${esc(playerName(p))}</div>
           <div class="rfl-player-username">@${esc(p.username || '')}</div>
+          <div class="rfl-player-info">
+            <span>Idade</span><strong>${age} anos</strong>
+          </div>
+          <div class="rfl-player-info">
+            <span>Clube</span><strong>${esc(p.clube || 'Sem clube')}</strong>
+          </div>
           <div class="rfl-player-stats">
             ${[
               ['Gols','goals'],
-              ['Assist.','assists'],
+              ['Assistências','assists'],
               ['MOTM','motm'],
               ['Jogos','matches']
             ].map(([label,key]) => `
@@ -3544,9 +3553,7 @@ footer {
               </div>
             `).join('')}
           </div>
-          <button class="rfl-player-full" type="button">
-            Ver perfil completo →
-          </button>
+          <button class="rfl-player-full" type="button">Ver perfil completo →</button>
         </div>
       </section>`;
 
