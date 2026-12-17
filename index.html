@@ -2135,13 +2135,13 @@ html, body, body * { font-family: 'Aksioma', sans-serif !important; }
 </section>
 
 <section class="page" id="clubs">
-<div class="heading"><div><h2>Clubes</h2><p>Diretório oficial dos clubes da RFL</p></div><span class="badge" id="clubTotalBadge">0 clubes</span></div>
+<div class="heading"><div><h2>Clubes</h2><p></p></div><span class="badge" id="clubTotalBadge">0 clubes</span></div>
 <div class="toolbar"><input class="field" id="clubSearch" placeholder="Pesquisar clube ou manager..."></div>
 <div class="club-grid" id="clubGrid"></div>
 </section>
 
 <section class="page" id="players">
-<div class="heading"><div><h2>Jogadores</h2><p>Atletas registrados</p></div><span class="badge" id="playerTotalBadge">0 jogadores</span></div>
+<div class="heading"><div><h2>Jogadores</h2><p></p></div><span class="badge" id="playerTotalBadge">0 jogadores</span></div>
 <div class="toolbar">
 <input class="field" id="playerSearch" placeholder="Nome, usuário ou clube...">
 <select id="positionFilter"><option value="">Todas as posições</option></select>
@@ -2153,7 +2153,7 @@ html, body, body * { font-family: 'Aksioma', sans-serif !important; }
 
 <section class="page" id="standings">
   <div class="heading">
-    <div><h2>Classificação</h2><p>Tabela oficial da RFL</p></div>
+    <div><h2>Classificação</h2><p></p></div>
     <span class="badge">TEMPORADA</span>
   </div>
   <div class="panel">
@@ -2165,7 +2165,7 @@ html, body, body * { font-family: 'Aksioma', sans-serif !important; }
   </div>
 </section>
 <section class="page" id="rankings">
-<div class="heading"><div><h2>Rankings</h2><p>Estatísticas individuais da liga</p></div></div>
+<div class="heading"><div><h2>Rankings</h2><p></p></div></div>
 <div class="toolbar"><select id="rankingType">
 <option value="goals">Gols</option><option value="assists">Assistências</option>
 <option value="matches">Jogos</option><option value="cleansheets">Clean sheets</option>
@@ -2175,7 +2175,7 @@ html, body, body * { font-family: 'Aksioma', sans-serif !important; }
 </section>
 
 <section class="page" id="competitions">
-<div class="heading"><div><h2>Competições</h2><p>Torneios da RFL</p></div><span class="badge">RFL</span></div>
+<div class="heading"><div><h2>Competições</h2><p></p></div><span class="badge">RFL</span></div>
 <div class="competition-card">
  <div class="competition-cover">
   <span class="competition-label">TORNEIO INTERNACIONAL</span>
@@ -2183,7 +2183,7 @@ html, body, body * { font-family: 'Aksioma', sans-serif !important; }
   <img class="competition-crest" src="https://assets.football-logos.cc/logos/tournaments/700x700/uefa-euro-2024.58440669.png" alt="Escudo da Euro 2024">
   <h2>Eurocopa</h2>
  </div>
-  <p>Competição entre seleções</p>
+  <p></p>
  </div>
  <div class="competition-body">
   <div id="eurocupContent"><p class="competition-empty">Carregando seleções e partidas...</p></div>
@@ -3680,6 +3680,37 @@ body, body * {
 .page .heading > div > p,
 .page .competition-cover > p,
 .page .home-welcome > p {
+  display:none!important;
+}
+</style>
+
+
+<style id="rfl-fixtures-borda-textos">
+.fixtures-strip {
+  border:0!important;
+  border-left:2px solid #fff!important;
+  border-right:2px solid #fff!important;
+  border-bottom:2px solid #fff!important;
+  border-top:0!important;
+  border-radius:0!important;
+  background:#2b2d31!important;
+}
+.fixtures-strip-head,
+.fixtures-window,
+.fixtures-track,
+.fixture-card {
+  background:#2b2d31!important;
+}
+.fixture-card {
+  border-right:1px solid #fff!important;
+  border-radius:0!important;
+}
+.fixture-card:last-child {
+  border-right:0!important;
+}
+
+/* Ocultar textos auxiliares dos cabeçalhos das páginas */
+.page > .heading p {
   display:none!important;
 }
 </style>
