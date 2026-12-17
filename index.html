@@ -3553,5 +3553,136 @@ body * {
 }
 </style>
 
+
+<style id="rfl-ajustes-visuais-final">
+/* CORES GERAIS */
+:root {
+  --side:#2b2d31!important;
+  --panel:#2b2d31!important;
+  --border:#2b2d31!important;
+  --hover:#383a40!important;
+}
+body, body * {
+  color:#fff;
+}
+
+/* CLUBES E DEMAIS CARDS */
+.club-card,
+.club-grid .club-card,
+.panel,
+.stat-card,
+.player-card,
+.search-results,
+.competition-card,
+.rank-card,
+.roster-card {
+  background:#2b2d31!important;
+  border-color:#2b2d31!important;
+  box-shadow:none!important;
+}
+
+/* FIXTURES */
+.fixtures-strip {
+  display:block;
+  margin:0!important;
+  padding:0!important;
+  background:#2b2d31!important;
+  border:1px solid #fff!important;
+  border-radius:0!important;
+  box-sizing:border-box!important;
+}
+.fixtures-strip-head,
+.fixtures-window,
+.fixtures-track {
+  margin:0!important;
+  background:#2b2d31!important;
+  border-radius:0!important;
+}
+.fixtures-track {
+  display:flex!important;
+  gap:0!important;
+  padding:0!important;
+}
+.fixture-card {
+  flex:1 1 0!important;
+  min-width:0!important;
+  margin:0!important;
+  background:#2b2d31!important;
+  border:0!important;
+  border-right:1px solid #fff!important;
+  border-radius:0!important;
+  box-shadow:none!important;
+}
+.fixture-card:last-child {
+  border-right:0!important;
+}
+@media(max-width:700px) {
+  .fixture-card {
+    flex:0 0 230px!important;
+    min-width:230px!important;
+  }
+}
+
+/* ESTATÍSTICAS AZUIS */
+.stat-value,
+.stat-number,
+.player-stat-value,
+.rfl-stat-value,
+.rfl-player-stat strong,
+.rfl-fifa-stat strong,
+.detail-stat strong,
+.score,
+.match-score,
+.goals,
+.assists,
+.clean-sheets,
+.rating,
+.stat-card .value,
+.stat-card strong,
+.player-number,
+.rank,
+.count {
+  color:#4da3ff!important;
+}
+
+/* GRÁFICOS AZUL-CLARO */
+.rfl-history-chart path,
+.rfl-history-chart polyline,
+.rfl-line-chart path,
+.rfl-line-chart polyline,
+.history-chart path,
+.history-chart polyline,
+.line-chart path,
+.line-chart polyline,
+.rfl-timeline-line {
+  stroke:#63b8ff!important;
+}
+.rfl-history-chart circle,
+.rfl-line-chart circle,
+.history-chart circle,
+.line-chart circle,
+.rfl-timeline-point circle {
+  fill:#63b8ff!important;
+}
+
+/* POPUP DISCORD: TUDO BRANCO */
+.rfl-player-popup,
+.rfl-player-popup * {
+  color:#fff!important;
+}
+.rfl-player-popup .rfl-player-stat strong,
+.rfl-player-popup .rfl-fifa-stat strong {
+  color:#fff!important;
+}
+
+/* REMOVER TEXTOS AUXILIARES DAS ABAS */
+.page > .heading p,
+.page .heading > div > p,
+.page .competition-cover > p,
+.page .home-welcome > p {
+  display:none!important;
+}
+</style>
+
 </body>
 </html>
