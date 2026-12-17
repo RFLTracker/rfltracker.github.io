@@ -360,6 +360,35 @@ footer{padding:35px}
 .nav-submenu button{width:100%;display:block;text-align:left;border:0;background:transparent;color:#aeb0bb;padding:11px 12px;border-radius:7px;font-size:13px}
 @media(max-width:650px){.hamburger{top:11px;left:12px}.topbar{padding-left:64px!important}.sidebar{width:min(285px,85vw)!important}}
 
+
+/* RFL HOME E LOGO */
+.page-name{display:flex;align-items:center}
+.sofascore-mark{width:112px;height:30px;object-fit:contain;filter:grayscale(1) brightness(0) invert(1)}
+.home-welcome{padding:25px 0 28px}
+.home-kicker{font-size:10px;letter-spacing:2px;font-weight:800;color:#929cff}
+.home-welcome h2{font-size:30px;letter-spacing:1px;margin:10px 0 7px}
+.home-welcome h2 span{color:#7885ff}
+.home-welcome p{color:var(--muted);font-size:13px}
+.home-shortcuts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px;margin:8px 0 22px}
+.home-shortcut{display:flex;align-items:center;gap:12px;min-width:0;padding:18px 15px;background:var(--panel);border:1px solid var(--border);border-radius:10px;color:var(--text);text-align:left}
+.home-shortcut:hover{border-color:var(--blue);background:var(--hover)}
+.shortcut-icon{font-size:22px}
+.shortcut-info{display:flex;flex:1;min-width:0;flex-direction:column;gap:5px}
+.shortcut-info strong{font-size:14px}
+.shortcut-info small{font-size:11px;color:var(--muted)}
+.shortcut-number{font-size:21px;font-weight:800;color:#929cff}
+.shortcut-arrow{font-size:22px;color:var(--muted)}
+.home-latest{max-width:650px}
+.competition-card{max-width:850px;background:var(--panel);border:1px solid var(--border);border-radius:12px;overflow:hidden}
+.competition-cover{padding:30px;background:linear-gradient(120deg,#20243a,#303b70)}
+.competition-label{font-size:10px;letter-spacing:1.5px;color:#b8beff;font-weight:800}
+.competition-cover h2{font-size:28px;margin:12px 0 5px}
+.competition-cover p{color:#c5c9e8;font-size:13px}
+.competition-body{padding:20px}
+.competition-body h3{font-size:15px;margin-bottom:12px}
+.competition-empty{color:var(--muted);font-size:13px;padding:15px 0}
+@media(max-width:700px){.home-shortcuts{grid-template-columns:1fr}.home-welcome{padding:20px 0}.home-welcome h2{font-size:26px}.home-shortcut{padding:15px}.sofascore-mark{width:100px}}
+
 </style>
 </head>
 <body>
@@ -374,8 +403,9 @@ footer{padding:35px}
 <summary>Área de clubes</summary>
 <div class="nav-submenu">
 <button data-page="clubs">Clubes</button>
+<button data-page="competitions">Competições</button>
 <button data-page="standings">Classificação</button>
-<button type="button" data-coming="competitions">Competições</button>
+
 </div>
 </details>
 <details class="nav-group">
@@ -390,7 +420,7 @@ footer{padding:35px}
 
 <div class="main">
 <header class="topbar">
-<div class="page-name" id="pageName">Dashboard</div>
+<div class="page-name" id="pageName"><img class="sofascore-mark" src="sofascore-logo.png" alt="SofaScore"></div>
 <div class="global-search">
 <input id="globalSearch" placeholder="Pesquisar clube ou jogador...">
 <div class="search-results" id="searchResults"></div>
@@ -411,26 +441,36 @@ footer{padding:35px}
 
 <main class="content">
 <section class="page active" id="dashboard">
-<div class="heading"><div><h2>Visão geral</h2><p>Roblox Football League · Dados oficiais</p></div><span class="badge">RFL DATABASE</span></div>
-<div class="grid">
-<div class="stat-card"><span>CLUBES</span><strong id="totalClubs">—</strong><small>Clubes cadastrados</small></div>
-<div class="stat-card"><span>JOGADORES</span><strong id="totalPlayers">—</strong><small>Elencos registrados</small></div>
-<div class="stat-card"><span>GOLS</span><strong id="totalGoals">—</strong><small>Total registrado</small></div>
-<div class="stat-card"><span>ASSISTÊNCIAS</span><strong id="totalAssists">—</strong><small>Total registrado</small></div>
+<div class="home-welcome">
+ <span class="home-kicker">ROBLOX FOOTBALL LEAGUE</span>
+ <h2>RFL <span>TRACKER</span></h2>
+ <p>Acompanhe clubes, jogadores e competições.</p>
 </div>
-<div class="two-columns">
-<div class="panel">
-<div class="panel-title"><h3>Clubes cadastrados</h3><span id="clubCountLabel"></span></div>
-<div class="panel-body" id="featuredClubs"></div>
+<div class="home-shortcuts">
+ <button class="home-shortcut" data-page="clubs">
+  <span class="shortcut-icon">⚽</span>
+  <span class="shortcut-info"><strong>Clubes</strong><small>Explorar clubes registrados</small></span>
+  <span class="shortcut-number" id="totalClubs">—</span><span class="shortcut-arrow">›</span>
+ </button>
+ <button class="home-shortcut" data-page="players">
+  <span class="shortcut-icon">♟</span>
+  <span class="shortcut-info"><strong>Jogadores</strong><small>Consultar atletas da liga</small></span>
+  <span class="shortcut-number" id="totalPlayers">—</span><span class="shortcut-arrow">›</span>
+ </button>
+ <button class="home-shortcut" data-page="competitions">
+  <span class="shortcut-icon">🏆</span>
+  <span class="shortcut-info"><strong>Competições</strong><small>Ver torneios e seleções</small></span>
+  <span class="shortcut-arrow">›</span>
+ </button>
 </div>
-<div class="panel">
-<div class="panel-title"><h3>Artilheiros</h3><span>TOP 5</span></div>
-<div class="table-wrap"><table><thead><tr><th>JOGADOR</th><th>CLUBE</th><th>GOLS</th></tr></thead><tbody id="topScorers"></tbody></table></div>
+<div class="home-latest panel">
+ <div class="panel-title"><h3>Última atualização</h3><span>DATABASE</span></div>
+ <div class="panel-body" id="updatedAt">Carregando...</div>
 </div>
-</div>
-<div class="panel">
-<div class="panel-title"><h3>Última atualização</h3><span>DATABASE</span></div>
-<div class="panel-body" id="updatedAt" style="color:var(--muted);font-size:12px">Carregando...</div>
+<div id="legacyHomeData" hidden>
+ <span id="totalGoals"></span><span id="totalAssists"></span>
+ <span id="clubCountLabel"></span><div id="featuredClubs"></div>
+ <table><tbody id="topScorers"></tbody></table>
 </div>
 </section>
 
@@ -474,6 +514,20 @@ footer{padding:35px}
 <div class="panel"><div class="table-wrap"><table><thead><tr><th>#</th><th>JOGADOR</th><th>CLUBE</th><th>VALOR</th></tr></thead><tbody id="rankingTable"></tbody></table></div></div>
 </section>
 
+<section class="page" id="competitions">
+<div class="heading"><div><h2>Competições</h2><p>Torneios da RFL</p></div><span class="badge">RFL</span></div>
+<div class="competition-card">
+ <div class="competition-cover">
+  <span class="competition-label">TORNEIO INTERNACIONAL</span>
+  <h2>Eurocopa</h2>
+  <p>Competição entre seleções</p>
+ </div>
+ <div class="competition-body">
+  <h3>Fase de grupos</h3>
+  <p class="competition-empty">Os grupos e as seleções serão cadastrados aqui.</p>
+ </div>
+</div>
+</section>
 <section class="page" id="detail">
 <div class="heading"><button class="back" id="backButton">← Voltar</button><span class="badge">PERFIL RFL</span></div>
 <div id="detailContent"></div>
@@ -506,8 +560,8 @@ function go(page){
  document.querySelectorAll('.page').forEach(x=>x.classList.remove('active'));
  target.classList.add('active');
  document.querySelectorAll('[data-page]').forEach(b=>b.classList.toggle('active',b.dataset.page===page));
- const names={dashboard:'Dashboard',clubs:'Clubes',players:'Jogadores',rankings:'Rankings',standings:'Classificação',detail:'Perfil'};
- $('pageName').textContent=names[page]||'RFL';
+ const names={dashboard:'Dashboard',clubs:'Clubes',players:'Jogadores',rankings:'Rankings',standings:'Classificação',competitions:'Competições',detail:'Perfil'};
+ $('pageName').setAttribute('aria-label',names[page]||'RFL');
  $('searchResults').style.display='none';
  window.scrollTo(0,0);
 }
