@@ -860,10 +860,10 @@ init();
 
 /* ESCUDOS RFL */
 .club-card-title{display:flex;align-items:center;gap:10px}
-.club-crest{width:23px;height:23px;object-fit:contain;flex:0 0 23px}
+.club-crest{width:23px!important;height:23px!important;max-width:23px;object-fit:contain;flex:0 0 23px}
 .club-detail-title{display:flex;align-items:center;gap:16px}
-.club-detail-crest{width:23px;height:23px;object-fit:contain;flex:0 0 23px}
-.global-club-crest{width:25px;height:25px;object-fit:contain;flex:0 0 25px}
+.club-detail-crest{width:23px!important;height:23px!important;min-width:23px;max-width:23px;object-fit:contain;flex:0 0 23px;border-radius:0!important}
+.global-club-crest{width:23px!important;height:23px!important;object-fit:contain;flex:0 0 23px}
 .fixture-teams{display:grid!important;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:7px;white-space:normal!important}
 .fixture-side{display:flex;align-items:center;gap:6px;min-width:0}
 .fixture-side strong{font-size:11px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
