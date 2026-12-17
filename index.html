@@ -469,8 +469,8 @@ footer{padding:35px}
 \n.hamburger.menu-hidden{display:none!important}\n</style>
 </head>
 <body>
-<div class="app">
 <button class="hamburger" id="menuToggle" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span><span></span></button>
+<div class="app">
 <div class="menu-backdrop" id="menuBackdrop"></div>
 <aside class="sidebar" id="mainMenu">
 <div class="menu-brand"><img src="sofascore-logo.png" alt="RFL"><button id="menuClose" aria-label="Fechar menu">×</button></div>
@@ -620,7 +620,7 @@ const playerName=p=>p.displayName||p.username||'Jogador';
 
 
 const menuToggle=$('menuToggle'),mainMenu=$('mainMenu'),menuBackdrop=$('menuBackdrop');
-document.body.appendChild(menuToggle);
+
 function closeMenu(){mainMenu.classList.remove('menu-open');menuBackdrop.classList.remove('visible');menuToggle.classList.remove('menu-hidden');menuToggle.setAttribute('aria-expanded','false')}
 menuToggle.addEventListener('click',()=>{const open=!mainMenu.classList.contains('menu-open');mainMenu.classList.toggle('menu-open',open);menuBackdrop.classList.toggle('visible',open);menuToggle.classList.toggle('menu-hidden',open);menuToggle.setAttribute('aria-expanded',String(open))});
 $('menuClose').addEventListener('click',closeMenu);
