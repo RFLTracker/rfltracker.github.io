@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-17T13:05:23.006Z",
-  "atualizadoEm": "2026-12-17T21:33:46.565Z",
+  "atualizadoEm": "2026-12-17T22:05:33.714Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -1692,6 +1692,24 @@
           },
           "historicoTemporadas": [],
           "clube": "Romênia"
+        },
+        {
+          "robloxId": "7840207255",
+          "username": "plagghost",
+          "displayName": "Plag",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-AE5018E351B20A1CB09F4893B3684D25-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "mc",
+          "funcao": "Titular",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "historicoTemporadas": [],
+          "clube": "Romênia"
         }
       ]
     },
@@ -3168,6 +3186,24 @@
       "historicoTemporadas": [],
       "clube": "Romênia"
     },
+    "7840207255": {
+      "robloxId": "7840207255",
+      "username": "plagghost",
+      "displayName": "Plag",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-AE5018E351B20A1CB09F4893B3684D25-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "mc",
+      "funcao": "Titular",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "historicoTemporadas": [],
+      "clube": "Romênia"
+    },
     "11864492004": {
       "robloxId": "11864492004",
       "username": "Matheus_SkillerD10",
@@ -3191,5 +3227,5 @@
   "classificacoes": {},
   "rankingResultados": [],
   "competicoes": [],
-  "resultadosAtualizadosEm": "2026-12-17T21:33:46.698Z"
+  "resultadosAtualizadosEm": "2026-12-17T22:05:33.836Z"
 }
