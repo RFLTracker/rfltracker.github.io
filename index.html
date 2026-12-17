@@ -336,126 +336,28 @@ footer{padding:35px}
  .fixtures-strip{margin:10px 10px 0}
 }
 
-
-/* RFL REDESIGN - HEADER E DRAWER */
-:root{--bg:#121418;--side:#1c1f26;--panel:#1c1f26;--border:#2b303a;--text:#fff;--muted:#9ca3af;--blue:#4f46e5;--hover:#292d38}
-body{background:var(--bg);color:var(--text);font-family:Inter,Roboto,Arial,sans-serif}
-.app,.main{background:var(--bg)}
-.sidebar{position:fixed!important;z-index:1000;left:0;top:0;bottom:0;width:280px!important;padding:24px 16px!important;background:#1c1f26!important;border-right:1px solid #2b303a!important;transform:translateX(-105%);transition:transform .25s ease;overflow-y:auto;display:block!important}
-.sidebar.open{transform:translateX(0)}
-.drawer-brand{padding:8px 12px 28px;display:flex;flex-direction:column;gap:4px}
-.drawer-brand span{font-size:30px;font-weight:900;letter-spacing:3px;color:#fff}
-.drawer-brand small{font-size:9px;letter-spacing:1.6px;color:#9ca3af}
-.nav{display:flex!important;flex-direction:column!important;gap:7px!important}
-.nav button{width:100%;text-align:left!important;display:flex;align-items:center;gap:13px;padding:13px 14px!important;border:0!important;border-radius:11px!important;background:transparent!important;color:#c5cad4!important;font-size:14px!important}
-.nav button.active,.nav button:hover{background:#4f46e5!important;color:#fff!important}
-.nav-label{padding:20px 12px 7px;color:#737d8e;font-size:10px;font-weight:800;letter-spacing:1.3px}
-.drawer-backdrop{display:none;position:fixed;inset:0;background:rgba(0,0,0,.62);z-index:999}
-.drawer-backdrop.show{display:block}
-.main{width:100%!important;margin:0!important;padding-bottom:0}
-.topbar{height:auto!important;min-height:70px;padding:12px 20px!important;display:flex;align-items:center;gap:15px;background:#121418!important;border-bottom:1px solid #252a33!important}
-.menu-toggle,.login-arrow{width:42px;height:42px;flex:0 0 42px;border:0;border-radius:50%;background:#1c1f26;color:#fff;font-size:21px;cursor:pointer}
-.login-arrow{background:#4f46e5;font-weight:800}
-.rfl-wordmark{font-size:25px;font-weight:900;letter-spacing:2px;color:#fff}
-.global-search{position:relative;max-width:650px;flex:1;margin-left:auto}
-.global-search input{width:100%;height:44px;padding:0 17px;border:1px solid #2b303a;border-radius:999px;background:#1c1f26;color:#fff;outline:none}
-.global-search input:focus{border-color:#4f46e5;box-shadow:0 0 15px rgba(79,70,229,.22)}
-.page-name{display:none!important}
-@media(max-width:600px){.topbar{gap:9px;padding:10px!important}.rfl-wordmark{font-size:21px}.global-search input{font-size:11px;padding:0 12px}.menu-toggle,.login-arrow{width:38px;height:38px;flex-basis:38px}}
-
-
-/* RFL HOME - SEASON 17 */
-.home-kicker{font-size:11px;font-weight:800;letter-spacing:2px;color:#8993aa;margin:8px 0 18px}
-.home-hero{position:relative;min-height:220px;border-radius:14px;padding:30px;margin-bottom:16px;overflow:hidden;display:flex;align-items:center;justify-content:space-between}
-.career-card{background:linear-gradient(115deg,#303caa 0%,#4f46e5 65%,#6559ef 100%)}
-.match-card{background:linear-gradient(110deg,#202633,#252b3b)}
-.home-card-content{position:relative;z-index:2;max-width:470px}
-.home-eyebrow{display:block;font-size:10px;font-weight:800;letter-spacing:1.8px;color:#c5c9ff;margin-bottom:12px}
-.home-hero h2{font-size:32px;line-height:1.1;margin:0 0 10px;color:#fff}
-.home-hero p{font-size:13px;line-height:1.7;color:#e0e3ff;max-width:390px;margin:0 0 20px}
-.match-card p{color:#b8c0d0}
-.home-action{border:0;border-radius:999px;background:#fff;color:#28316f;padding:11px 17px;font-weight:800;font-size:12px;cursor:pointer}
-.home-action span{margin-left:12px}
-.home-art{position:absolute;right:7%;top:50%;transform:translateY(-50%);width:155px;height:155px;border-radius:50%;display:flex;align-items:center;justify-content:center;gap:10px;opacity:.85}
-.career-art{background:radial-gradient(circle,#a7b1ff 0%,#6572e8 42%,rgba(79,70,229,.1) 72%)}
-.career-art span{font-size:38px;font-weight:900;letter-spacing:3px;color:#fff}
-.home-art small{font-size:10px;line-height:1.5;font-weight:900;letter-spacing:1px;color:#fff}
-.match-art{background:radial-gradient(circle,#4b5873 0%,#30394d 48%,rgba(30,38,53,.1) 75%)}
-.match-art span{font-size:65px}
-.home-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:16px 0}
-.home-tile{position:relative;min-height:190px;overflow:hidden;text-align:left;border:1px solid #2b303a;border-radius:14px;padding:22px;background:#1c1f26;color:#fff;cursor:pointer}
-.home-tile strong,.home-records strong{display:block;font-size:25px;margin-bottom:8px}
-.tile-description{display:block;max-width:190px;font-size:12px;line-height:1.6;color:#9ca3af}
-.players-tile{background:linear-gradient(135deg,#202b43,#1c1f26)}
-.teams-tile{background:linear-gradient(135deg,#29233e,#1c1f26)}
-.tile-art{position:absolute;right:20px;bottom:8px;font-size:76px;font-weight:900;color:rgba(130,150,255,.24)}
-.tile-arrow{position:absolute;right:18px;top:17px;color:#aeb6ff;font-size:20px}
-.home-records{position:relative;width:100%;min-height:135px;padding:22px 26px;text-align:left;border:1px solid #2b303a;border-radius:14px;background:linear-gradient(110deg,#242832,#1c1f26);color:#fff;display:flex;align-items:center;justify-content:space-between;cursor:pointer}
-.home-records p{margin:0;color:#9ca3af;font-size:12px}
-.records-art{font-size:65px;opacity:.55;margin-right:35px}
-.home-data-hidden{display:none!important}
-@media(max-width:600px){
- .home-hero{min-height:205px;padding:22px 19px}
- .home-hero h2{font-size:26px}
- .home-hero p{max-width:230px;font-size:12px}
- .home-art{right:-30px;opacity:.35}
- .home-grid{gap:10px}
- .home-tile{min-height:175px;padding:16px}
- .home-tile strong,.home-records strong{font-size:21px}
- .tile-art{font-size:58px;right:12px}
- .home-records{padding:18px}
- .records-art{font-size:48px;margin-right:20px}
-}
-\n
-/* RFL CLUB DIRECTORY */
-.clubs-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:15px;margin:10px 0 24px}
-.clubs-heading h2{font-size:32px;margin:0 0 7px;color:#fff}
-.clubs-heading p{margin:0;color:#9ca3af;font-size:13px}
-.clubs-count{padding:9px 14px;border-radius:999px;background:#25283a;color:#b8baff;font-size:12px;font-weight:800}
-.clubs-toolbar{margin-bottom:20px}
-.clubs-toolbar .field{width:100%;max-width:480px;height:46px;padding:0 17px;border:1px solid #303541;border-radius:12px;background:#1c1f26;color:#fff;outline:none}
-.clubs-toolbar .field:focus{border-color:#4f46e5;box-shadow:0 0 15px rgba(79,70,229,.2)}
-.club-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
-.club-card{min-width:0;padding:19px;border:1px solid #2b303a;border-radius:14px;background:linear-gradient(145deg,#20242e,#1a1d24);cursor:pointer;transition:border-color .18s,background .18s}
-.club-card:hover{border-color:#4f46e5;background:#222635}
-.club-card-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:17px}
-.club-crest{width:53px;height:53px;border-radius:15px;display:grid;place-items:center;background:linear-gradient(140deg,#4f46e5,#7770f4);box-shadow:0 0 20px rgba(79,70,229,.25);font-size:17px;font-weight:900;color:#fff;letter-spacing:1px}
-.club-open{color:#9ca3af;font-size:19px}
-.club-card h3{font-size:19px;color:#fff;margin:0 0 17px;overflow-wrap:anywhere}
-.club-manager{display:flex;align-items:center;gap:10px;min-height:39px;margin-bottom:17px}
-.club-manager img{width:34px;height:34px;object-fit:cover;border-radius:50%;background:#303541}
-.club-manager div{display:flex;flex-direction:column;gap:3px;min-width:0}
-.club-manager small,.club-card-footer span{font-size:9px;letter-spacing:1.2px;color:#858fa1;font-weight:800}
-.club-manager strong{font-size:12px;color:#dce0e9;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.club-card-footer{padding-top:13px;border-top:1px solid #303541;display:flex;align-items:center;justify-content:space-between;gap:8px}
-.club-card-footer strong{font-size:11px;color:#aeb5ff}
-@media(max-width:520px){.club-grid{gap:10px}.club-card{padding:14px}.club-card h3{font-size:16px}.club-crest{width:45px;height:45px}.clubs-heading h2{font-size:27px}}
-\n</style>
+</style>
 </head>
 <body>
 <div class="app">
-<aside class="sidebar" id="sideDrawer">
-  <div class="drawer-brand"><span>RFL</span><small>ROBLOX FOOTBALL LEAGUE</small></div>
-  <nav class="nav">
-    <button class="active" data-page="dashboard">⌂ <span>Início</span></button>
-    <div class="nav-label">CLUBES E JOGADORES</div>
-    <button data-page="clubs">⚑ <span>Equipes</span></button>
-    <button data-page="players">♙ <span>Jogadores</span></button>
-    <div class="nav-label">COMPETIÇÕES</div>
-    <button data-page="standings">▤ <span>Classificação</span></button>
-    <button data-page="rankings">▥ <span>Rankings</span></button>
-  </nav>
+<aside class="sidebar">
+<div class="brand"><img src="sofascore-logo.png" alt="RFL"></div>
+<nav class="nav">
+<button class="active" data-page="dashboard">Início</button>
+<button data-page="clubs">Equipes</button>
+<button data-page="standings">Classificação</button>
+<button data-page="players">Jogadores</button>
+<button data-page="rankings">Rankings</button>
+</nav>
 </aside>
-<div class="drawer-backdrop" id="drawerBackdrop"></div>
+
 <div class="main">
 <header class="topbar">
-  <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">☰</button>
-  <div class="rfl-wordmark">RFL</div>
-  <div class="global-search">
-    <input id="globalSearch" placeholder="Pesquise jogadores, clubes ou competições...">
-    <div class="search-results" id="searchResults"></div>
-  </div>
-  <button class="login-arrow" type="button" aria-label="Acesso">↗</button>
+<div class="page-name" id="pageName">Dashboard</div>
+<div class="global-search">
+<input id="globalSearch" placeholder="Pesquisar clube ou jogador...">
+<div class="search-results" id="searchResults"></div>
+</div>
 </header>
 
 <section class="fixtures-strip" aria-label="Próximas partidas">
@@ -471,75 +373,33 @@ body{background:var(--bg);color:var(--text);font-family:Inter,Roboto,Arial,sans-
 </section>
 
 <main class="content">
-
 <section class="page active" id="dashboard">
-  <div class="home-kicker">SEASON 17 · RFL CLUB HUB</div>
-
-  <div class="home-hero career-card">
-    <div class="home-card-content">
-      <span class="home-eyebrow">SEASON 17 · YOUR JOURNEY</span>
-      <h2>Career Hub</h2>
-      <p>Manage your RFL career, club activity and season journey in one place.</p>
-      <button class="home-action" data-page="clubs">Open hub <span>→</span></button>
-    </div>
-    <div class="home-art career-art"><span>RFL</span><small>SEASON<br>17</small></div>
-  </div>
-
-  <div class="home-hero match-card">
-    <div class="home-card-content">
-      <span class="home-eyebrow">S17 CLUB SEASON</span>
-      <h2>Match Centre</h2>
-      <p>Fixtures, match information and the latest club results.</p>
-      <button class="home-action" data-page="standings">Open matches <span>→</span></button>
-    </div>
-    <div class="home-art match-art"><span>⚽</span><small>RFL<br>LIVE</small></div>
-  </div>
-
-  <div class="home-grid">
-    <button class="home-tile players-tile" data-page="players">
-      <span class="home-eyebrow">EVERY PLAYER</span>
-      <strong>Players</strong>
-      <span class="tile-description">Explore the RFL player database</span>
-      <span class="tile-art">♙</span>
-      <span class="tile-arrow">↗</span>
-    </button>
-    <button class="home-tile teams-tile" data-page="clubs">
-      <span class="home-eyebrow">CLUB FOOTBALL</span>
-      <strong>Teams</strong>
-      <span class="tile-description">Discover clubs and their squads</span>
-      <span class="tile-art">⚑</span>
-      <span class="tile-arrow">↗</span>
-    </button>
-  </div>
-
-  <button class="home-records" data-page="rankings">
-    <div>
-      <span class="home-eyebrow">ALL-TIME</span>
-      <strong>Records</strong>
-      <p>Statistics, rankings and player achievements.</p>
-    </div>
-    <span class="records-art">🏆</span>
-    <span class="tile-arrow">↗</span>
-  </button>
-
-  <div class="home-data-hidden" aria-hidden="true">
-    <span id="totalClubs"></span><span id="totalPlayers"></span>
-    <span id="totalGoals"></span><span id="totalAssists"></span>
-    <span id="clubCountLabel"></span><div id="featuredClubs"></div>
-    <table><tbody id="topScorers"></tbody></table>
-    <div id="updatedAt"></div>
-  </div>
+<div class="heading"><div><h2>Visão geral</h2><p>Roblox Football League · Dados oficiais</p></div><span class="badge">RFL DATABASE</span></div>
+<div class="grid">
+<div class="stat-card"><span>CLUBES</span><strong id="totalClubs">—</strong><small>Clubes cadastrados</small></div>
+<div class="stat-card"><span>JOGADORES</span><strong id="totalPlayers">—</strong><small>Elencos registrados</small></div>
+<div class="stat-card"><span>GOLS</span><strong id="totalGoals">—</strong><small>Total registrado</small></div>
+<div class="stat-card"><span>ASSISTÊNCIAS</span><strong id="totalAssists">—</strong><small>Total registrado</small></div>
+</div>
+<div class="two-columns">
+<div class="panel">
+<div class="panel-title"><h3>Clubes cadastrados</h3><span id="clubCountLabel"></span></div>
+<div class="panel-body" id="featuredClubs"></div>
+</div>
+<div class="panel">
+<div class="panel-title"><h3>Artilheiros</h3><span>TOP 5</span></div>
+<div class="table-wrap"><table><thead><tr><th>JOGADOR</th><th>CLUBE</th><th>GOLS</th></tr></thead><tbody id="topScorers"></tbody></table></div>
+</div>
+</div>
+<div class="panel">
+<div class="panel-title"><h3>Última atualização</h3><span>DATABASE</span></div>
+<div class="panel-body" id="updatedAt" style="color:var(--muted);font-size:12px">Carregando...</div>
+</div>
 </section>
 
-
 <section class="page" id="clubs">
-<div class="clubs-heading">
-  <div><span class="home-eyebrow">RFL DATABASE · SEASON 17</span><h2>Equipes</h2><p>Explore os clubes e seus elencos.</p></div>
-  <span class="clubs-count" id="clubTotalBadge">0 clubes</span>
-</div>
-<div class="clubs-toolbar">
-  <input class="field" id="clubSearch" placeholder="⌕  Pesquisar clube ou manager...">
-</div>
+<div class="heading"><div><h2>Clubes</h2><p>Diretório oficial dos clubes da RFL</p></div><span class="badge" id="clubTotalBadge">0 clubes</span></div>
+<div class="toolbar"><input class="field" id="clubSearch" placeholder="Pesquisar clube ou manager..."></div>
 <div class="club-grid" id="clubGrid"></div>
 </section>
 
@@ -614,24 +474,6 @@ document.addEventListener('click',e=>{
  go(b.dataset.page);
 });
 
-
-const drawer=$('sideDrawer');
-const drawerBackdrop=$('drawerBackdrop');
-$('menuToggle').addEventListener('click',()=>{
- drawer.classList.toggle('open');
- drawerBackdrop.classList.toggle('show');
-});
-drawerBackdrop.addEventListener('click',()=>{
- drawer.classList.remove('open');
- drawerBackdrop.classList.remove('show');
-});
-drawer.addEventListener('click',e=>{
- if(e.target.closest('button[data-page]')){
-  drawer.classList.remove('open');
-  drawerBackdrop.classList.remove('show');
- }
-});
-
 function playerCard(p){
  return `<article class="player-card" data-player="${esc(p.robloxId)}">
  <img class="avatar" src="${avatar(p)}" onerror="this.style.opacity='.25'" alt="">
@@ -640,23 +482,11 @@ function playerCard(p){
  <div class="player-number">${num(p,'goals')} ⚽</div></article>`;
 }
 function clubCard(c){
- const roster=c.jogadores||[];
- const manager=c.manager||{};
- const initials=String(c.nome||'RFL').trim().split(/\\s+/).slice(0,2).map(x=>x[0]||'').join('').toUpperCase();
  return `<article class="club-card" data-club="${esc(c.nome)}">
-  <div class="club-card-top">
-   <div class="club-crest">${esc(initials)}</div>
-   <span class="club-open">↗</span>
-  </div>
-  <h3>${esc(c.nome)}</h3>
-  <div class="club-manager">
-   <img src="${esc(manager.foto||'')}" onerror="this.style.display='none'" alt="">
-   <div><small>MANAGER</small><strong>${esc(manager.displayName||manager.username||'Não cadastrado')}</strong></div>
-  </div>
-  <div class="club-card-footer">
-   <span>ELENCO</span><strong>${roster.length} jogadores</strong>
-  </div>
- </article>`;
+ <h3>${esc(c.nome)}</h3>
+ <p>Manager: ${esc(c.manager?.displayName||c.manager?.username||'Não cadastrado')}<br>
+ Estádio: ${esc(c.estadio||'Não cadastrado')}</p>
+ <div class="count">${(c.jogadores||[]).length} jogadores →</div></article>`;
 }
 function showPlayer(id){
  const p=DB.players.find(x=>String(x.robloxId)===String(id));if(!p)return;
