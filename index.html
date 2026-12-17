@@ -1342,6 +1342,42 @@ html, body, body * { font-family: 'Aksioma', sans-serif !important; }
 
 
 </style>
+
+<style id="rfl-dynamic-style">
+.rfl-live-panel{background:rgba(37,40,50,.45);border-radius:12px;padding:18px;margin:14px 0 22px}
+.rfl-live-panel h3{font-size:17px;margin:0 0 14px}
+.rfl-live-muted{color:var(--muted);font-size:12px}
+.rfl-live-list{display:grid;gap:9px}
+.rfl-live-match{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:12px;padding:12px;background:rgba(255,255,255,.025);border-radius:9px}
+.rfl-live-team{font-weight:700;overflow-wrap:anywhere}
+.rfl-live-team:last-child{text-align:right}
+.rfl-live-score{font-weight:800;font-size:18px;white-space:nowrap}
+.rfl-live-meta{grid-column:1/-1;color:var(--muted);font-size:11px}
+.rfl-live-table{width:100%;border-collapse:collapse;font-size:12px}
+.rfl-live-table th,.rfl-live-table td{padding:10px 8px;text-align:left;border-bottom:1px solid rgba(255,255,255,.06)}
+.rfl-live-table th{color:var(--muted);font-weight:600}
+.rfl-live-table td:first-child,.rfl-live-table td:nth-child(n+3){font-variant-numeric:tabular-nums}
+.rfl-live-scroll{overflow-x:auto}
+.rfl-live-empty{color:var(--muted);font-size:13px;padding:10px 0}
+@media(max-width:600px){.rfl-live-panel{padding:13px}.rfl-live-match{gap:7px;padding:10px}.rfl-live-score{font-size:16px}.rfl-live-table{min-width:520px}}
+</style>
+
+
+<style id="rfl-auto-competition-themes">
+#rfl-competition-themes{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin:0 0 22px}
+.rfl-comp-theme{--comp-a:#263b72;--comp-b:#17213d;position:relative;isolation:isolate;overflow:hidden;min-height:176px;padding:22px;border-radius:14px;background:linear-gradient(125deg,var(--comp-a),var(--comp-b) 75%);display:flex;align-items:center;justify-content:space-between;gap:16px}
+.rfl-comp-theme:after{content:"";position:absolute;z-index:-1;width:190px;height:190px;border:1px solid #ffffff18;border-radius:50%;right:-55px;top:-65px;box-shadow:0 0 0 22px #ffffff08,0 0 0 48px #ffffff05}
+.rfl-comp-info{min-width:0}
+.rfl-comp-label{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:#ffffffa8;margin-bottom:9px}
+.rfl-comp-name{font-size:25px;line-height:1.1;font-weight:800;color:#fff;overflow-wrap:anywhere}
+.rfl-comp-season{font-size:12px;color:#ffffffb8;margin-top:8px}
+.rfl-comp-art{display:flex;align-items:center;justify-content:center;gap:10px;flex-shrink:0}
+.rfl-comp-logo{width:66px;height:66px;object-fit:contain;filter:drop-shadow(0 5px 12px #0005)}
+.rfl-comp-trophy{width:78px;height:94px;object-fit:contain;filter:drop-shadow(0 7px 12px #0005)}
+.rfl-comp-fallback{width:66px;height:66px;border-radius:50%;display:grid;place-items:center;background:#ffffff12;color:#fff;font-size:20px;font-weight:800}
+@media(max-width:520px){#rfl-competition-themes{grid-template-columns:1fr}.rfl-comp-theme{min-height:145px;padding:17px}.rfl-comp-name{font-size:21px}.rfl-comp-logo{width:52px;height:52px}.rfl-comp-trophy{width:58px;height:76px}}
+</style>
+
 </head>
 <body>
 <button class="hamburger" id="menuToggle" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span><span></span></button>
@@ -2051,5 +2087,194 @@ footer {
 }
 
 </style>
+
+<script id="rfl-dynamic-data">
+/* RFL-DYNAMIC-DATA-V1 */
+(async function(){
+  const $ = id => document.getElementById(id);
+  const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({
+    '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'
+  })[c]);
+  const panel = (title, body) =>
+    `<section class="rfl-live-panel"><h3>${title}</h3>${body}</section>`;
+  const empty = '<div class="rfl-live-empty">Ainda não há resultados registrados.</div>';
+
+  function renderMatches(matches){
+    if(!matches.length) return empty;
+    return `<div class="rfl-live-list">${matches.slice(0,8).map(m => `
+      <article class="rfl-live-match">
+        <div class="rfl-live-team">${esc(m.home_team)}</div>
+        <div class="rfl-live-score">${Number(m.home_score)||0} - ${Number(m.away_score)||0}</div>
+        <div class="rfl-live-team">${esc(m.away_team)}</div>
+        <div class="rfl-live-meta">${esc(m.competition || 'Partida')} · ${esc(m.phase || '')} · ${m.date ? new Date(m.date).toLocaleDateString('pt-BR') : ''}</div>
+      </article>`).join('')}</div>`;
+  }
+
+  function renderStandings(data){
+    const entries = Object.values(data || {});
+    if(!entries.length) return empty;
+    return entries.map(comp => `
+      <h4 style="margin:14px 0 8px">${esc(comp.name)}</h4>
+      <div class="rfl-live-scroll"><table class="rfl-live-table">
+        <thead><tr><th>#</th><th>CLUBE</th><th>J</th><th>V</th><th>E</th><th>D</th><th>SG</th><th>PTS</th></tr></thead>
+        <tbody>${(comp.table || []).map((t,i)=>`
+          <tr><td>${i+1}</td><td><b>${esc(t.team)}</b></td><td>${t.played}</td>
+          <td>${t.wins}</td><td>${t.draws}</td><td>${t.losses}</td>
+          <td>${t.goalDifference>0?'+':''}${t.goalDifference}</td><td><b>${t.points}</b></td></tr>
+        `).join('')}</tbody>
+      </table></div>`).join('');
+  }
+
+  function renderPlayerRanking(players, key, label){
+    const sorted = [...(players || [])].sort((a,b)=>(Number(b[key])||0)-(Number(a[key])||0));
+    if(!sorted.length) return empty;
+    return `<div class="rfl-live-scroll"><table class="rfl-live-table">
+      <thead><tr><th>#</th><th>JOGADOR</th><th>CLUBE</th><th>${label}</th></tr></thead>
+      <tbody>${sorted.slice(0,20).map((p,i)=>`
+        <tr><td>${i+1}</td><td><b>${esc(p.displayName || p.username || p.player)}</b></td>
+        <td>${esc(p.clube || '—')}</td><td><b>${Number(p[key])||0}</b></td></tr>
+      `).join('')}</tbody>
+    </table></div>`;
+  }
+
+  try {
+    const response = await fetch('./public-data.json?v='+Date.now(), {cache:'no-store'});
+    if(!response.ok) throw new Error('Não foi possível carregar os dados públicos.');
+    const db = await response.json();
+
+    const matches = Array.isArray(db.partidas) ? db.partidas : [];
+    const rankings = Array.isArray(db.rankingResultados) ? db.rankingResultados : [];
+    const standings = db.classificacoes || {};
+
+    const dashboard = $('dashboard');
+    if(dashboard){
+      dashboard.insertAdjacentHTML('beforeend',
+        panel('Últimos resultados', renderMatches(matches)));
+    }
+
+    const competitions = $('competitions');
+    if(competitions){
+      competitions.insertAdjacentHTML('beforeend',
+        panel('Classificação por competição', renderStandings(standings)) +
+        panel('Histórico de partidas', renderMatches(matches)));
+    }
+
+    const rankingPage = $('rankings');
+    if(rankingPage){
+      rankingPage.insertAdjacentHTML('beforeend',
+        panel('Artilharia — resultados oficiais', renderPlayerRanking(rankings,'goals','GOLS')) +
+        panel('Assistências — resultados oficiais', renderPlayerRanking(rankings,'assists','ASSISTÊNCIAS')));
+    }
+  } catch(error) {
+    console.error('RFL dynamic data:', error);
+  }
+})();
+</script>
+
+
+<script id="rfl-auto-competition-themes">
+// RFL_AUTO_COMPETITION_THEMES
+(async function(){
+  const section=document.getElementById('competitions');
+  if(!section || document.getElementById('rfl-competition-themes')) return;
+
+  const themes=[
+    {keys:['euro','europa'],a:'#244b9b',b:'#101d43',label:'European Championship',logo:'https://assets.football-logos.cc/logos/tournaments/700x700/uefa-euro-2024.58440669.png'},
+    {keys:['champions','ucl'],a:'#17265c',b:'#090e2d',label:'Champions League'},
+    {keys:['brasileirao','brasileirão','serie a'],a:'#176b48',b:'#103426',label:'Brazilian Championship'},
+    {keys:['libertadores'],a:'#17604d',b:'#102c28',label:'Continental Championship'},
+    {keys:['copa do brasil','copa'],a:'#8a6425',b:'#382914',label:'Cup Competition'},
+    {keys:['mundial','world cup'],a:'#286b78',b:'#142f43',label:'World Championship'}
+  ];
+
+  const clean=v=>String(v||'').trim();
+  const getName=x=>clean(typeof x==='string'?x:(x?.nome||x?.name||x?.competicao||x?.titulo||x?.competition));
+  let db={};
+  try{
+    const response=await fetch('public-data.json?themes='+Date.now(),{cache:'no-store'});
+    if(response.ok) db=await response.json();
+  }catch(e){}
+
+  const names=new Set();
+  const add=x=>{const n=getName(x);if(n)names.add(n)};
+  (Array.isArray(db.competicoes)?db.competicoes:Object.values(db.competicoes||{})).forEach(add);
+  (Array.isArray(db.partidas)?db.partidas:[]).forEach(x=>add(x));
+  (Array.isArray(db.fixtures)?db.fixtures:[]).forEach(x=>add(x));
+
+  if(!names.size) names.add('Eurocopa');
+
+  function themeFor(name){
+    const n=name.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+    return themes.find(t=>t.keys.some(k=>n.includes(k)))||{a:'#39465f',b:'#1c2435',label:'RFL Competition'};
+  }
+
+  const cupSvg='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(
+    '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 120"><g fill="none" stroke="#e5c77a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M30 12h40v17c0 24-8 36-20 36S30 53 30 29z"/><path d="M30 20H14v9c0 16 8 23 22 23M70 20h16v9c0 16-8 23-22 23M50 65v25M35 91h30M28 104h44"/></g></svg>'
+  );
+
+  async function findLogo(name){
+    const t=themeFor(name);
+    if(t.logo) return t.logo;
+    try{
+      const q=encodeURIComponent(name+' football competition logo emblem');
+      const url='https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch='+q+'&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url&iiurlwidth=300&format=json&origin=*';
+      const r=await fetch(url);
+      const j=await r.json();
+      const pages=Object.values(j.query?.pages||{});
+      const best=pages.find(x=>/logo|emblem|crest/i.test(x.title||''))||pages[0];
+      return best?.imageinfo?.[0]?.thumburl||best?.imageinfo?.[0]?.url||'';
+    }catch(e){return '';}
+  }
+
+  const wrap=document.createElement('div');
+  wrap.id='rfl-competition-themes';
+  const entries=[...names].map(name=>({name,theme:themeFor(name)}));
+
+  for(const item of entries){
+    const logo=await findLogo(item.name);
+    const card=document.createElement('article');
+    card.className='rfl-comp-theme';
+    card.style.setProperty('--comp-a',item.theme.a);
+    card.style.setProperty('--comp-b',item.theme.b);
+    const info=document.createElement('div');
+    info.className='rfl-comp-info';
+    const label=document.createElement('div');
+    label.className='rfl-comp-label';
+    label.textContent=item.theme.label;
+    const title=document.createElement('div');
+    title.className='rfl-comp-name';
+    title.textContent=item.name;
+    const season=document.createElement('div');
+    season.className='rfl-comp-season';
+    season.textContent='RFL • Official Competition';
+    info.append(label,title,season);
+
+    const art=document.createElement('div');
+    art.className='rfl-comp-art';
+    if(logo){
+      const img=document.createElement('img');
+      img.className='rfl-comp-logo';
+      img.src=logo;
+      img.alt='Logo '+item.name;
+      img.onerror=()=>img.remove();
+      art.append(img);
+    }else{
+      const fallback=document.createElement('div');
+      fallback.className='rfl-comp-fallback';
+      fallback.textContent=item.name.split(/\s+/).slice(0,2).map(x=>x[0]||'').join('').toUpperCase();
+      art.append(fallback);
+    }
+    const trophy=document.createElement('img');
+    trophy.className='rfl-comp-trophy';
+    trophy.src=cupSvg;
+    trophy.alt='Troféu';
+    art.append(trophy);
+    card.append(info,art);
+    wrap.append(card);
+  }
+  section.insertBefore(wrap,section.firstChild);
+})();
+</script>
+
 </body>
 </html>
