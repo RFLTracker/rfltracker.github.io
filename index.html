@@ -2062,6 +2062,16 @@ html, body, body * { font-family: 'Aksioma', sans-serif !important; }
 }
 </style>
 
+
+<style id="rfl-breadcrumb-final">
+.page-name{display:flex!important;align-items:center!important;gap:14px!important}
+.rfl-breadcrumb{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:#fff;white-space:nowrap}
+.rfl-breadcrumb button{border:0;background:transparent;color:#fff;font:inherit;padding:0;cursor:pointer}
+.rfl-breadcrumb button:hover{color:#63b8ff}
+.rfl-breadcrumb span:first-of-type{color:#858b96}
+#breadcrumbCurrent{color:#fff}
+</style>
+
 </head>
 <body>
 <button class="hamburger" id="menuToggle" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span><span></span></button>
@@ -2087,7 +2097,7 @@ html, body, body * { font-family: 'Aksioma', sans-serif !important; }
 
 <div class="main">
 <header class="topbar">
-<div class="page-name" id="pageName"><img class="sofascore-mark" src="sofascore-logo.png" alt="SofaScore"></div>
+<div class="page-name" id="pageName"><img class="sofascore-mark" src="sofascore-logo.png" alt="SofaScore"><nav class="rfl-breadcrumb" aria-label="Navegação"><button type="button" id="breadcrumbHome">Home</button><span>›</span><span id="breadcrumbCurrent">Jogos</span></nav></div>
 <div class="global-search">
 <input id="globalSearch" placeholder="Pesquisar clube ou jogador...">
 <div class="search-results" id="searchResults"></div>
@@ -2191,7 +2201,7 @@ html, body, body * { font-family: 'Aksioma', sans-serif !important; }
 </div>
 </section>
 <section class="page" id="detail">
-<div class="heading"><button class="back" id="backButton">← Voltar</button><span class="badge">PERFIL RFL</span></div>
+<div class="heading"><button class="back" id="backButton">← Voltar</button></div>
 <div id="detailContent"></div>
 </section>
 </main>
@@ -2225,9 +2235,16 @@ function go(page){
  document.querySelectorAll('[data-page]').forEach(b=>b.classList.toggle('active',b.dataset.page===page));
  const names={dashboard:'Dashboard',clubs:'Clubes',players:'Jogadores',rankings:'Rankings',standings:'Classificação',competitions:'Competições',detail:'Perfil'};
  $('pageName').setAttribute('aria-label',names[page]||'RFL');
+ const breadcrumbNames={dashboard:'Jogos',clubs:'Equipes',players:'Jogadores',rankings:'Rankings',standings:'Classificação',competitions:'Competições',detail:'Perfil'};
+ const breadcrumbCurrent=$('breadcrumbCurrent');
+ if(breadcrumbCurrent)breadcrumbCurrent.textContent=breadcrumbNames[page]||'RFL';
+ const oldBack=$('backButton');
+ if(oldBack)oldBack.style.display=page==='detail'&&!!$('detailContent').querySelector('.rfl-fifa-profile')?'none':'';
  $('searchResults').style.display='none';
  window.scrollTo(0,0);
 }
+$('breadcrumbHome')?.addEventListener('click',()=>go('dashboard'));
+
 document.addEventListener('click',e=>{
  const b=e.target.closest('button[data-page]');
  if(!b)return;
@@ -3684,36 +3701,6 @@ body, body * {
 }
 </style>
 
-
-<style id="rfl-fixtures-borda-textos">
-.fixtures-strip {
-  border:0!important;
-  border-left:2px solid #fff!important;
-  border-right:2px solid #fff!important;
-  border-bottom:2px solid #fff!important;
-  border-top:0!important;
-  border-radius:0!important;
-  background:#2b2d31!important;
-}
-.fixtures-strip-head,
-.fixtures-window,
-.fixtures-track,
-.fixture-card {
-  background:#2b2d31!important;
-}
-.fixture-card {
-  border-right:1px solid #fff!important;
-  border-radius:0!important;
-}
-.fixture-card:last-child {
-  border-right:0!important;
-}
-
-/* Ocultar textos auxiliares dos cabeçalhos das páginas */
-.page > .heading p {
-  display:none!important;
-}
-</style>
 
 </body>
 </html>
