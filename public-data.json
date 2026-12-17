@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-17T13:05:23.006Z",
-  "atualizadoEm": "2026-12-17T15:26:39.977Z",
+  "atualizadoEm": "2026-12-17T16:43:56.084Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -977,6 +977,23 @@
             "matches": 0
           },
           "clube": "Suiça"
+        },
+        {
+          "robloxId": "6178340650",
+          "username": "amanda02557",
+          "displayName": "Zaitynnnnnn",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-B49299644F97F0B5714484F50DBE3116-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "cb",
+          "funcao": "Reserva",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "clube": "Suiça"
         }
       ]
     },
@@ -1264,23 +1281,6 @@
         "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-A087C69AA2D3AB397B505F75BD03E949-Png/150/150/AvatarHeadshot/Png/noFilter"
       },
       "jogadores": [
-        {
-          "robloxId": "11884149682",
-          "username": "daniloo14253",
-          "displayName": "daniloo14253",
-          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-AECCA8B97B5C838366A05189A6970F66-Png/150/150/AvatarHeadshot/Png/noFilter",
-          "posicao": "CB",
-          "funcao": "Reserva",
-          "estatisticas": {
-            "goals": 0,
-            "assists": 0,
-            "cleansheets": 0,
-            "motm": 0,
-            "mentions": 0,
-            "matches": 0
-          },
-          "clube": "Sérvia"
-        },
         {
           "robloxId": "10642499200",
           "username": "guiskhsiaa",
@@ -2308,6 +2308,23 @@
       },
       "clube": "Suiça"
     },
+    "6178340650": {
+      "robloxId": "6178340650",
+      "username": "amanda02557",
+      "displayName": "Zaitynnnnnn",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-B49299644F97F0B5714484F50DBE3116-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "cb",
+      "funcao": "Reserva",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "clube": "Suiça"
+    },
     "9040725423": {
       "robloxId": "9040725423",
       "username": "KAICDOIDAO9",
@@ -2427,23 +2444,6 @@
       },
       "clube": "França"
     },
-    "11884149682": {
-      "robloxId": "11884149682",
-      "username": "daniloo14253",
-      "displayName": "daniloo14253",
-      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-AECCA8B97B5C838366A05189A6970F66-Png/150/150/AvatarHeadshot/Png/noFilter",
-      "posicao": "CB",
-      "funcao": "Reserva",
-      "estatisticas": {
-        "goals": 0,
-        "assists": 0,
-        "cleansheets": 0,
-        "motm": 0,
-        "mentions": 0,
-        "matches": 0
-      },
-      "clube": "Sérvia"
-    },
     "10642499200": {
       "robloxId": "10642499200",
       "username": "guiskhsiaa",
@@ -2512,5 +2512,10 @@
       },
       "clube": "Noruega"
     }
-  }
+  },
+  "partidas": [],
+  "classificacoes": {},
+  "rankingResultados": [],
+  "competicoes": [],
+  "resultadosAtualizadosEm": "2026-12-17T16:43:56.208Z"
 }
