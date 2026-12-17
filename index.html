@@ -626,8 +626,9 @@ function playerCard(p){
  <div class="player-number">${num(p,'goals')} ⚽</div></article>`;
 }
 function clubCard(c){
+ const crest=teamCrestUrl(c.nome);
  return `<article class="club-card" data-club="${esc(c.nome)}">
- <h3>${esc(c.nome)}</h3>
+ <h3 class="club-card-title">${crest?`<img class="club-crest" src="${crest}" alt="" onerror="this.style.display='none'">`:''}<span>${esc(c.nome)}</span></h3>
  <p>Manager: ${esc(c.manager?.displayName||c.manager?.username||'Não cadastrado')}<br>
  Estádio: ${esc(c.estadio||'Não cadastrado')}</p>
  <div class="count">${(c.jogadores||[]).length} jogadores →</div></article>`;
@@ -647,7 +648,7 @@ function showClub(name){
  const roster=c.jogadores||[];
  $('detailContent').innerHTML=`
  <div class="panel">
- <div class="detail-head"><div><h2>${esc(c.nome)}</h2><p>Manager: ${esc(c.manager?.displayName||c.manager?.username||'Não cadastrado')}</p><p>Estádio: ${esc(c.estadio||'Não cadastrado')}</p><p>${roster.length} jogadores cadastrados</p></div></div>
+ <div class="detail-head club-detail-head"><div class="club-detail-title">${teamCrestUrl(c.nome)?`<img class="club-detail-crest" src="${teamCrestUrl(c.nome)}" alt="" onerror="this.style.display='none'">`:''}<div><h2>${esc(c.nome)}</h2><p>Manager: ${esc(c.manager?.displayName||c.manager?.username||'Não cadastrado')}</p><p>Estádio: ${esc(c.estadio||'Não cadastrado')}</p><p>${roster.length} jogadores cadastrados</p></div></div></div>
  <div class="panel-title"><h3>Elenco</h3><span>${roster.length} ATLETAS</span></div>
  <div class="panel-body"><div class="player-list">${roster.map(playerCard).join('')||'Sem jogadores cadastrados'}</div></div></div>`;
  go('detail');
@@ -682,7 +683,7 @@ function globalSearch(){
  if(!q){box.style.display='none';return}
  const ps=DB.players.filter(p=>(playerName(p)+' '+p.username+' '+p.clube).toLowerCase().includes(q)).slice(0,6);
  const cs=DB.clubs.filter(c=>c.nome.toLowerCase().includes(q)).slice(0,4);
- const results=[...cs.map(c=>`<button data-global-club="${esc(c.nome)}"><span>♧</span><span>${esc(c.nome)}<small style="display:block;color:var(--muted)">Clube</small></span></button>`),
+ const results=[...cs.map(c=>`<button data-global-club="${esc(c.nome)}">${teamCrestUrl(c.nome)?`<img class="global-club-crest" src="${teamCrestUrl(c.nome)}" alt="" onerror="this.style.display='none'">`:'<span>♧</span>'}<span>${esc(c.nome)}<small style="display:block;color:var(--muted)">Clube</small></span></button>`),
  ...ps.map(p=>`<button data-global-player="${esc(p.robloxId)}"><img src="${avatar(p)}" alt=""><span>${esc(playerName(p))}<small style="display:block;color:var(--muted)">${esc(p.clube)}</small></span></button>`)];
  box.innerHTML=results.join('')||'<div class="empty">Nenhum resultado encontrado.</div>';
  box.style.display='block';
@@ -714,11 +715,19 @@ function renderFixtures(fixtures){
   track.style.animation='none';
   return;
  }
- const cards=jogos.map(f=>`<article class="fixture-card">
+ const cards=jogos.map(f=>{
+  const casa=f.casa||'Clube',fora=f.fora||'Clube';
+  const crestCasa=teamCrestUrl(casa),crestFora=teamCrestUrl(fora);
+  return `<article class="fixture-card">
   <div class="fixture-group">GROUP ${esc(f.grupo||'-')}</div>
-  <div class="fixture-teams">${esc(f.casa||'Clube')} <span>×</span> ${esc(f.fora||'Clube')}</div>
-  <div class="fixture-date">${esc(f.data||'Data a definir')} · ${esc(f.horario||'Horário a definir')}</div>
- </article>`).join('');
+  <div class="fixture-teams">
+   <div class="fixture-side">${crestCasa?`<img class="fixture-crest" src="${crestCasa}" alt="" onerror="this.style.display='none'">`:''}<strong>${esc(casa)}</strong></div>
+   <span class="fixture-time">${esc(f.horario||'Horário')}</span>
+   <div class="fixture-side fixture-side-away"><strong>${esc(fora)}</strong>${crestFora?`<img class="fixture-crest" src="${crestFora}" alt="" onerror="this.style.display='none'">`:''}</div>
+  </div>
+  <div class="fixture-date">${esc(f.data||'Data a definir')}</div>
+ </article>`;
+ }).join('');
  track.innerHTML=cards;
  if(jogos.length===1)track.style.animation='none';
 }
@@ -740,29 +749,32 @@ function euroClub(team){
   return name===wanted || (aliases[name]||name)===wanted;
  });
 }
+const FOOTYLOGOS_TEAMS={
+ 'franca':'france-national-team',
+ 'alemanha':'germany-national-team',
+ 'inglaterra':'england-national-team',
+ 'italia':'italy-national-team',
+ 'holanda':'netherlands-national-team-dutch',
+ 'turquia':'turkey-national-team',
+ 'suecia':'sweden-national-team',
+ 'portugal':'portugal-national-team',
+ 'espanha':'spain-national-team',
+ 'croacia':'croatia-national-team',
+ 'suica':'switzerland-national-team',
+ 'servia':'serbia-national-team',
+ 'noruega':'norway-national-team',
+ 'hungria':'hungary-national-team',
+ 'romania':'romania-national-team',
+ 'dinamarca':'denmark-national-team'
+};
+function teamCrestUrl(team){
+ const slug=FOOTYLOGOS_TEAMS[euroKey(team)];
+ return slug?`https://assets.footylogos.com/previews/${slug}/${slug}-logo-footylogos-1200.webp`:'';
+}
 async function loadEuroCrest(img,team){
- const key=euroKey(team);
- const crests={
-  'franca':'france-national-team',
-  'alemanha':'germany-national-team',
-  'inglaterra':'england-national-team',
-  'italia':'italy-national-team',
-  'holanda':'netherlands-national-team-dutch',
-  'turquia':'turkey-national-team',
-  'suecia':'sweden-national-team',
-  'portugal':'portugal-national-team',
-  'espanha':'spain-national-team',
-  'croacia':'croatia-national-team',
-  'suica':'switzerland-national-team',
-  'servia':'serbia-national-team',
-  'noruega':'norway-national-team',
-  'hungria':'hungary-national-team',
-  'romania':'romania-national-team',
-  'dinamarca':'denmark-national-team'
- };
- const slug=crests[key];
- if(!slug){img.style.display='none';return;}
- img.src=`https://assets.footylogos.com/previews/${slug}/${slug}-logo-footylogos-1200.webp`;
+ const url=teamCrestUrl(team);
+ if(!url){img.style.display='none';return;}
+ img.src=url;
  img.onerror=()=>{img.style.display='none';};
 }
 function renderEurocopa(fixtures){
@@ -844,3 +856,23 @@ init();
 </script>
 </body>
 </html>
+
+
+/* ESCUDOS RFL */
+.club-card-title{display:flex;align-items:center;gap:10px}
+.club-crest{width:32px;height:32px;object-fit:contain;flex:0 0 32px}
+.club-detail-title{display:flex;align-items:center;gap:16px}
+.club-detail-crest{width:58px;height:58px;object-fit:contain;flex:0 0 58px}
+.global-club-crest{width:25px;height:25px;object-fit:contain;flex:0 0 25px}
+.fixture-teams{display:grid!important;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:7px;white-space:normal!important}
+.fixture-side{display:flex;align-items:center;gap:6px;min-width:0}
+.fixture-side strong{font-size:11px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.fixture-side-away{justify-content:flex-end}
+.fixture-crest{width:23px;height:23px;object-fit:contain;flex:0 0 23px}
+.fixture-time{font-size:11px;font-weight:800;color:#a6adff;white-space:nowrap}
+.fixture-teams span{margin:0!important}
+@media(max-width:700px){
+ .club-detail-crest{width:46px;height:46px;flex-basis:46px}
+ .fixture-crest{width:20px;height:20px;flex-basis:20px}
+ .fixture-side strong{font-size:10px}
+}
