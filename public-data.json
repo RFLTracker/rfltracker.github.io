@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-17T13:05:23.006Z",
-  "atualizadoEm": "2026-12-17T18:35:38.582Z",
+  "atualizadoEm": "2026-12-17T21:33:46.565Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -1410,12 +1410,12 @@
           "posicao": "st",
           "funcao": "Titular",
           "estatisticas": {
-            "goals": 10,
+            "goals": 0,
             "assists": 0,
             "cleansheets": 0,
             "motm": 0,
             "mentions": 0,
-            "matches": 1
+            "matches": 0
           },
           "historicoTemporadas": [],
           "clube": "Croácia"
@@ -1507,6 +1507,24 @@
           "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-C480B76A1C7F09BFBBA28B7FDACCAC9C-Png/150/150/AvatarHeadshot/Png/noFilter",
           "posicao": "gk",
           "funcao": "Titular",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "historicoTemporadas": [],
+          "clube": "Noruega"
+        },
+        {
+          "robloxId": "4904016028",
+          "username": "LUKIAS685",
+          "displayName": "LUKAS",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-BCCC9F1AE8D648F45F22F307F09011AF-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "ST",
+          "funcao": "Reserva",
           "estatisticas": {
             "goals": 0,
             "assists": 0,
@@ -1656,6 +1674,24 @@
           },
           "historicoTemporadas": [],
           "clube": "Romênia"
+        },
+        {
+          "robloxId": "5849613177",
+          "username": "Sasuke375e",
+          "displayName": "BORUTINHO",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-E464DA2CBA6DB841637F27903909700D-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "cb",
+          "funcao": "Titular",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "historicoTemporadas": [],
+          "clube": "Romênia"
         }
       ]
     },
@@ -1700,12 +1736,12 @@
       "posicao": "st",
       "funcao": "Titular",
       "estatisticas": {
-        "goals": 10,
+        "goals": 0,
         "assists": 0,
         "cleansheets": 0,
         "motm": 0,
         "mentions": 0,
-        "matches": 1
+        "matches": 0
       },
       "historicoTemporadas": [],
       "clube": "Croácia"
@@ -3006,6 +3042,24 @@
       "historicoTemporadas": [],
       "clube": "Noruega"
     },
+    "4904016028": {
+      "robloxId": "4904016028",
+      "username": "LUKIAS685",
+      "displayName": "LUKAS",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-BCCC9F1AE8D648F45F22F307F09011AF-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "ST",
+      "funcao": "Reserva",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "historicoTemporadas": [],
+      "clube": "Noruega"
+    },
     "5013928326": {
       "robloxId": "5013928326",
       "username": "shandog774",
@@ -3096,6 +3150,24 @@
       "historicoTemporadas": [],
       "clube": "Romênia"
     },
+    "5849613177": {
+      "robloxId": "5849613177",
+      "username": "Sasuke375e",
+      "displayName": "BORUTINHO",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-E464DA2CBA6DB841637F27903909700D-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "cb",
+      "funcao": "Titular",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "historicoTemporadas": [],
+      "clube": "Romênia"
+    },
     "11864492004": {
       "robloxId": "11864492004",
       "username": "Matheus_SkillerD10",
@@ -3119,5 +3191,5 @@
   "classificacoes": {},
   "rankingResultados": [],
   "competicoes": [],
-  "resultadosAtualizadosEm": "2026-12-17T18:35:38.734Z"
+  "resultadosAtualizadosEm": "2026-12-17T21:33:46.698Z"
 }
