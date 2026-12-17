@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-17T13:05:23.006Z",
-  "atualizadoEm": "2026-12-17T15:12:16.981Z",
+  "atualizadoEm": "2026-12-17T15:26:39.977Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -1075,6 +1075,23 @@
             "matches": 0
           },
           "clube": "Portugal"
+        },
+        {
+          "robloxId": "1349732870",
+          "username": "felipebotaa",
+          "displayName": "felipebotaa",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-E48ECA0FB4B753D06CB7613DC9C7C675-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "atk/mc",
+          "funcao": "Titular",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "clube": "Portugal"
         }
       ]
     },
@@ -1347,8 +1364,8 @@
         }
       ]
     },
-    "hungria": {
-      "nome": "Hungria",
+    "romnia": {
+      "nome": "Romênia",
       "local": "",
       "estadio": "",
       "jogos": [],
@@ -1356,6 +1373,18 @@
         "username": "jwjdjahdbs",
         "displayName": "Mega",
         "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-32C4F9DC1EF00AB0DF55C3D6E01E8AA2-Png/150/150/AvatarHeadshot/Png/noFilter"
+      },
+      "jogadores": []
+    },
+    "hungria": {
+      "nome": "Hungria",
+      "local": "",
+      "estadio": "",
+      "jogos": [],
+      "manager": {
+        "username": "iagomotter45",
+        "displayName": "nexus",
+        "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-D599F699667C0B3C0F278668F3587B65-Png/150/150/AvatarHeadshot/Png/noFilter"
       },
       "jogadores": []
     }
@@ -1445,6 +1474,23 @@
         "matches": 0
       },
       "clube": "Turquia"
+    },
+    "1349732870": {
+      "robloxId": "1349732870",
+      "username": "felipebotaa",
+      "displayName": "felipebotaa",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-E48ECA0FB4B753D06CB7613DC9C7C675-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "atk/mc",
+      "funcao": "Titular",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "clube": "Portugal"
     },
     "1470031462": {
       "robloxId": "1470031462",
