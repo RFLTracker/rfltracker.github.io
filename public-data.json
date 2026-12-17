@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-17T13:05:23.006Z",
-  "atualizadoEm": "2026-12-17T18:03:07.563Z",
+  "atualizadoEm": "2026-12-17T18:04:01.350Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -1033,6 +1033,24 @@
           "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-B49299644F97F0B5714484F50DBE3116-Png/150/150/AvatarHeadshot/Png/noFilter",
           "posicao": "cb",
           "funcao": "Reserva",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "historicoTemporadas": [],
+          "clube": "Suiça"
+        },
+        {
+          "robloxId": "7797835373",
+          "username": "calebefg223",
+          "displayName": "jalebzx",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-B61181ABF3AF552A79F462826480E113-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "cb",
+          "funcao": "Titular",
           "estatisticas": {
             "goals": 0,
             "assists": 0,
@@ -2663,6 +2681,24 @@
       "historicoTemporadas": [],
       "clube": "Suiça"
     },
+    "7797835373": {
+      "robloxId": "7797835373",
+      "username": "calebefg223",
+      "displayName": "jalebzx",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-B61181ABF3AF552A79F462826480E113-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "cb",
+      "funcao": "Titular",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "historicoTemporadas": [],
+      "clube": "Suiça"
+    },
     "9040725423": {
       "robloxId": "9040725423",
       "username": "KAICDOIDAO9",
@@ -2974,5 +3010,5 @@
   "classificacoes": {},
   "rankingResultados": [],
   "competicoes": [],
-  "resultadosAtualizadosEm": "2026-12-17T18:03:07.748Z"
+  "resultadosAtualizadosEm": "2026-12-17T18:04:01.460Z"
 }
