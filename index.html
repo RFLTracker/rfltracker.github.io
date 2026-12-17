@@ -2111,7 +2111,50 @@ button:focus,button:focus-visible,
 }
 </style>
 
-</head>
+
+<style id="rfl-final-mobile-fixtures">
+.fixtures-strip,
+.fixtures-strip *,
+.fixtures-strip *::before,
+.fixtures-strip *::after{
+ border:0!important;
+ outline:0!important;
+ box-shadow:none!important;
+}
+.fixtures-strip{border-radius:0!important}
+.fixture-card{border-radius:0!important}
+
+/* Hambúrguer preso à janela */
+body>.hamburger{
+ position:fixed!important;
+ top:16px!important;
+ left:16px!important;
+ z-index:9999!important;
+ transform:none!important;
+}
+@media(max-width:650px){
+ body>.hamburger{top:11px!important;left:12px!important}
+}
+
+/* Remove realce azul de toque e seleção no Android */
+*{
+ -webkit-tap-highlight-color:transparent!important;
+}
+button,button *,.nav,.nav *,
+.rfl-breadcrumb,.rfl-breadcrumb *{
+ -webkit-touch-callout:none!important;
+ -webkit-user-select:none!important;
+ user-select:none!important;
+}
+button:focus,button:focus-visible,
+.nav button:focus,.nav button:focus-visible,
+.rfl-breadcrumb button:focus,
+.rfl-breadcrumb button:focus-visible{
+ outline:0!important;
+ box-shadow:none!important;
+}
+</style>
+\n</head>
 <body>
 <button class="hamburger" id="menuToggle" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span><span></span></button>
 <div class="app">
@@ -2136,7 +2179,7 @@ button:focus,button:focus-visible,
 
 <div class="main">
 <header class="topbar">
-<div class="page-name" id="pageName"><img class="sofascore-mark" src="sofascore-logo.png" alt="SofaScore"><nav class="rfl-breadcrumb" aria-label="Navegação"><button type="button" id="breadcrumbHome">Home</button><span>›</span><span id="breadcrumbCurrent">Jogos</span></nav></div>
+<div class="page-name" id="pageName"><img class="sofascore-mark" src="sofascore-logo.png" alt="SofaScore"><nav class="rfl-breadcrumb" aria-label="Navegação"><button type="button" id="breadcrumbHome">Home</button><span id="breadcrumbSeparator">›</span><span id="breadcrumbCurrent"></span></nav></div>
 <div class="global-search">
 <input id="globalSearch" placeholder="Pesquisar clube ou jogador...">
 <div class="search-results" id="searchResults"></div>
@@ -2276,7 +2319,9 @@ function go(page){
  $('pageName').setAttribute('aria-label',names[page]||'RFL');
  const breadcrumbNames={dashboard:'',clubs:'Equipes',players:'Jogadores',rankings:'Rankings',standings:'Classificação',competitions:'Competições',detail:'Perfil'};
  const breadcrumbCurrent=$('breadcrumbCurrent');
- if(breadcrumbCurrent)breadcrumbCurrent.textContent=breadcrumbNames[page]||'RFL';
+ if(breadcrumbCurrent)breadcrumbCurrent.textContent=breadcrumbNames[page]||'';
+ const breadcrumbSeparator=$('breadcrumbSeparator');
+ if(breadcrumbSeparator)breadcrumbSeparator.style.display=page==='dashboard'?'none':'inline';
  const oldBack=$('backButton');
  if(oldBack)oldBack.style.display=page==='detail'&&!!$('detailContent').querySelector('.rfl-fifa-profile')?'none':'';
  $('searchResults').style.display='none';
