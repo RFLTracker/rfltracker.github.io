@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-17T13:05:23.006Z",
-  "atualizadoEm": "2026-12-17T17:23:13.706Z",
+  "atualizadoEm": "2026-12-17T17:24:13.354Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -1512,6 +1512,24 @@
           },
           "historicoTemporadas": [],
           "clube": "Romênia"
+        },
+        {
+          "robloxId": "3068032903",
+          "username": "Daviveigalucas96",
+          "displayName": "Daviveigalucas96",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-4E805B09898DD3623623D7EE828F49A8-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "Pd",
+          "funcao": "Titular",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "historicoTemporadas": [],
+          "clube": "Romênia"
         }
       ]
     },
@@ -1888,6 +1906,24 @@
       },
       "historicoTemporadas": [],
       "clube": "Suiça"
+    },
+    "3068032903": {
+      "robloxId": "3068032903",
+      "username": "Daviveigalucas96",
+      "displayName": "Daviveigalucas96",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-4E805B09898DD3623623D7EE828F49A8-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "Pd",
+      "funcao": "Titular",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "historicoTemporadas": [],
+      "clube": "Romênia"
     },
     "3263148897": {
       "robloxId": "3263148897",
@@ -2794,5 +2830,5 @@
   "classificacoes": {},
   "rankingResultados": [],
   "competicoes": [],
-  "resultadosAtualizadosEm": "2026-12-17T17:23:13.827Z"
+  "resultadosAtualizadosEm": "2026-12-17T17:24:13.467Z"
 }
