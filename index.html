@@ -1243,26 +1243,54 @@ html, body, button, input, select, textarea {
 <div class="menu-backdrop" id="menuBackdrop"></div>
 <aside class="sidebar" id="mainMenu">
 <div class="menu-brand"><img src="sofascore-logo.png" alt="RFL"><button id="menuClose" aria-label="Fechar menu">×</button></div>
-<nav class="nav">
-<button class="active" data-page="dashboard">Início</button>
-<button data-page="clubs">Clubes</button>
-<button data-page="standings">Classificação</button>
 
-<details class="nav-group">
-<summary>Competições</summary>
-<div class="nav-submenu">
-<button data-page="competitions"><img class="nav-crest" src="https://assets.football-logos.cc/logos/tournaments/700x700/uefa-euro-2024.58440669.png" alt="">Eurocopa</button>
-</div>
-</details>
+<nav class="nav" id="rflNavigation">
+  <button class="active" data-page="dashboard">Início</button>
+  <button data-page="dashboard">Combinações</button>
 
-<details class="nav-group">
-<summary>Jogadores</summary>
-<div class="nav-submenu">
-<button data-page="players">Jogadores</button>
-<button data-page="rankings">Rankings</button>
-</div>
-</details>
+  <details class="nav-group">
+    <summary>Equipes <span>⌄</span></summary>
+    <div class="nav-submenu">
+      <button data-page="clubs">Todas as equipes</button>
+      <button data-page="clubs">As 25 melhores equipes de todos os tempos</button>
+      <button data-page="clubs">Melhores XIs</button>
+      <button data-page="standings">Classificação ao vivo</button>
+      <button data-page="clubs">Montador de esquadrões</button>
+      <button data-page="clubs">Confronto direto entre clubes</button>
+    </div>
+  </details>
+
+  <details class="nav-group">
+    <summary>Jogadores <span>⌄</span></summary>
+    <div class="nav-submenu">
+      <button data-page="players">Todos os jogadores</button>
+      <button data-page="rankings">Classificação ao vivo</button>
+      <button data-page="rankings">Os 50 melhores de todos os tempos</button>
+      <button data-page="rankings">Líderes estatísticos</button>
+      <button data-page="rankings">Registros</button>
+      <button data-page="players">Cabeça a cabeça</button>
+    </div>
+  </details>
+
+  <button data-page="competitions">UEFA</button>
+
+  <details class="nav-group">
+    <summary>Competições <span>⌄</span></summary>
+    <div class="nav-submenu">
+      <button data-page="competitions">Principais competições</button>
+      <button data-page="competitions">Liga dos Campeões da UEFA</button>
+      <button data-page="competitions">Liga Europa da UEFA</button>
+      <button data-page="competitions">Premier League</button>
+      <button data-page="competitions">La Liga</button>
+      <button data-page="competitions">Bundesliga</button>
+      <button data-page="competitions">Série A</button>
+    </div>
+  </details>
+
+  <button data-page="competitions">VODs</button>
+  <button data-page="dashboard">Central de Carreiras</button>
 </nav>
+
 </aside>
 
 <div class="main">
@@ -1424,12 +1452,21 @@ function playerCard(p){
  <div class="player-number">${num(p,'goals')}</div></article>`;
 }
 function clubCard(c){
- const crest=teamCrestUrl(c.nome);
- return `<article class="club-card" data-club="${esc(c.nome)}">
- <h3 class="club-card-title">${crest?`<img class="club-crest" src="${crest}" alt="" onerror="this.style.display='none'">`:''}<span>${esc(c.nome)}</span></h3>
- <p>Manager: ${esc(c.manager?.displayName||c.manager?.username||'Não cadastrado')}<br>
- Estádio: ${esc(c.estadio||'Não cadastrado')}</p>
- <div class="count">${(c.jogadores||[]).length} jogadores →</div></article>`;
+  const crest=teamCrestUrl(c.nome);
+  const total=(c.jogadores||[]).length;
+  return `<article class="club-card" data-club="${esc(c.nome)}">
+    <div class="rfl-club-head">
+      ${crest?`<img class="club-crest" src="${crest}" alt="" onerror="this.style.display='none'">`:''}
+      <div class="rfl-club-name">
+        <h3 class="club-card-title">${esc(c.nome)}</h3>
+        <span class="rfl-competition-label">RFL26</span>
+      </div>
+    </div>
+    <div class="rfl-club-info">
+      <strong>N/A</strong>
+      <span>${total} jogadores</span>
+    </div>
+  </article>`;
 }
 function showPlayer(id){
  const p=DB.players.find(x=>String(x.robloxId)===String(id));if(!p)return;
@@ -1773,5 +1810,87 @@ html,body {
 }
 </style>
 
-</body>
+
+<style id="rfl-redesign-final">
+:root{
+ --bg:#1c1e26;--side:#20222b;--panel:#252832;
+ --border:#343845;--text:#f1f2f6;--muted:#b4b8c5;
+ --blue:#6c7bff;
+}
+html,body,button,input,select,textarea{
+ font-family:Inter,Roboto,sans-serif!important;
+}
+body{background:var(--bg)!important;color:var(--text)!important}
+.sidebar,.topbar{background:var(--side)!important;border-color:var(--border)!important}
+.nav button,.nav-group summary{
+ color:#d5d8e2!important;background:transparent!important;
+ border:0!important;border-radius:9px!important;
+}
+.nav button.active,.nav button:hover{
+ background:var(--blue)!important;color:#fff!important;
+}
+.nav-group summary{
+ display:flex;justify-content:space-between;align-items:center;
+ padding:12px;cursor:pointer;list-style:none;
+}
+.nav-group summary::-webkit-details-marker{display:none}
+.nav-submenu{display:flex;flex-direction:column;align-items:center;padding:4px 0 8px}
+.nav-submenu button{width:94%;justify-content:center;text-align:center;color:#c2c6d2!important;font-size:12px}
+.nav-submenu button.active{background:var(--blue)!important;color:white!important}
+.panel,.stat-card,.club-card,.player-card{
+ background:var(--panel)!important;border:1px solid var(--border)!important;
+ border-radius:13px!important;box-shadow:none!important;
+}
+.club-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:14px!important}
+.club-card{padding:17px!important}
+.rfl-club-head{display:flex;align-items:center;gap:13px;min-width:0}
+.rfl-club-name{min-width:0}
+.club-card-title{color:var(--text)!important;font-size:16px;font-weight:700}
+.club-crest{width:38px;height:38px;object-fit:contain}
+.rfl-competition-label{display:block;color:#d0d3dd;font-size:11px;margin-top:5px}
+.rfl-club-info{
+ display:flex;justify-content:space-between;align-items:center;
+ margin-top:17px;padding-top:12px;border-top:1px solid var(--border);
+ color:#c4c8d2;font-size:12px;
+}
+.rfl-club-info strong{color:hsl(233,91%,59%)!important;font-size:17px}
+.nav-label,.heading p,.club-card p,.panel p{color:#aeb4c2!important}
+.heading h2,.page-name{color:#f4f5f8!important;font-weight:700!important}
+.global-search input,.field{
+ border-radius:13px!important;background:var(--panel)!important;
+ border:1px solid var(--border)!important;
+}
+.stat-card strong,.detail-stat strong,.player-number,.rank,.count,
+#rankingTable td:last-child{color:hsl(233,91%,59%)!important}
+.fixtures-strip{display:none!important}
+@media(max-width:700px){
+ .club-grid{grid-template-columns:1fr!important}
+}
+</style>
+
+
+<style id="rfl-custom-fonts">
+@font-face {
+  font-family: 'Aksioma';
+  src: url('./assets/fonts/Aksioma Condensed DEMO.otf') format('opentype');
+  font-weight: 100 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Vayu';
+  src: url('./assets/fonts/VayuSans-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-display: swap;
+}
+html, body, button, input, select, textarea {
+  font-family: 'Aksioma', sans-serif !important;
+}
+h1, h2, h3, h4, h5, h6,
+.nav button, .nav summary, button.active,
+.stat-value, .count, .number, .rfl-club-info strong {
+  font-family: 'Vayu', 'Aksioma', sans-serif !important;
+  font-weight: 700 !important;
+}
+</style>
+\n</body>
 </html>
