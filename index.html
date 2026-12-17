@@ -856,9 +856,7 @@ h3::before, h3::after, h4::before, h4::after,
   --blue: #65a9ff;
 }
 
-html, body, button, input, select, textarea {
-  font-family: 'Inter', Arial, sans-serif !important;
-}
+html, body, body * { font-family: 'Aksioma', sans-serif !important; }
 
 body {
   font-size: 14px !important;
@@ -1120,9 +1118,7 @@ h1, h2, h3, h4, p, span, strong, label {
   --hover: #30364a;
 }
 
-html, body, button, input, select, textarea {
-  font-family: 'Inter', Roboto, Arial, sans-serif !important;
-}
+html, body, body * { font-family: 'Aksioma', sans-serif !important; }
 
 body {
   background: var(--bg);
@@ -1180,9 +1176,7 @@ body {
 
 
 /* AJUSTES GERAIS RFL */
-html,body,button,input,select,textarea{
-  font-family:'Vayu',sans-serif!important;
-}
+html, body, body * { font-family: 'Aksioma', sans-serif !important; }
 h1,h2,h3,h4,h5,h6,
 .nav button,.nav summary,
 .heading,.page-name,.panel-title,
@@ -1199,11 +1193,7 @@ h1,h2,h3,h4,h5,h6,
   margin:10px 0 0!important;
   padding:12px 10px!important;
 }
-.fixtures-track{
-  display:grid!important;
-  grid-template-columns:repeat(2,minmax(0,1fr))!important;
-  gap:0!important;
-}
+
 .fixture-card{
   min-width:0!important;
   background:transparent!important;
@@ -1292,9 +1282,7 @@ footer{
 }
 
 /* Fonte */
-html, body, button, input, select, textarea {
-  font-family: Inter, Arial, sans-serif !important;
-}
+html, body, body * { font-family: 'Aksioma', sans-serif !important; }
 
 
 
@@ -1370,7 +1358,7 @@ html, body, button, input, select, textarea {
   <details class="nav-group">
     <summary>Competições</summary>
     <div class="nav-submenu">
-      <button data-page="competitions" class="euro-nav">Eurocopa</button>
+      <button data-page="competitions" class="euro-nav"><img class="nav-crest" src="https://assets.football-logos.cc/logos/tournaments/700x700/uefa-euro-2024.58440669.png" alt="">Eurocopa</button>
     </div>
   </details>
 </nav>
@@ -1907,9 +1895,7 @@ html,body {
  --border:#343845;--text:#f1f2f6;--muted:#b4b8c5;
  --blue:#6c7bff;
 }
-html,body,button,input,select,textarea{
- font-family:Inter,Roboto,sans-serif!important;
-}
+html, body, body * { font-family: 'Aksioma', sans-serif !important; }
 body{background:var(--bg)!important;color:var(--text)!important}
 .sidebar,.topbar{background:var(--side)!important;border-color:var(--border)!important}
 .nav button,.nav-group summary{
@@ -1975,9 +1961,7 @@ body{background:var(--bg)!important;color:var(--text)!important}
   font-weight: 700;
   font-display: swap;
 }
-html, body, button, input, select, textarea {
-  font-family: 'Aksioma', sans-serif !important;
-}
+html, body, body * { font-family: 'Aksioma', sans-serif !important; }
 h1, h2, h3, h4, h5, h6,
 .nav button, .nav summary, button.active,
 .stat-value, .count, .number, .rfl-club-info strong {
@@ -2016,6 +2000,25 @@ h1, h2, h3, h4, h5, h6,
 .rank,
 .player-number{
   color:var(--text)!important;
+}
+
+
+/* RFL AJUSTE BUSCA E RODAPE */
+.global-search,
+.global-search input,
+.global-search input:focus,
+footer {
+  background: transparent !important;
+  border-color: transparent !important;
+  box-shadow: none !important;
+}
+
+.global-search input {
+  outline: none !important;
+}
+
+footer {
+  border: 0 !important;
 }
 </style>
 </body>
