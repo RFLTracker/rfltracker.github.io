@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-17T13:05:23.006Z",
-  "atualizadoEm": "2026-12-17T14:41:14.855Z",
+  "atualizadoEm": "2026-12-17T14:43:30.422Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -1058,6 +1058,23 @@
             "matches": 0
           },
           "clube": "Portugal"
+        },
+        {
+          "robloxId": "1470031462",
+          "username": "enzo2014gabriel12",
+          "displayName": "Gk_tcs",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-1B2C94A83481589A85F2FC2A9A282D6B-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "gk",
+          "funcao": "Titular",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "clube": "Portugal"
         }
       ]
     },
@@ -1440,6 +1457,23 @@
         "matches": 0
       },
       "clube": "Turquia"
+    },
+    "1470031462": {
+      "robloxId": "1470031462",
+      "username": "enzo2014gabriel12",
+      "displayName": "Gk_tcs",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-1B2C94A83481589A85F2FC2A9A282D6B-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "gk",
+      "funcao": "Titular",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "clube": "Portugal"
     },
     "1487537249": {
       "robloxId": "1487537249",
