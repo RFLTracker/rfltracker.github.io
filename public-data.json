@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-17T13:05:23.006Z",
-  "atualizadoEm": "2026-12-17T17:39:32.539Z",
+  "atualizadoEm": "2026-12-17T17:57:32.948Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -1566,6 +1566,24 @@
           },
           "historicoTemporadas": [],
           "clube": "Romênia"
+        },
+        {
+          "robloxId": "4749919383",
+          "username": "rip_leo0183",
+          "displayName": "UDummy",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-2BEC6DB9AAB65D044BBDD10616426016-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "cb",
+          "funcao": "Titular",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "historicoTemporadas": [],
+          "clube": "Romênia"
         }
       ]
     },
@@ -2896,11 +2914,29 @@
       },
       "historicoTemporadas": [],
       "clube": "Romênia"
+    },
+    "4749919383": {
+      "robloxId": "4749919383",
+      "username": "rip_leo0183",
+      "displayName": "UDummy",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-2BEC6DB9AAB65D044BBDD10616426016-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "cb",
+      "funcao": "Titular",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "historicoTemporadas": [],
+      "clube": "Romênia"
     }
   },
   "partidas": [],
   "classificacoes": {},
   "rankingResultados": [],
   "competicoes": [],
-  "resultadosAtualizadosEm": "2026-12-17T17:39:32.674Z"
+  "resultadosAtualizadosEm": "2026-12-17T17:57:33.084Z"
 }
