@@ -2154,7 +2154,59 @@ button:focus,button:focus-visible,
  box-shadow:none!important;
 }
 </style>
-\n</head>
+
+<style id="rfl-fix-real-final">
+/* Fixtures totalmente sem bordas */
+.fixtures-strip,
+.fixtures-strip *,
+.fixtures-strip *::before,
+.fixtures-strip *::after {
+ border:0!important;
+ outline:0!important;
+ box-shadow:none!important;
+}
+.fixtures-strip,.fixture-card {
+ border-radius:0!important;
+}
+
+/* Menu fixo na janela */
+body > .hamburger {
+ position:fixed!important;
+ top:16px!important;
+ left:16px!important;
+ right:auto!important;
+ bottom:auto!important;
+ z-index:9999!important;
+ transform:none!important;
+ margin:0!important;
+}
+@media(max-width:650px) {
+ body > .hamburger {top:11px!important;left:12px!important}
+}
+
+/* Breadcrumb */
+#breadcrumbSeparator {display:inline}
+#breadcrumbCurrent:empty,
+#breadcrumbCurrent:empty + span {display:none!important}
+.rfl-breadcrumb {display:flex!important;align-items:center!important}
+
+/* Remove realce azul de toque */
+*,*::before,*::after {
+ -webkit-tap-highlight-color:transparent!important;
+}
+button,button *, .nav, .nav *,
+.rfl-breadcrumb,.rfl-breadcrumb * {
+ -webkit-touch-callout:none!important;
+ -webkit-user-select:none!important;
+ user-select:none!important;
+}
+button:focus,button:focus-visible {
+ outline:none!important;
+ box-shadow:none!important;
+}
+</style>
+
+</head>
 <body>
 <button class="hamburger" id="menuToggle" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span><span></span></button>
 <div class="app">
