@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-18T21:41:44.211Z",
-  "atualizadoEm": "2026-12-18T22:57:17.679Z",
+  "atualizadoEm": "2026-12-18T22:58:53.812Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -2029,6 +2029,24 @@
           },
           "historicoTemporadas": [],
           "clube": "Alemanha"
+        },
+        {
+          "robloxId": "12149051068",
+          "username": "arkhaeman",
+          "displayName": "arkhaeman",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-90CF87214849FFA10C21143C77B7C2B4-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "CB",
+          "funcao": "Titular",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "historicoTemporadas": [],
+          "clube": "Alemanha"
         }
       ]
     }
@@ -3797,6 +3815,24 @@
       },
       "historicoTemporadas": [],
       "clube": "Alemanha"
+    },
+    "12149051068": {
+      "robloxId": "12149051068",
+      "username": "arkhaeman",
+      "displayName": "arkhaeman",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-90CF87214849FFA10C21143C77B7C2B4-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "CB",
+      "funcao": "Titular",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "historicoTemporadas": [],
+      "clube": "Alemanha"
     }
   },
   "partidas": [
@@ -3878,5 +3914,5 @@
       "clubes": 2
     }
   ],
-  "resultadosAtualizadosEm": "2026-12-18T22:57:17.805Z"
+  "resultadosAtualizadosEm": "2026-12-18T22:58:53.951Z"
 }
