@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-18T12:52:36.871Z",
-  "atualizadoEm": "2026-12-18T14:40:29.023Z",
+  "atualizadoEm": "2026-12-18T14:42:20.415Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -1290,24 +1290,6 @@
           },
           "historicoTemporadas": [],
           "clube": "Espanha"
-        },
-        {
-          "robloxId": "7904218375",
-          "username": "pepepe8811",
-          "displayName": "Orelhudo_tcss",
-          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-DF9C80C7C5529CC112AE96FD358DD24C-Png/150/150/AvatarHeadshot/Png/noFilter",
-          "posicao": "cb",
-          "funcao": "Reserva",
-          "estatisticas": {
-            "goals": 0,
-            "assists": 0,
-            "cleansheets": 0,
-            "motm": 0,
-            "mentions": 0,
-            "matches": 0
-          },
-          "historicoTemporadas": [],
-          "clube": "Espanha"
         }
       ]
     },
@@ -1698,6 +1680,24 @@
           "displayName": "Noob_gk040502021",
           "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-6D30B93F96D4DD98E51EE2F8459C363A-Png/150/150/AvatarHeadshot/Png/noFilter",
           "posicao": "gk",
+          "funcao": "Titular",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "historicoTemporadas": [],
+          "clube": "Hungria"
+        },
+        {
+          "robloxId": "5177758526",
+          "username": "enzotrem109",
+          "displayName": "NORDESTINO",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-2B579FBBFCD043DAF7A7601E85A869AB-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "cm mais fotografo",
           "funcao": "Titular",
           "estatisticas": {
             "goals": 0,
@@ -2969,24 +2969,6 @@
       "historicoTemporadas": [],
       "clube": "Espanha"
     },
-    "7904218375": {
-      "robloxId": "7904218375",
-      "username": "pepepe8811",
-      "displayName": "Orelhudo_tcss",
-      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-DF9C80C7C5529CC112AE96FD358DD24C-Png/150/150/AvatarHeadshot/Png/noFilter",
-      "posicao": "cb",
-      "funcao": "Reserva",
-      "estatisticas": {
-        "goals": 0,
-        "assists": 0,
-        "cleansheets": 0,
-        "motm": 0,
-        "mentions": 0,
-        "matches": 0
-      },
-      "historicoTemporadas": [],
-      "clube": "Espanha"
-    },
     "4773978669": {
       "robloxId": "4773978669",
       "username": "TPS_AX0",
@@ -3239,6 +3221,24 @@
       "historicoTemporadas": [],
       "clube": "Hungria"
     },
+    "5177758526": {
+      "robloxId": "5177758526",
+      "username": "enzotrem109",
+      "displayName": "NORDESTINO",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-2B579FBBFCD043DAF7A7601E85A869AB-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "cm mais fotografo",
+      "funcao": "Titular",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "historicoTemporadas": [],
+      "clube": "Hungria"
+    },
     "7873573831": {
       "robloxId": "7873573831",
       "username": "MENOR_RUGAL7",
@@ -3262,5 +3262,5 @@
   "classificacoes": {},
   "rankingResultados": [],
   "competicoes": [],
-  "resultadosAtualizadosEm": "2026-12-18T14:40:29.144Z"
+  "resultadosAtualizadosEm": "2026-12-18T14:42:20.538Z"
 }
