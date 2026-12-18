@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-17T13:05:23.006Z",
-  "atualizadoEm": "2026-12-18T01:48:06.586Z",
+  "atualizadoEm": "2026-12-18T01:49:07.312Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -910,6 +910,24 @@
           "username": "Wbotnpc",
           "displayName": "Wbotnpc",
           "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-4A08C7551FCE2DEE2D59D72265501BF1-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "cb",
+          "funcao": "Titular",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "historicoTemporadas": [],
+          "clube": "Dinamarca"
+        },
+        {
+          "robloxId": "1820137688",
+          "username": "rosvestido",
+          "displayName": "ROBE",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-9E8F1FB79B27CD4426BB0A89239EA10E-Png/150/150/AvatarHeadshot/Png/noFilter",
           "posicao": "cb",
           "funcao": "Titular",
           "estatisticas": {
@@ -2087,6 +2105,24 @@
       },
       "historicoTemporadas": [],
       "clube": "Portugal"
+    },
+    "1820137688": {
+      "robloxId": "1820137688",
+      "username": "rosvestido",
+      "displayName": "ROBE",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-9E8F1FB79B27CD4426BB0A89239EA10E-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "cb",
+      "funcao": "Titular",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "historicoTemporadas": [],
+      "clube": "Dinamarca"
     },
     "2050985057": {
       "robloxId": "2050985057",
@@ -3371,5 +3407,5 @@
   "classificacoes": {},
   "rankingResultados": [],
   "competicoes": [],
-  "resultadosAtualizadosEm": "2026-12-18T01:48:06.711Z"
+  "resultadosAtualizadosEm": "2026-12-18T01:49:07.434Z"
 }
