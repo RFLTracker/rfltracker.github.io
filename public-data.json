@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-17T13:05:23.006Z",
-  "atualizadoEm": "2026-12-18T01:49:07.312Z",
+  "atualizadoEm": "2026-12-18T03:18:57.964Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -1800,6 +1800,24 @@
           },
           "historicoTemporadas": [],
           "clube": "Romênia"
+        },
+        {
+          "robloxId": "10818123737",
+          "username": "Rav3n_H3ro95",
+          "displayName": "Jm_dograu",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-443BD6802E0D35E134C351743C5EB920-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "Meio-campo",
+          "funcao": "Titular",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "historicoTemporadas": [],
+          "clube": "Romênia"
         }
       ]
     },
@@ -3384,6 +3402,24 @@
       "historicoTemporadas": [],
       "clube": "Romênia"
     },
+    "10818123737": {
+      "robloxId": "10818123737",
+      "username": "Rav3n_H3ro95",
+      "displayName": "Jm_dograu",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-443BD6802E0D35E134C351743C5EB920-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "Meio-campo",
+      "funcao": "Titular",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "historicoTemporadas": [],
+      "clube": "Romênia"
+    },
     "11864492004": {
       "robloxId": "11864492004",
       "username": "Matheus_SkillerD10",
@@ -3407,5 +3443,5 @@
   "classificacoes": {},
   "rankingResultados": [],
   "competicoes": [],
-  "resultadosAtualizadosEm": "2026-12-18T01:49:07.434Z"
+  "resultadosAtualizadosEm": "2026-12-18T03:18:58.163Z"
 }
