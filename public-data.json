@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-18T21:41:44.211Z",
-  "atualizadoEm": "2026-12-18T21:41:48.262Z",
+  "atualizadoEm": "2026-12-18T22:20:53.580Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -846,9 +846,9 @@
       "estadio": "",
       "jogos": [],
       "manager": {
-        "username": "11atomiic",
-        "displayName": "11atomiic",
-        "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-B6B3D69EFCF1E4402471D7D866A73846-Png/150/150/AvatarHeadshot/Png/noFilter"
+        "username": "Raeder2537",
+        "displayName": "Btu",
+        "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-084909D7CA9D55230E24D02B999931FD-Png/150/150/AvatarHeadshot/Png/noFilter"
       },
       "jogadores": [
         {
@@ -1020,6 +1020,24 @@
           "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-B61181ABF3AF552A79F462826480E113-Png/150/150/AvatarHeadshot/Png/noFilter",
           "posicao": "cb",
           "funcao": "Titular",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "historicoTemporadas": [],
+          "clube": "Suiça"
+        },
+        {
+          "robloxId": "7904218375",
+          "username": "pepepe8811",
+          "displayName": "Orelhudo_tcss",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-DB1DA2009DD13B9743E0D81613B2E4DA-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "",
+          "funcao": "",
           "estatisticas": {
             "goals": 0,
             "assists": 0,
@@ -1248,6 +1266,24 @@
           "displayName": "henricoricoleite",
           "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-9A065F204B591B2F2DA209667F032CB5-Png/150/150/AvatarHeadshot/Png/noFilter",
           "posicao": "gk",
+          "funcao": "Titular",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "historicoTemporadas": [],
+          "clube": "Portugal"
+        },
+        {
+          "robloxId": "7929032740",
+          "username": "Otavio_Mesquita83",
+          "displayName": "verity_enaljack",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-87618EA221C4ACE5ED1C043D212B6B16-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "mc/cb/sla",
           "funcao": "Titular",
           "estatisticas": {
             "goals": 0,
@@ -3186,6 +3222,24 @@
       "historicoTemporadas": [],
       "clube": "Suiça"
     },
+    "7904218375": {
+      "robloxId": "7904218375",
+      "username": "pepepe8811",
+      "displayName": "Orelhudo_tcss",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-DB1DA2009DD13B9743E0D81613B2E4DA-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "",
+      "funcao": "",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "historicoTemporadas": [],
+      "clube": "Suiça"
+    },
     "9040725423": {
       "robloxId": "9040725423",
       "username": "KAICDOIDAO9",
@@ -3318,6 +3372,24 @@
       "displayName": "henricoricoleite",
       "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-9A065F204B591B2F2DA209667F032CB5-Png/150/150/AvatarHeadshot/Png/noFilter",
       "posicao": "gk",
+      "funcao": "Titular",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "historicoTemporadas": [],
+      "clube": "Portugal"
+    },
+    "7929032740": {
+      "robloxId": "7929032740",
+      "username": "Otavio_Mesquita83",
+      "displayName": "verity_enaljack",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-87618EA221C4ACE5ED1C043D212B6B16-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "mc/cb/sla",
       "funcao": "Titular",
       "estatisticas": {
         "goals": 0,
@@ -3695,5 +3767,5 @@
   "classificacoes": {},
   "rankingResultados": [],
   "competicoes": [],
-  "resultadosAtualizadosEm": "2026-12-18T21:41:48.447Z"
+  "resultadosAtualizadosEm": "2026-12-18T22:20:53.712Z"
 }
