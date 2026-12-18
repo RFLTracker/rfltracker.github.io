@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-17T13:05:23.006Z",
-  "atualizadoEm": "2026-12-18T01:09:13.628Z",
+  "atualizadoEm": "2026-12-18T01:48:06.586Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -893,6 +893,24 @@
           "displayName": "Joao_88715",
           "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-64061DC3C582DC015EB84B8E7EDAB379-Png/150/150/AvatarHeadshot/Png/noFilter",
           "posicao": "zagueiro",
+          "funcao": "Titular",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "historicoTemporadas": [],
+          "clube": "Dinamarca"
+        },
+        {
+          "robloxId": "11725136222",
+          "username": "Wbotnpc",
+          "displayName": "Wbotnpc",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-4A08C7551FCE2DEE2D59D72265501BF1-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "cb",
           "funcao": "Titular",
           "estatisticas": {
             "goals": 0,
@@ -2772,6 +2790,24 @@
       "historicoTemporadas": [],
       "clube": "Dinamarca"
     },
+    "11725136222": {
+      "robloxId": "11725136222",
+      "username": "Wbotnpc",
+      "displayName": "Wbotnpc",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-4A08C7551FCE2DEE2D59D72265501BF1-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "cb",
+      "funcao": "Titular",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "historicoTemporadas": [],
+      "clube": "Dinamarca"
+    },
     "10473283046": {
       "robloxId": "10473283046",
       "username": "vlasicla",
@@ -3335,5 +3371,5 @@
   "classificacoes": {},
   "rankingResultados": [],
   "competicoes": [],
-  "resultadosAtualizadosEm": "2026-12-18T01:09:13.750Z"
+  "resultadosAtualizadosEm": "2026-12-18T01:48:06.711Z"
 }
