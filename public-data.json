@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-18T14:55:29.431Z",
-  "atualizadoEm": "2026-12-18T17:17:20.049Z",
+  "atualizadoEm": "2026-12-18T17:20:58.007Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -1758,6 +1758,24 @@
           "displayName": "Sattz7x",
           "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-ED27FE406740F8DFE777DD8F0B29FB29-Png/150/150/AvatarHeadshot/Png/noFilter",
           "posicao": "Cb",
+          "funcao": "Reserva",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "historicoTemporadas": [],
+          "clube": "França"
+        },
+        {
+          "robloxId": "5212896725",
+          "username": "batatamuybueno",
+          "displayName": "batatamuybueno",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-85411671ADEF2BEC607D33D0ECCBD94B-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "cb",
           "funcao": "Reserva",
           "estatisticas": {
             "goals": 0,
@@ -3564,6 +3582,24 @@
       "historicoTemporadas": [],
       "clube": "Romênia"
     },
+    "5212896725": {
+      "robloxId": "5212896725",
+      "username": "batatamuybueno",
+      "displayName": "batatamuybueno",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-85411671ADEF2BEC607D33D0ECCBD94B-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "cb",
+      "funcao": "Reserva",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "historicoTemporadas": [],
+      "clube": "França"
+    },
     "12105323667": {
       "robloxId": "12105323667",
       "username": "GuifireVl",
@@ -3659,5 +3695,5 @@
   "classificacoes": {},
   "rankingResultados": [],
   "competicoes": [],
-  "resultadosAtualizadosEm": "2026-12-18T17:17:20.177Z"
+  "resultadosAtualizadosEm": "2026-12-18T17:20:58.138Z"
 }
