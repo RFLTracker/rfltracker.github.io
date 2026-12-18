@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-18T21:41:44.211Z",
-  "atualizadoEm": "2026-12-18T22:25:16.290Z",
+  "atualizadoEm": "2026-12-18T22:51:51.553Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -241,9 +241,9 @@
       "estadio": "Strawberry Arena",
       "jogos": [],
       "manager": {
-        "username": "rvvgall",
-        "displayName": "rvvgall",
-        "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-60C21921EB6BDD5DA9A4820145D98E53-Png/150/150/AvatarHeadshot/Png/noFilter"
+        "username": "11atomiic",
+        "displayName": "11atomiic",
+        "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-B6B3D69EFCF1E4402471D7D866A73846-Png/150/150/AvatarHeadshot/Png/noFilter"
       },
       "jogadores": [
         {
@@ -3763,9 +3763,84 @@
       "clube": "Alemanha"
     }
   },
-  "partidas": [],
-  "classificacoes": {},
+  "partidas": [
+    {
+      "event_id": "discord-1583617779041304698",
+      "match_id": "1583617779041304698",
+      "date": "2026-12-18T22:51:47.707Z",
+      "home_team": "Hungria",
+      "away_team": "Portugal",
+      "home_score": 0,
+      "away_score": 3,
+      "competition": "Fase de grupos",
+      "phase": "Fase de grupos",
+      "stadium": "Signa iduna park",
+      "officials": "<@1583462679404744805> <@1582167678632726529>",
+      "leg": "",
+      "scoreboard_id": "0-3",
+      "events": []
+    }
+  ],
+  "classificacoes": {
+    "fase de grupos": {
+      "name": "Fase de grupos",
+      "matches": [
+        {
+          "event_id": "discord-1583617779041304698",
+          "match_id": "1583617779041304698",
+          "date": "2026-12-18T22:51:47.707Z",
+          "home_team": "Hungria",
+          "away_team": "Portugal",
+          "home_score": 0,
+          "away_score": 3,
+          "competition": "Fase de grupos",
+          "phase": "Fase de grupos",
+          "stadium": "Signa iduna park",
+          "officials": "<@1583462679404744805> <@1582167678632726529>",
+          "leg": "",
+          "scoreboard_id": "0-3",
+          "events": []
+        }
+      ],
+      "table": [
+        {
+          "team": "Portugal",
+          "played": 1,
+          "wins": 1,
+          "draws": 0,
+          "losses": 0,
+          "goalsFor": 3,
+          "goalsAgainst": 0,
+          "goalDifference": 3,
+          "points": 3,
+          "last5": [
+            "W"
+          ]
+        },
+        {
+          "team": "Hungria",
+          "played": 1,
+          "wins": 0,
+          "draws": 0,
+          "losses": 1,
+          "goalsFor": 0,
+          "goalsAgainst": 3,
+          "goalDifference": -3,
+          "points": 0,
+          "last5": [
+            "L"
+          ]
+        }
+      ]
+    }
+  },
   "rankingResultados": [],
-  "competicoes": [],
-  "resultadosAtualizadosEm": "2026-12-18T22:25:16.406Z"
+  "competicoes": [
+    {
+      "nome": "Fase de grupos",
+      "partidas": 1,
+      "clubes": 2
+    }
+  ],
+  "resultadosAtualizadosEm": "2026-12-18T22:51:51.684Z"
 }
