@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-18T12:52:36.871Z",
-  "atualizadoEm": "2026-12-18T14:50:16.467Z",
+  "atualizadoEm": "2026-12-18T14:51:15.472Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -1728,6 +1728,24 @@
           },
           "historicoTemporadas": [],
           "clube": "Hungria"
+        },
+        {
+          "robloxId": "9582808854",
+          "username": "JustSecond03",
+          "displayName": "Just",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-7C8244C0FB45DFF191DA5FB7C1215A3E-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "cb",
+          "funcao": "Titular",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "historicoTemporadas": [],
+          "clube": "Hungria"
         }
       ]
     },
@@ -3276,6 +3294,24 @@
       "historicoTemporadas": [],
       "clube": "Hungria"
     },
+    "9582808854": {
+      "robloxId": "9582808854",
+      "username": "JustSecond03",
+      "displayName": "Just",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-7C8244C0FB45DFF191DA5FB7C1215A3E-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "cb",
+      "funcao": "Titular",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "historicoTemporadas": [],
+      "clube": "Hungria"
+    },
     "7873573831": {
       "robloxId": "7873573831",
       "username": "MENOR_RUGAL7",
@@ -3299,5 +3335,5 @@
   "classificacoes": {},
   "rankingResultados": [],
   "competicoes": [],
-  "resultadosAtualizadosEm": "2026-12-18T14:50:16.592Z"
+  "resultadosAtualizadosEm": "2026-12-18T14:51:15.608Z"
 }
