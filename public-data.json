@@ -12,7 +12,7 @@
       "casa": "Hungria",
       "fora": "Portugal",
       "data": "18/12",
-      "horario": "18:00"
+      "horario": "19:00"
     },
     {
       "grupo": "B",
@@ -57,8 +57,8 @@
       "horario": "19:40"
     }
   ],
-  "fixturesAtualizadoEm": "2026-12-18T19:48:31.493Z",
-  "atualizadoEm": "2026-12-18T19:48:35.045Z",
+  "fixturesAtualizadoEm": "2026-12-18T20:31:42.679Z",
+  "atualizadoEm": "2026-12-18T20:31:46.801Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -846,9 +846,9 @@
       "estadio": "",
       "jogos": [],
       "manager": {
-        "username": "Raeder2537",
-        "displayName": "Btu",
-        "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-084909D7CA9D55230E24D02B999931FD-Png/150/150/AvatarHeadshot/Png/noFilter"
+        "username": "11atomiic",
+        "displayName": "11atomiic",
+        "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-B6B3D69EFCF1E4402471D7D866A73846-Png/150/150/AvatarHeadshot/Png/noFilter"
       },
       "jogadores": [
         {
@@ -3695,5 +3695,5 @@
   "classificacoes": {},
   "rankingResultados": [],
   "competicoes": [],
-  "resultadosAtualizadosEm": "2026-12-18T19:48:35.147Z"
+  "resultadosAtualizadosEm": "2026-12-18T20:31:46.940Z"
 }
