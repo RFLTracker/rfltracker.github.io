@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-18T14:55:29.431Z",
-  "atualizadoEm": "2026-12-18T14:59:49.971Z",
+  "atualizadoEm": "2026-12-18T15:04:21.102Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -1782,6 +1782,24 @@
           },
           "historicoTemporadas": [],
           "clube": "Hungria"
+        },
+        {
+          "robloxId": "9878251860",
+          "username": "Bemjjs9k1",
+          "displayName": "jessnaldinho",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-E704A069BB54D75A1AC200828D40D61B-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "cb",
+          "funcao": "Titular",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "historicoTemporadas": [],
+          "clube": "Hungria"
         }
       ]
     },
@@ -3384,6 +3402,24 @@
       "historicoTemporadas": [],
       "clube": "Hungria"
     },
+    "9878251860": {
+      "robloxId": "9878251860",
+      "username": "Bemjjs9k1",
+      "displayName": "jessnaldinho",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-E704A069BB54D75A1AC200828D40D61B-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "cb",
+      "funcao": "Titular",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "historicoTemporadas": [],
+      "clube": "Hungria"
+    },
     "7873573831": {
       "robloxId": "7873573831",
       "username": "MENOR_RUGAL7",
@@ -3407,5 +3443,5 @@
   "classificacoes": {},
   "rankingResultados": [],
   "competicoes": [],
-  "resultadosAtualizadosEm": "2026-12-18T14:59:50.091Z"
+  "resultadosAtualizadosEm": "2026-12-18T15:04:21.223Z"
 }
