@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-18T14:55:29.431Z",
-  "atualizadoEm": "2026-12-18T16:52:18.089Z",
+  "atualizadoEm": "2026-12-18T17:17:20.049Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -1751,6 +1751,24 @@
           },
           "historicoTemporadas": [],
           "clube": "França"
+        },
+        {
+          "robloxId": "3411762692",
+          "username": "geovanni9101",
+          "displayName": "Sattz7x",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-ED27FE406740F8DFE777DD8F0B29FB29-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "Cb",
+          "funcao": "Reserva",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "historicoTemporadas": [],
+          "clube": "França"
         }
       ]
     },
@@ -2465,6 +2483,24 @@
       },
       "historicoTemporadas": [],
       "clube": "Itália"
+    },
+    "3411762692": {
+      "robloxId": "3411762692",
+      "username": "geovanni9101",
+      "displayName": "Sattz7x",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-ED27FE406740F8DFE777DD8F0B29FB29-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "Cb",
+      "funcao": "Reserva",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "historicoTemporadas": [],
+      "clube": "França"
     },
     "3479361583": {
       "robloxId": "3479361583",
@@ -3623,5 +3659,5 @@
   "classificacoes": {},
   "rankingResultados": [],
   "competicoes": [],
-  "resultadosAtualizadosEm": "2026-12-18T16:52:18.222Z"
+  "resultadosAtualizadosEm": "2026-12-18T17:17:20.177Z"
 }
