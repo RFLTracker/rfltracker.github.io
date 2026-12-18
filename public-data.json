@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-18T14:55:29.431Z",
-  "atualizadoEm": "2026-12-18T15:04:21.102Z",
+  "atualizadoEm": "2026-12-18T15:29:52.372Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -1679,6 +1679,24 @@
           },
           "historicoTemporadas": [],
           "clube": "França"
+        },
+        {
+          "robloxId": "3678943757",
+          "username": "Pedro157254",
+          "displayName": "Alberto",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-37A1CED276E263335498E19F6464793A-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "cb",
+          "funcao": "Titular",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "historicoTemporadas": [],
+          "clube": "França"
         }
       ]
     },
@@ -2339,6 +2357,24 @@
       },
       "historicoTemporadas": [],
       "clube": "Hungria"
+    },
+    "3678943757": {
+      "robloxId": "3678943757",
+      "username": "Pedro157254",
+      "displayName": "Alberto",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-37A1CED276E263335498E19F6464793A-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "cb",
+      "funcao": "Titular",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "historicoTemporadas": [],
+      "clube": "França"
     },
     "3763348754": {
       "robloxId": "3763348754",
@@ -3443,5 +3479,5 @@
   "classificacoes": {},
   "rankingResultados": [],
   "competicoes": [],
-  "resultadosAtualizadosEm": "2026-12-18T15:04:21.223Z"
+  "resultadosAtualizadosEm": "2026-12-18T15:29:52.525Z"
 }
