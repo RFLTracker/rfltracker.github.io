@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-18T12:52:36.871Z",
-  "atualizadoEm": "2026-12-18T12:52:41.930Z",
+  "atualizadoEm": "2026-12-18T13:04:06.070Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -1333,6 +1333,24 @@
           "displayName": "haridad",
           "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-51C461A468296E7E6D97D54515479276-Png/150/150/AvatarHeadshot/Png/noFilter",
           "posicao": "cb",
+          "funcao": "Titular",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "historicoTemporadas": [],
+          "clube": "Portugal"
+        },
+        {
+          "robloxId": "9143422263",
+          "username": "lowthebest7",
+          "displayName": "henricoricoleite",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-9A065F204B591B2F2DA209667F032CB5-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "gk",
           "funcao": "Titular",
           "estatisticas": {
             "goals": 0,
@@ -3114,6 +3132,24 @@
       "historicoTemporadas": [],
       "clube": "Portugal"
     },
+    "9143422263": {
+      "robloxId": "9143422263",
+      "username": "lowthebest7",
+      "displayName": "henricoricoleite",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-9A065F204B591B2F2DA209667F032CB5-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "gk",
+      "funcao": "Titular",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "historicoTemporadas": [],
+      "clube": "Portugal"
+    },
     "8022695345": {
       "robloxId": "8022695345",
       "username": "arthuzin9800",
@@ -3443,5 +3479,5 @@
   "classificacoes": {},
   "rankingResultados": [],
   "competicoes": [],
-  "resultadosAtualizadosEm": "2026-12-18T12:52:42.036Z"
+  "resultadosAtualizadosEm": "2026-12-18T13:04:06.438Z"
 }
