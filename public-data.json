@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-18T14:55:29.431Z",
-  "atualizadoEm": "2026-12-18T16:47:53.926Z",
+  "atualizadoEm": "2026-12-18T16:52:18.089Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -1921,6 +1921,24 @@
           },
           "historicoTemporadas": [],
           "clube": "Alemanha"
+        },
+        {
+          "robloxId": "1875299237",
+          "username": "Tonico_Heyden",
+          "displayName": "thsvgg",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-E24F5FE75BFB956EE4921314378DFE24-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "Ataque",
+          "funcao": "Titular",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "historicoTemporadas": [],
+          "clube": "Alemanha"
         }
       ]
     }
@@ -2249,6 +2267,24 @@
       },
       "historicoTemporadas": [],
       "clube": "Dinamarca"
+    },
+    "1875299237": {
+      "robloxId": "1875299237",
+      "username": "Tonico_Heyden",
+      "displayName": "thsvgg",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-E24F5FE75BFB956EE4921314378DFE24-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "Ataque",
+      "funcao": "Titular",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "historicoTemporadas": [],
+      "clube": "Alemanha"
     },
     "2050985057": {
       "robloxId": "2050985057",
@@ -3587,5 +3623,5 @@
   "classificacoes": {},
   "rankingResultados": [],
   "competicoes": [],
-  "resultadosAtualizadosEm": "2026-12-18T16:47:54.047Z"
+  "resultadosAtualizadosEm": "2026-12-18T16:52:18.222Z"
 }
