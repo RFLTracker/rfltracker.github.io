@@ -12,7 +12,7 @@
       "casa": "Hungria",
       "fora": "Portugal",
       "data": "18/12",
-      "horario": "19:00"
+      "horario": "19:40"
     },
     {
       "grupo": "B",
@@ -57,8 +57,8 @@
       "horario": "19:40"
     }
   ],
-  "fixturesAtualizadoEm": "2026-12-18T20:31:42.679Z",
-  "atualizadoEm": "2026-12-18T20:31:46.801Z",
+  "fixturesAtualizadoEm": "2026-12-18T21:41:44.211Z",
+  "atualizadoEm": "2026-12-18T21:41:48.262Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -3695,5 +3695,5 @@
   "classificacoes": {},
   "rankingResultados": [],
   "competicoes": [],
-  "resultadosAtualizadosEm": "2026-12-18T20:31:46.940Z"
+  "resultadosAtualizadosEm": "2026-12-18T21:41:48.447Z"
 }
