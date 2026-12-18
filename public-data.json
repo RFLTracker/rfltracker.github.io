@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-18T12:52:36.871Z",
-  "atualizadoEm": "2026-12-18T14:42:20.415Z",
+  "atualizadoEm": "2026-12-18T14:50:16.467Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -828,9 +828,9 @@
       "estadio": "",
       "jogos": [],
       "manager": {
-        "username": "23rrae",
-        "displayName": "23rrae",
-        "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-D7B3F386C2874EF8EACF3E0060F8D008-Png/150/150/AvatarHeadshot/Png/noFilter"
+        "username": "Raeder2537",
+        "displayName": "Btu",
+        "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-084909D7CA9D55230E24D02B999931FD-Png/150/150/AvatarHeadshot/Png/noFilter"
       },
       "jogadores": [
         {
@@ -1643,7 +1643,26 @@
         "displayName": "Sad",
         "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-860CAA750C2AB2E98B4F4F1E43689AD7-Png/150/150/AvatarHeadshot/Png/noFilter"
       },
-      "jogadores": []
+      "jogadores": [
+        {
+          "robloxId": "2366678268",
+          "username": "Vtblegalsupremo1",
+          "displayName": "Vtb",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-98D3EA828261E5C00BF8E006E43AAC37-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "gk",
+          "funcao": "Reserva",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "historicoTemporadas": [],
+          "clube": "França"
+        }
+      ]
     },
     "hungria": {
       "nome": "Hungria",
@@ -2050,6 +2069,24 @@
       },
       "historicoTemporadas": [],
       "clube": "Turquia"
+    },
+    "2366678268": {
+      "robloxId": "2366678268",
+      "username": "Vtblegalsupremo1",
+      "displayName": "Vtb",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-98D3EA828261E5C00BF8E006E43AAC37-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "gk",
+      "funcao": "Reserva",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "historicoTemporadas": [],
+      "clube": "França"
     },
     "2375499125": {
       "robloxId": "2375499125",
@@ -3262,5 +3299,5 @@
   "classificacoes": {},
   "rankingResultados": [],
   "competicoes": [],
-  "resultadosAtualizadosEm": "2026-12-18T14:42:20.538Z"
+  "resultadosAtualizadosEm": "2026-12-18T14:50:16.592Z"
 }
