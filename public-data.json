@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-18T14:55:29.431Z",
-  "atualizadoEm": "2026-12-18T14:55:33.472Z",
+  "atualizadoEm": "2026-12-18T14:56:14.635Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -1661,6 +1661,24 @@
           },
           "historicoTemporadas": [],
           "clube": "França"
+        },
+        {
+          "robloxId": "1532352835",
+          "username": "zaque2653",
+          "displayName": "arthurzx",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-C22D6E805AD085F88719EAF5B84986CB-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "cb,mc,st",
+          "funcao": "Titular",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "historicoTemporadas": [],
+          "clube": "França"
         }
       ]
     },
@@ -1979,6 +1997,24 @@
       },
       "historicoTemporadas": [],
       "clube": "Suécia"
+    },
+    "1532352835": {
+      "robloxId": "1532352835",
+      "username": "zaque2653",
+      "displayName": "arthurzx",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-C22D6E805AD085F88719EAF5B84986CB-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "cb,mc,st",
+      "funcao": "Titular",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "historicoTemporadas": [],
+      "clube": "França"
     },
     "1602328988": {
       "robloxId": "1602328988",
@@ -3335,5 +3371,5 @@
   "classificacoes": {},
   "rankingResultados": [],
   "competicoes": [],
-  "resultadosAtualizadosEm": "2026-12-18T14:55:33.581Z"
+  "resultadosAtualizadosEm": "2026-12-18T14:56:14.736Z"
 }
