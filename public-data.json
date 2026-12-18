@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-18T14:55:29.431Z",
-  "atualizadoEm": "2026-12-18T15:44:06.313Z",
+  "atualizadoEm": "2026-12-18T15:54:34.933Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -1715,6 +1715,24 @@
           },
           "historicoTemporadas": [],
           "clube": "França"
+        },
+        {
+          "robloxId": "22912486",
+          "username": "1111shadow",
+          "displayName": "shadow",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-26C4C872ED2C42DCF38F27CCE2B6CA57-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "st",
+          "funcao": "Titular",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "historicoTemporadas": [],
+          "clube": "França"
         }
       ]
     },
@@ -1890,6 +1908,24 @@
     }
   },
   "jogadores": {
+    "22912486": {
+      "robloxId": "22912486",
+      "username": "1111shadow",
+      "displayName": "shadow",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-26C4C872ED2C42DCF38F27CCE2B6CA57-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "st",
+      "funcao": "Titular",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "historicoTemporadas": [],
+      "clube": "França"
+    },
     "212265504": {
       "robloxId": "212265504",
       "username": "SuperGabrielPvp",
@@ -3515,5 +3551,5 @@
   "classificacoes": {},
   "rankingResultados": [],
   "competicoes": [],
-  "resultadosAtualizadosEm": "2026-12-18T15:44:06.434Z"
+  "resultadosAtualizadosEm": "2026-12-18T15:54:35.059Z"
 }
