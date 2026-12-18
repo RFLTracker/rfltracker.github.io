@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-18T12:52:36.871Z",
-  "atualizadoEm": "2026-12-18T14:36:48.087Z",
+  "atualizadoEm": "2026-12-18T14:40:29.023Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -1740,6 +1740,24 @@
           },
           "historicoTemporadas": [],
           "clube": "Alemanha"
+        },
+        {
+          "robloxId": "926166067",
+          "username": "Felioegamer1",
+          "displayName": "Felioe",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-39C551E53EC9071319823321851A071F-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "Ataque",
+          "funcao": "Titular",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "historicoTemporadas": [],
+          "clube": "Alemanha"
         }
       ]
     }
@@ -1816,6 +1834,24 @@
       },
       "historicoTemporadas": [],
       "clube": "Inglaterra"
+    },
+    "926166067": {
+      "robloxId": "926166067",
+      "username": "Felioegamer1",
+      "displayName": "Felioe",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-39C551E53EC9071319823321851A071F-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "Ataque",
+      "funcao": "Titular",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "historicoTemporadas": [],
+      "clube": "Alemanha"
     },
     "1198290463": {
       "robloxId": "1198290463",
@@ -3226,5 +3262,5 @@
   "classificacoes": {},
   "rankingResultados": [],
   "competicoes": [],
-  "resultadosAtualizadosEm": "2026-12-18T14:36:48.221Z"
+  "resultadosAtualizadosEm": "2026-12-18T14:40:29.144Z"
 }
