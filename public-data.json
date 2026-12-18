@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-18T14:55:29.431Z",
-  "atualizadoEm": "2026-12-18T15:29:52.372Z",
+  "atualizadoEm": "2026-12-18T15:44:06.313Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -1290,6 +1290,24 @@
           },
           "historicoTemporadas": [],
           "clube": "Espanha"
+        },
+        {
+          "robloxId": "785161938",
+          "username": "Halley134",
+          "displayName": "POU_SiGMAFULLBOX200",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-8242B6F5895ED62BEA0B008E51019C5F-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "cb",
+          "funcao": "Titular",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "historicoTemporadas": [],
+          "clube": "Espanha"
         }
       ]
     },
@@ -1907,6 +1925,24 @@
       },
       "historicoTemporadas": [],
       "clube": "Itália"
+    },
+    "785161938": {
+      "robloxId": "785161938",
+      "username": "Halley134",
+      "displayName": "POU_SiGMAFULLBOX200",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-8242B6F5895ED62BEA0B008E51019C5F-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "cb",
+      "funcao": "Titular",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "historicoTemporadas": [],
+      "clube": "Espanha"
     },
     "853316525": {
       "robloxId": "853316525",
@@ -3479,5 +3515,5 @@
   "classificacoes": {},
   "rankingResultados": [],
   "competicoes": [],
-  "resultadosAtualizadosEm": "2026-12-18T15:29:52.525Z"
+  "resultadosAtualizadosEm": "2026-12-18T15:44:06.434Z"
 }
