@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-17T13:05:23.006Z",
-  "atualizadoEm": "2026-12-17T23:59:18.278Z",
+  "atualizadoEm": "2026-12-18T00:24:18.907Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -341,6 +341,42 @@
           "username": "BISCO1TIN_DASPLAY",
           "displayName": "vkr",
           "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-21238B26CA2AFD20233219007B98711A-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "cb",
+          "funcao": "Titular",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "historicoTemporadas": [],
+          "clube": "Suécia"
+        },
+        {
+          "robloxId": "11573216161",
+          "username": "thiiagottt",
+          "displayName": "THIIIIIAGOOOOOOOOOO",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-ABFDD4EEA73DB1D0A4AE1116755CA0D2-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "",
+          "funcao": "",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "historicoTemporadas": [],
+          "clube": "Suécia"
+        },
+        {
+          "robloxId": "1525624255",
+          "username": "4IgorF",
+          "displayName": "Screw",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-63E08F389E601ED0571BA30DC7A55202-Png/150/150/AvatarHeadshot/Png/noFilter",
           "posicao": "cb",
           "funcao": "Titular",
           "estatisticas": {
@@ -1889,6 +1925,24 @@
       "historicoTemporadas": [],
       "clube": "Suécia"
     },
+    "1525624255": {
+      "robloxId": "1525624255",
+      "username": "4IgorF",
+      "displayName": "Screw",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-63E08F389E601ED0571BA30DC7A55202-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "cb",
+      "funcao": "Titular",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "historicoTemporadas": [],
+      "clube": "Suécia"
+    },
     "1548518691": {
       "robloxId": "1548518691",
       "username": "felipejose0104",
@@ -2346,6 +2400,24 @@
       "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-21238B26CA2AFD20233219007B98711A-Png/150/150/AvatarHeadshot/Png/noFilter",
       "posicao": "cb",
       "funcao": "Titular",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "historicoTemporadas": [],
+      "clube": "Suécia"
+    },
+    "11573216161": {
+      "robloxId": "11573216161",
+      "username": "thiiagottt",
+      "displayName": "THIIIIIAGOOOOOOOOOO",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-ABFDD4EEA73DB1D0A4AE1116755CA0D2-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "",
+      "funcao": "",
       "estatisticas": {
         "goals": 0,
         "assists": 0,
@@ -3226,5 +3298,5 @@
   "classificacoes": {},
   "rankingResultados": [],
   "competicoes": [],
-  "resultadosAtualizadosEm": "2026-12-17T23:59:18.401Z"
+  "resultadosAtualizadosEm": "2026-12-18T00:24:19.048Z"
 }
