@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-17T13:05:23.006Z",
-  "atualizadoEm": "2026-12-18T00:24:18.907Z",
+  "atualizadoEm": "2026-12-18T01:09:13.628Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -1571,7 +1571,26 @@
         "displayName": "mzfe",
         "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-1DCF16273094983D2F9346E6809B462A-Png/150/150/AvatarHeadshot/Png/noFilter"
       },
-      "jogadores": []
+      "jogadores": [
+        {
+          "robloxId": "7711993293",
+          "username": "felipasso101",
+          "displayName": "onzalt",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-14D4D1BAA65D9EE635D6FEF74219C548-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "cb",
+          "funcao": "Titular",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "historicoTemporadas": [],
+          "clube": "Noruega"
+        }
+      ]
     },
     "romnia": {
       "nome": "Romênia",
@@ -3149,6 +3168,24 @@
       "historicoTemporadas": [],
       "clube": "Sérvia"
     },
+    "7711993293": {
+      "robloxId": "7711993293",
+      "username": "felipasso101",
+      "displayName": "onzalt",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-14D4D1BAA65D9EE635D6FEF74219C548-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "cb",
+      "funcao": "Titular",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "historicoTemporadas": [],
+      "clube": "Noruega"
+    },
     "5013928326": {
       "robloxId": "5013928326",
       "username": "shandog774",
@@ -3298,5 +3335,5 @@
   "classificacoes": {},
   "rankingResultados": [],
   "competicoes": [],
-  "resultadosAtualizadosEm": "2026-12-18T00:24:19.048Z"
+  "resultadosAtualizadosEm": "2026-12-18T01:09:13.750Z"
 }
