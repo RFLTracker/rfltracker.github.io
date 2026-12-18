@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-18T12:52:36.871Z",
-  "atualizadoEm": "2026-12-18T14:31:42.821Z",
+  "atualizadoEm": "2026-12-18T14:36:48.087Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -1722,7 +1722,26 @@
         "displayName": "cryprsqww",
         "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-4B662A9B700C772893E0C6DC22660DE2-Png/150/150/AvatarHeadshot/Png/noFilter"
       },
-      "jogadores": []
+      "jogadores": [
+        {
+          "robloxId": "7873573831",
+          "username": "MENOR_RUGAL7",
+          "displayName": "Rugalfromcanada",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-8DB49D55055260FECF65EB3207771F43-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "Atacante",
+          "funcao": "Titular",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "historicoTemporadas": [],
+          "clube": "Alemanha"
+        }
+      ]
     }
   },
   "jogadores": {
@@ -3183,11 +3202,29 @@
       },
       "historicoTemporadas": [],
       "clube": "Hungria"
+    },
+    "7873573831": {
+      "robloxId": "7873573831",
+      "username": "MENOR_RUGAL7",
+      "displayName": "Rugalfromcanada",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-8DB49D55055260FECF65EB3207771F43-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "Atacante",
+      "funcao": "Titular",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "historicoTemporadas": [],
+      "clube": "Alemanha"
     }
   },
   "partidas": [],
   "classificacoes": {},
   "rankingResultados": [],
   "competicoes": [],
-  "resultadosAtualizadosEm": "2026-12-18T14:31:42.954Z"
+  "resultadosAtualizadosEm": "2026-12-18T14:36:48.221Z"
 }
