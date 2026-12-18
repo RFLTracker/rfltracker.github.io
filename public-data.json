@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-18T21:41:44.211Z",
-  "atualizadoEm": "2026-12-18T22:22:32.288Z",
+  "atualizadoEm": "2026-12-18T22:25:16.290Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -1207,42 +1207,6 @@
           "clube": "Portugal"
         },
         {
-          "robloxId": "5497632582",
-          "username": "gugunessofc",
-          "displayName": "guguness",
-          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-EE7196B10B455D0F68709702DBE7CBD4-Png/150/150/AvatarHeadshot/Png/noFilter",
-          "posicao": "cb",
-          "funcao": "Titular",
-          "estatisticas": {
-            "goals": 0,
-            "assists": 0,
-            "cleansheets": 0,
-            "motm": 0,
-            "mentions": 0,
-            "matches": 0
-          },
-          "historicoTemporadas": [],
-          "clube": "Portugal"
-        },
-        {
-          "robloxId": "5395832887",
-          "username": "superfunnybunny9",
-          "displayName": "BabyCocomelon",
-          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-49252B2D3118094D4AE10D8E74CC743D-Png/150/150/AvatarHeadshot/Png/noFilter",
-          "posicao": "gk/cb",
-          "funcao": "Titular",
-          "estatisticas": {
-            "goals": 0,
-            "assists": 0,
-            "cleansheets": 0,
-            "motm": 0,
-            "mentions": 0,
-            "matches": 0
-          },
-          "historicoTemporadas": [],
-          "clube": "Portugal"
-        },
-        {
           "robloxId": "5092833173",
           "username": "Wesleycalvo24",
           "displayName": "haridad",
@@ -1831,6 +1795,24 @@
           "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-85411671ADEF2BEC607D33D0ECCBD94B-Png/150/150/AvatarHeadshot/Png/noFilter",
           "posicao": "cb",
           "funcao": "Reserva",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "historicoTemporadas": [],
+          "clube": "França"
+        },
+        {
+          "robloxId": "10369252689",
+          "username": "zeryzxxxx",
+          "displayName": "kapeta",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-08A752C84743784C67AC56D929F6B86B-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "cb,mc,st",
+          "funcao": "Titular",
           "estatisticas": {
             "goals": 0,
             "assists": 0,
@@ -3330,42 +3312,6 @@
       "historicoTemporadas": [],
       "clube": "Portugal"
     },
-    "5497632582": {
-      "robloxId": "5497632582",
-      "username": "gugunessofc",
-      "displayName": "guguness",
-      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-EE7196B10B455D0F68709702DBE7CBD4-Png/150/150/AvatarHeadshot/Png/noFilter",
-      "posicao": "cb",
-      "funcao": "Titular",
-      "estatisticas": {
-        "goals": 0,
-        "assists": 0,
-        "cleansheets": 0,
-        "motm": 0,
-        "mentions": 0,
-        "matches": 0
-      },
-      "historicoTemporadas": [],
-      "clube": "Portugal"
-    },
-    "5395832887": {
-      "robloxId": "5395832887",
-      "username": "superfunnybunny9",
-      "displayName": "BabyCocomelon",
-      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-49252B2D3118094D4AE10D8E74CC743D-Png/150/150/AvatarHeadshot/Png/noFilter",
-      "posicao": "gk/cb",
-      "funcao": "Titular",
-      "estatisticas": {
-        "goals": 0,
-        "assists": 0,
-        "cleansheets": 0,
-        "motm": 0,
-        "mentions": 0,
-        "matches": 0
-      },
-      "historicoTemporadas": [],
-      "clube": "Portugal"
-    },
     "5092833173": {
       "robloxId": "5092833173",
       "username": "Wesleycalvo24",
@@ -3708,6 +3654,24 @@
       "historicoTemporadas": [],
       "clube": "França"
     },
+    "10369252689": {
+      "robloxId": "10369252689",
+      "username": "zeryzxxxx",
+      "displayName": "kapeta",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-08A752C84743784C67AC56D929F6B86B-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "cb,mc,st",
+      "funcao": "Titular",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "historicoTemporadas": [],
+      "clube": "França"
+    },
     "12105323667": {
       "robloxId": "12105323667",
       "username": "GuifireVl",
@@ -3803,5 +3767,5 @@
   "classificacoes": {},
   "rankingResultados": [],
   "competicoes": [],
-  "resultadosAtualizadosEm": "2026-12-18T22:22:32.422Z"
+  "resultadosAtualizadosEm": "2026-12-18T22:25:16.406Z"
 }
