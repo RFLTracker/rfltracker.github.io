@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-18T12:52:36.871Z",
-  "atualizadoEm": "2026-12-18T14:25:37.819Z",
+  "atualizadoEm": "2026-12-18T14:31:42.821Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -1691,6 +1691,24 @@
           },
           "historicoTemporadas": [],
           "clube": "Hungria"
+        },
+        {
+          "robloxId": "3603054016",
+          "username": "TeteuHeney",
+          "displayName": "Noob_gk040502021",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-6D30B93F96D4DD98E51EE2F8459C363A-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "gk",
+          "funcao": "Titular",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "historicoTemporadas": [],
+          "clube": "Hungria"
         }
       ]
     },
@@ -2103,6 +2121,24 @@
       },
       "historicoTemporadas": [],
       "clube": "Suiça"
+    },
+    "3603054016": {
+      "robloxId": "3603054016",
+      "username": "TeteuHeney",
+      "displayName": "Noob_gk040502021",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-6D30B93F96D4DD98E51EE2F8459C363A-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "gk",
+      "funcao": "Titular",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "historicoTemporadas": [],
+      "clube": "Hungria"
     },
     "3763348754": {
       "robloxId": "3763348754",
@@ -3153,5 +3189,5 @@
   "classificacoes": {},
   "rankingResultados": [],
   "competicoes": [],
-  "resultadosAtualizadosEm": "2026-12-18T14:25:37.951Z"
+  "resultadosAtualizadosEm": "2026-12-18T14:31:42.954Z"
 }
