@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-18T14:55:29.431Z",
-  "atualizadoEm": "2026-12-18T15:54:34.933Z",
+  "atualizadoEm": "2026-12-18T16:47:53.926Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -378,6 +378,24 @@
           "displayName": "Screw",
           "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-63E08F389E601ED0571BA30DC7A55202-Png/150/150/AvatarHeadshot/Png/noFilter",
           "posicao": "cb",
+          "funcao": "Titular",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "historicoTemporadas": [],
+          "clube": "Suécia"
+        },
+        {
+          "robloxId": "3203453773",
+          "username": "rickprogames00",
+          "displayName": "Macedo01",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-2CCF49A47E4AE4C1ED02F26F00AE7356-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "gk",
           "funcao": "Titular",
           "estatisticas": {
             "goals": 0,
@@ -2376,6 +2394,24 @@
       "historicoTemporadas": [],
       "clube": "Romênia"
     },
+    "3203453773": {
+      "robloxId": "3203453773",
+      "username": "rickprogames00",
+      "displayName": "Macedo01",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-2CCF49A47E4AE4C1ED02F26F00AE7356-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "gk",
+      "funcao": "Titular",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "historicoTemporadas": [],
+      "clube": "Suécia"
+    },
     "3263148897": {
       "robloxId": "3263148897",
       "username": "jubicreison109e",
@@ -3551,5 +3587,5 @@
   "classificacoes": {},
   "rankingResultados": [],
   "competicoes": [],
-  "resultadosAtualizadosEm": "2026-12-18T15:54:35.059Z"
+  "resultadosAtualizadosEm": "2026-12-18T16:47:54.047Z"
 }
