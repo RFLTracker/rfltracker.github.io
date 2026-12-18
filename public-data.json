@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-18T14:55:29.431Z",
-  "atualizadoEm": "2026-12-18T14:56:14.635Z",
+  "atualizadoEm": "2026-12-18T14:59:49.971Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -1764,6 +1764,24 @@
           },
           "historicoTemporadas": [],
           "clube": "Hungria"
+        },
+        {
+          "robloxId": "2859650234",
+          "username": "MIG_OS1213",
+          "displayName": "mg_maximus",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-CD4118A0D2D4D854862B98EF544B65A6-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "mc",
+          "funcao": "Titular",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "historicoTemporadas": [],
+          "clube": "Hungria"
         }
       ]
     },
@@ -2195,6 +2213,24 @@
       },
       "historicoTemporadas": [],
       "clube": "Turquia"
+    },
+    "2859650234": {
+      "robloxId": "2859650234",
+      "username": "MIG_OS1213",
+      "displayName": "mg_maximus",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-CD4118A0D2D4D854862B98EF544B65A6-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "mc",
+      "funcao": "Titular",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "historicoTemporadas": [],
+      "clube": "Hungria"
     },
     "3014421036": {
       "robloxId": "3014421036",
@@ -3371,5 +3407,5 @@
   "classificacoes": {},
   "rankingResultados": [],
   "competicoes": [],
-  "resultadosAtualizadosEm": "2026-12-18T14:56:14.736Z"
+  "resultadosAtualizadosEm": "2026-12-18T14:59:50.091Z"
 }
