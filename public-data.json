@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-19T03:10:11.375Z",
-  "atualizadoEm": "2026-12-19T03:12:08.406Z",
+  "atualizadoEm": "2026-12-19T03:12:48.783Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -331,7 +331,7 @@
             "cleansheets": 0,
             "motm": 0,
             "mentions": 0,
-            "matches": 2
+            "matches": 1
           },
           "historicoTemporadas": [],
           "clube": "Suécia"
@@ -2875,7 +2875,7 @@
         "cleansheets": 0,
         "motm": 0,
         "mentions": 0,
-        "matches": 2
+        "matches": 1
       },
       "historicoTemporadas": [],
       "clube": "Suécia"
@@ -4154,5 +4154,5 @@
       "clubes": 2
     }
   ],
-  "resultadosAtualizadosEm": "2026-12-19T03:12:08.531Z"
+  "resultadosAtualizadosEm": "2026-12-19T03:12:48.894Z"
 }
