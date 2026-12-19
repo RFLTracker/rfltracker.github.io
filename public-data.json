@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-19T13:08:46.146Z",
-  "atualizadoEm": "2026-12-19T18:16:13.069Z",
+  "atualizadoEm": "2026-12-19T18:25:04.305Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -2070,6 +2070,24 @@
           },
           "historicoTemporadas": [],
           "clube": "Croácia"
+        },
+        {
+          "robloxId": "10905770639",
+          "username": "Cristopher_Falcao",
+          "displayName": "Christopher",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-14B3AE859788AD6B706AFDBDDB6681A2-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "ATA",
+          "funcao": "Titular",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "historicoTemporadas": [],
+          "clube": "Croácia"
         }
       ]
     },
@@ -4032,6 +4050,24 @@
       "historicoTemporadas": [],
       "clube": "Croácia"
     },
+    "10905770639": {
+      "robloxId": "10905770639",
+      "username": "Cristopher_Falcao",
+      "displayName": "Christopher",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-14B3AE859788AD6B706AFDBDDB6681A2-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "ATA",
+      "funcao": "Titular",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "historicoTemporadas": [],
+      "clube": "Croácia"
+    },
     "7692688728": {
       "robloxId": "7692688728",
       "username": "michaeleiskius",
@@ -4370,5 +4406,5 @@
       "clubes": 2
     }
   ],
-  "resultadosAtualizadosEm": "2026-12-19T18:16:13.207Z"
+  "resultadosAtualizadosEm": "2026-12-19T18:25:04.443Z"
 }
