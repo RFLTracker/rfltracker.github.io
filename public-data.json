@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-19T13:08:46.146Z",
-  "atualizadoEm": "2026-12-19T14:55:06.056Z",
+  "atualizadoEm": "2026-12-19T14:55:21.148Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -2083,6 +2083,24 @@
           },
           "historicoTemporadas": [],
           "clube": "Sérvia"
+        },
+        {
+          "robloxId": "4799031637",
+          "username": "EdwardNewgate200303",
+          "displayName": "FarmadordeAuraMPS",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-5CED76C222B88269C2DF9CD7C3A24ECE-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "st",
+          "funcao": "Titular",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "historicoTemporadas": [],
+          "clube": "Sérvia"
         }
       ]
     }
@@ -3905,6 +3923,24 @@
       },
       "historicoTemporadas": [],
       "clube": "Sérvia"
+    },
+    "4799031637": {
+      "robloxId": "4799031637",
+      "username": "EdwardNewgate200303",
+      "displayName": "FarmadordeAuraMPS",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-5CED76C222B88269C2DF9CD7C3A24ECE-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "st",
+      "funcao": "Titular",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "historicoTemporadas": [],
+      "clube": "Sérvia"
     }
   },
   "partidas": [
@@ -4154,5 +4190,5 @@
       "clubes": 2
     }
   ],
-  "resultadosAtualizadosEm": "2026-12-19T14:55:06.334Z"
+  "resultadosAtualizadosEm": "2026-12-19T14:55:21.266Z"
 }
