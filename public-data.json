@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-19T13:08:46.146Z",
-  "atualizadoEm": "2026-12-19T14:39:23.197Z",
+  "atualizadoEm": "2026-12-19T14:41:45.956Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -1347,73 +1347,6 @@
         }
       ]
     },
-    "srvia": {
-      "nome": "Sérvia",
-      "local": "",
-      "estadio": "",
-      "jogos": [],
-      "manager": {
-        "username": "mpzin_tcs777",
-        "displayName": "Flowxx",
-        "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-A087C69AA2D3AB397B505F75BD03E949-Png/150/150/AvatarHeadshot/Png/noFilter"
-      },
-      "jogadores": [
-        {
-          "robloxId": "10642499200",
-          "username": "guiskhsiaa",
-          "displayName": "Guislzxx",
-          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-26E7F63EB6CA4E9CE111F89A2C5CA715-Png/150/150/AvatarHeadshot/Png/noFilter",
-          "posicao": "CB",
-          "funcao": "Reserva",
-          "estatisticas": {
-            "goals": 0,
-            "assists": 0,
-            "cleansheets": 0,
-            "motm": 0,
-            "mentions": 0,
-            "matches": 0
-          },
-          "historicoTemporadas": [],
-          "clube": "Sérvia"
-        },
-        {
-          "robloxId": "12190808823",
-          "username": "Messinhosousxzback",
-          "displayName": "Messinhosousxzback",
-          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-E3FE639767119378680B5CB52BF6D470-Png/150/150/AvatarHeadshot/Png/noFilter",
-          "posicao": "CB",
-          "funcao": "Titular",
-          "estatisticas": {
-            "goals": 0,
-            "assists": 0,
-            "cleansheets": 0,
-            "motm": 0,
-            "mentions": 0,
-            "matches": 0
-          },
-          "historicoTemporadas": [],
-          "clube": "Sérvia"
-        },
-        {
-          "robloxId": "12127292114",
-          "username": "JoaoFaelz",
-          "displayName": "MobileSkiller",
-          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-ACBC3C71024B2B45F70E8462BA26EF23-Png/150/150/AvatarHeadshot/Png/noFilter",
-          "posicao": "GK",
-          "funcao": "Titular",
-          "estatisticas": {
-            "goals": 0,
-            "assists": 0,
-            "cleansheets": 0,
-            "motm": 0,
-            "mentions": 0,
-            "matches": 0
-          },
-          "historicoTemporadas": [],
-          "clube": "Sérvia"
-        }
-      ]
-    },
     "noruega": {
       "nome": "Noruega",
       "local": "",
@@ -2091,6 +2024,24 @@
           "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-FDA5C2645DBD6D6BDA4DA976650B12BD-Png/150/150/AvatarHeadshot/Png/noFilter",
           "posicao": "St",
           "funcao": "Titular",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "historicoTemporadas": [],
+          "clube": "Croácia"
+        },
+        {
+          "robloxId": "8124024661",
+          "username": "bisnaguinhonordeste",
+          "displayName": "Txzkk",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-2B312DAE34610E2F6587C0B98CC7A060-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "B",
+          "funcao": "Reserva",
           "estatisticas": {
             "goals": 0,
             "assists": 0,
@@ -3492,60 +3443,6 @@
       "historicoTemporadas": [],
       "clube": "Espanha"
     },
-    "10642499200": {
-      "robloxId": "10642499200",
-      "username": "guiskhsiaa",
-      "displayName": "Guislzxx",
-      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-26E7F63EB6CA4E9CE111F89A2C5CA715-Png/150/150/AvatarHeadshot/Png/noFilter",
-      "posicao": "CB",
-      "funcao": "Reserva",
-      "estatisticas": {
-        "goals": 0,
-        "assists": 0,
-        "cleansheets": 0,
-        "motm": 0,
-        "mentions": 0,
-        "matches": 0
-      },
-      "historicoTemporadas": [],
-      "clube": "Sérvia"
-    },
-    "12190808823": {
-      "robloxId": "12190808823",
-      "username": "Messinhosousxzback",
-      "displayName": "Messinhosousxzback",
-      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-E3FE639767119378680B5CB52BF6D470-Png/150/150/AvatarHeadshot/Png/noFilter",
-      "posicao": "CB",
-      "funcao": "Titular",
-      "estatisticas": {
-        "goals": 0,
-        "assists": 0,
-        "cleansheets": 0,
-        "motm": 0,
-        "mentions": 0,
-        "matches": 0
-      },
-      "historicoTemporadas": [],
-      "clube": "Sérvia"
-    },
-    "12127292114": {
-      "robloxId": "12127292114",
-      "username": "JoaoFaelz",
-      "displayName": "MobileSkiller",
-      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-ACBC3C71024B2B45F70E8462BA26EF23-Png/150/150/AvatarHeadshot/Png/noFilter",
-      "posicao": "GK",
-      "funcao": "Titular",
-      "estatisticas": {
-        "goals": 0,
-        "assists": 0,
-        "cleansheets": 0,
-        "motm": 0,
-        "mentions": 0,
-        "matches": 0
-      },
-      "historicoTemporadas": [],
-      "clube": "Sérvia"
-    },
     "7711993293": {
       "robloxId": "7711993293",
       "username": "felipasso101",
@@ -3941,6 +3838,24 @@
       },
       "historicoTemporadas": [],
       "clube": "Croácia"
+    },
+    "8124024661": {
+      "robloxId": "8124024661",
+      "username": "bisnaguinhonordeste",
+      "displayName": "Txzkk",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-2B312DAE34610E2F6587C0B98CC7A060-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "B",
+      "funcao": "Reserva",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "historicoTemporadas": [],
+      "clube": "Croácia"
     }
   },
   "partidas": [
@@ -4190,5 +4105,5 @@
       "clubes": 2
     }
   ],
-  "resultadosAtualizadosEm": "2026-12-19T14:39:23.328Z"
+  "resultadosAtualizadosEm": "2026-12-19T14:41:46.090Z"
 }
