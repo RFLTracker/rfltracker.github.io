@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-19T13:08:46.146Z",
-  "atualizadoEm": "2026-12-19T16:15:30.573Z",
+  "atualizadoEm": "2026-12-19T16:18:09.178Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -1985,6 +1985,24 @@
           },
           "historicoTemporadas": [],
           "clube": "Alemanha"
+        },
+        {
+          "robloxId": "2274088498",
+          "username": "JMCB2013",
+          "displayName": "Xenklar11Fischer",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-24A6B38C788F75283B8C528A0F9890E0-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "Ataque",
+          "funcao": "Titular",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "historicoTemporadas": [],
+          "clube": "Alemanha"
         }
       ]
     },
@@ -2501,6 +2519,24 @@
       },
       "historicoTemporadas": [],
       "clube": "Turquia"
+    },
+    "2274088498": {
+      "robloxId": "2274088498",
+      "username": "JMCB2013",
+      "displayName": "Xenklar11Fischer",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-24A6B38C788F75283B8C528A0F9890E0-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "Ataque",
+      "funcao": "Titular",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "historicoTemporadas": [],
+      "clube": "Alemanha"
     },
     "2366678268": {
       "robloxId": "2366678268",
@@ -4262,5 +4298,5 @@
       "clubes": 2
     }
   ],
-  "resultadosAtualizadosEm": "2026-12-19T16:15:30.761Z"
+  "resultadosAtualizadosEm": "2026-12-19T16:18:09.317Z"
 }
