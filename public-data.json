@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-19T13:08:46.146Z",
-  "atualizadoEm": "2026-12-19T18:57:06.330Z",
+  "atualizadoEm": "2026-12-19T19:57:54.050Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -2115,143 +2115,17 @@
       "estadio": "",
       "jogos": [],
       "manager": {
-        "username": "tanjiro12q",
-        "displayName": "blond",
-        "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-E7C5AC0EF5B5EB14A49C30CFC7BF252C-Png/150/150/AvatarHeadshot/Png/noFilter"
+        "username": "ELXNETO",
+        "displayName": "ELXNETO",
+        "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-BB11A4A6EEA0340F87AD633D5C4B4FDB-Png/150/150/AvatarHeadshot/Png/noFilter"
       },
       "jogadores": [
         {
-          "robloxId": "7692688728",
-          "username": "michaeleiskius",
-          "displayName": "michaUwU",
-          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-C1DAAC34178F4BA81F6ED5BDFA443E20-Png/150/150/AvatarHeadshot/Png/noFilter",
-          "posicao": "mc",
-          "funcao": "Titular",
-          "estatisticas": {
-            "goals": 0,
-            "assists": 0,
-            "cleansheets": 0,
-            "motm": 0,
-            "mentions": 0,
-            "matches": 0
-          },
-          "historicoTemporadas": [],
-          "clube": "Sérvia"
-        },
-        {
-          "robloxId": "4799031637",
-          "username": "EdwardNewgate200303",
-          "displayName": "FarmadordeAuraMPS",
-          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-5CED76C222B88269C2DF9CD7C3A24ECE-Png/150/150/AvatarHeadshot/Png/noFilter",
-          "posicao": "st",
-          "funcao": "Titular",
-          "estatisticas": {
-            "goals": 0,
-            "assists": 0,
-            "cleansheets": 0,
-            "motm": 0,
-            "mentions": 0,
-            "matches": 0
-          },
-          "historicoTemporadas": [],
-          "clube": "Sérvia"
-        },
-        {
-          "robloxId": "12156766079",
-          "username": "BrvnofaIcao",
-          "displayName": "Starxzone",
-          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-BEAF38D56B333E020B1ECDB007AB622B-Png/150/150/AvatarHeadshot/Png/noFilter",
-          "posicao": "",
-          "funcao": "",
-          "estatisticas": {
-            "goals": 0,
-            "assists": 0,
-            "cleansheets": 0,
-            "motm": 0,
-            "mentions": 0,
-            "matches": 0
-          },
-          "historicoTemporadas": [],
-          "clube": "Sérvia"
-        },
-        {
-          "robloxId": "1185177924",
-          "username": "beastmpsgui",
-          "displayName": "9mrzxguixz",
-          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-AD1BAE24D6C8B969FEB0AA4C6BE70BBD-Png/150/150/AvatarHeadshot/Png/noFilter",
-          "posicao": "mc",
-          "funcao": "Titular",
-          "estatisticas": {
-            "goals": 0,
-            "assists": 0,
-            "cleansheets": 0,
-            "motm": 0,
-            "mentions": 0,
-            "matches": 0
-          },
-          "historicoTemporadas": [],
-          "clube": "Sérvia"
-        },
-        {
-          "robloxId": "12088543596",
-          "username": "solde676767",
-          "displayName": "cds",
-          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-AA35A58071A7EFE3104E5479AFF1CEA2-Png/150/150/AvatarHeadshot/Png/noFilter",
-          "posicao": "cb",
-          "funcao": "Titular",
-          "estatisticas": {
-            "goals": 0,
-            "assists": 0,
-            "cleansheets": 0,
-            "motm": 0,
-            "mentions": 0,
-            "matches": 0
-          },
-          "historicoTemporadas": [],
-          "clube": "Sérvia"
-        },
-        {
-          "robloxId": "5523896544",
-          "username": "Henrique11951",
-          "displayName": "zylloe",
-          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-DB8AD15243F221C05830732B2D5C3EEF-Png/150/150/AvatarHeadshot/Png/noFilter",
-          "posicao": "cb",
-          "funcao": "Titular",
-          "estatisticas": {
-            "goals": 0,
-            "assists": 0,
-            "cleansheets": 0,
-            "motm": 0,
-            "mentions": 0,
-            "matches": 0
-          },
-          "historicoTemporadas": [],
-          "clube": "Sérvia"
-        },
-        {
-          "robloxId": "12217259385",
-          "username": "santospcs",
-          "displayName": "santospcs",
-          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-5EFAD832EA05668956A36DE458D4F282-Png/150/150/AvatarHeadshot/Png/noFilter",
-          "posicao": "st",
-          "funcao": "Titular",
-          "estatisticas": {
-            "goals": 0,
-            "assists": 0,
-            "cleansheets": 0,
-            "motm": 0,
-            "mentions": 0,
-            "matches": 0
-          },
-          "historicoTemporadas": [],
-          "clube": "Sérvia"
-        },
-        {
-          "robloxId": "1785322713",
-          "username": "ddtico",
-          "displayName": "Sun",
-          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-B068AF175AE9ACCB07F59C2B549AEEE0-Png/150/150/AvatarHeadshot/Png/noFilter",
-          "posicao": "st",
+          "robloxId": "11487935948",
+          "username": "bobadiIIa",
+          "displayName": "bobadilla",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-C36F354B57986EC61D04E5FFB39C775E-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "atk",
           "funcao": "Titular",
           "estatisticas": {
             "goals": 0,
@@ -2393,24 +2267,6 @@
       },
       "historicoTemporadas": [],
       "clube": "Suiça"
-    },
-    "1185177924": {
-      "robloxId": "1185177924",
-      "username": "beastmpsgui",
-      "displayName": "9mrzxguixz",
-      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-AD1BAE24D6C8B969FEB0AA4C6BE70BBD-Png/150/150/AvatarHeadshot/Png/noFilter",
-      "posicao": "mc",
-      "funcao": "Titular",
-      "estatisticas": {
-        "goals": 0,
-        "assists": 0,
-        "cleansheets": 0,
-        "motm": 0,
-        "mentions": 0,
-        "matches": 0
-      },
-      "historicoTemporadas": [],
-      "clube": "Sérvia"
     },
     "1198290463": {
       "robloxId": "1198290463",
@@ -2591,24 +2447,6 @@
       },
       "historicoTemporadas": [],
       "clube": "Portugal"
-    },
-    "1785322713": {
-      "robloxId": "1785322713",
-      "username": "ddtico",
-      "displayName": "Sun",
-      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-B068AF175AE9ACCB07F59C2B549AEEE0-Png/150/150/AvatarHeadshot/Png/noFilter",
-      "posicao": "st",
-      "funcao": "Titular",
-      "estatisticas": {
-        "goals": 0,
-        "assists": 0,
-        "cleansheets": 0,
-        "motm": 0,
-        "mentions": 0,
-        "matches": 0
-      },
-      "historicoTemporadas": [],
-      "clube": "Sérvia"
     },
     "1820137688": {
       "robloxId": "1820137688",
@@ -4158,102 +3996,12 @@
       "historicoTemporadas": [],
       "clube": "Croácia"
     },
-    "7692688728": {
-      "robloxId": "7692688728",
-      "username": "michaeleiskius",
-      "displayName": "michaUwU",
-      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-C1DAAC34178F4BA81F6ED5BDFA443E20-Png/150/150/AvatarHeadshot/Png/noFilter",
-      "posicao": "mc",
-      "funcao": "Titular",
-      "estatisticas": {
-        "goals": 0,
-        "assists": 0,
-        "cleansheets": 0,
-        "motm": 0,
-        "mentions": 0,
-        "matches": 0
-      },
-      "historicoTemporadas": [],
-      "clube": "Sérvia"
-    },
-    "4799031637": {
-      "robloxId": "4799031637",
-      "username": "EdwardNewgate200303",
-      "displayName": "FarmadordeAuraMPS",
-      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-5CED76C222B88269C2DF9CD7C3A24ECE-Png/150/150/AvatarHeadshot/Png/noFilter",
-      "posicao": "st",
-      "funcao": "Titular",
-      "estatisticas": {
-        "goals": 0,
-        "assists": 0,
-        "cleansheets": 0,
-        "motm": 0,
-        "mentions": 0,
-        "matches": 0
-      },
-      "historicoTemporadas": [],
-      "clube": "Sérvia"
-    },
-    "12156766079": {
-      "robloxId": "12156766079",
-      "username": "BrvnofaIcao",
-      "displayName": "Starxzone",
-      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-BEAF38D56B333E020B1ECDB007AB622B-Png/150/150/AvatarHeadshot/Png/noFilter",
-      "posicao": "",
-      "funcao": "",
-      "estatisticas": {
-        "goals": 0,
-        "assists": 0,
-        "cleansheets": 0,
-        "motm": 0,
-        "mentions": 0,
-        "matches": 0
-      },
-      "historicoTemporadas": [],
-      "clube": "Sérvia"
-    },
-    "12088543596": {
-      "robloxId": "12088543596",
-      "username": "solde676767",
-      "displayName": "cds",
-      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-AA35A58071A7EFE3104E5479AFF1CEA2-Png/150/150/AvatarHeadshot/Png/noFilter",
-      "posicao": "cb",
-      "funcao": "Titular",
-      "estatisticas": {
-        "goals": 0,
-        "assists": 0,
-        "cleansheets": 0,
-        "motm": 0,
-        "mentions": 0,
-        "matches": 0
-      },
-      "historicoTemporadas": [],
-      "clube": "Sérvia"
-    },
-    "5523896544": {
-      "robloxId": "5523896544",
-      "username": "Henrique11951",
-      "displayName": "zylloe",
-      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-DB8AD15243F221C05830732B2D5C3EEF-Png/150/150/AvatarHeadshot/Png/noFilter",
-      "posicao": "cb",
-      "funcao": "Titular",
-      "estatisticas": {
-        "goals": 0,
-        "assists": 0,
-        "cleansheets": 0,
-        "motm": 0,
-        "mentions": 0,
-        "matches": 0
-      },
-      "historicoTemporadas": [],
-      "clube": "Sérvia"
-    },
-    "12217259385": {
-      "robloxId": "12217259385",
-      "username": "santospcs",
-      "displayName": "santospcs",
-      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-5EFAD832EA05668956A36DE458D4F282-Png/150/150/AvatarHeadshot/Png/noFilter",
-      "posicao": "st",
+    "11487935948": {
+      "robloxId": "11487935948",
+      "username": "bobadiIIa",
+      "displayName": "bobadilla",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-C36F354B57986EC61D04E5FFB39C775E-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "atk",
       "funcao": "Titular",
       "estatisticas": {
         "goals": 0,
@@ -4514,5 +4262,5 @@
       "clubes": 2
     }
   ],
-  "resultadosAtualizadosEm": "2026-12-19T18:57:06.514Z"
+  "resultadosAtualizadosEm": "2026-12-19T19:57:54.176Z"
 }
