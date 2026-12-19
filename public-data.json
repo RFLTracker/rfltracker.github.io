@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-19T22:12:17.202Z",
-  "atualizadoEm": "2026-12-19T22:49:29.918Z",
+  "atualizadoEm": "2026-12-19T23:13:44.246Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -2160,6 +2160,24 @@
           },
           "historicoTemporadas": [],
           "clube": "Sérvia"
+        },
+        {
+          "robloxId": "11633269768",
+          "username": "Rnyzin9",
+          "displayName": "Rnyzin9",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-49829977FBF99282362583D9F3C270F7-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "atk",
+          "funcao": "Titular",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "historicoTemporadas": [],
+          "clube": "Sérvia"
         }
       ]
     }
@@ -4072,6 +4090,24 @@
       },
       "historicoTemporadas": [],
       "clube": "Sérvia"
+    },
+    "11633269768": {
+      "robloxId": "11633269768",
+      "username": "Rnyzin9",
+      "displayName": "Rnyzin9",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-49829977FBF99282362583D9F3C270F7-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "atk",
+      "funcao": "Titular",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "historicoTemporadas": [],
+      "clube": "Sérvia"
     }
   },
   "partidas": [
@@ -4507,5 +4543,5 @@
       "clubes": 4
     }
   ],
-  "resultadosAtualizadosEm": "2026-12-19T22:49:30.125Z"
+  "resultadosAtualizadosEm": "2026-12-19T23:13:44.441Z"
 }
