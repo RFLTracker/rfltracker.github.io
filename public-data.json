@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-19T13:08:46.146Z",
-  "atualizadoEm": "2026-12-19T15:09:45.124Z",
+  "atualizadoEm": "2026-12-19T15:10:54.811Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -2101,6 +2101,24 @@
           },
           "historicoTemporadas": [],
           "clube": "Sérvia"
+        },
+        {
+          "robloxId": "1185177924",
+          "username": "beastmpsgui",
+          "displayName": "9mrzxguixz",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-AD1BAE24D6C8B969FEB0AA4C6BE70BBD-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "mc",
+          "funcao": "Titular",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "historicoTemporadas": [],
+          "clube": "Sérvia"
         }
       ]
     }
@@ -2213,6 +2231,24 @@
       },
       "historicoTemporadas": [],
       "clube": "Alemanha"
+    },
+    "1185177924": {
+      "robloxId": "1185177924",
+      "username": "beastmpsgui",
+      "displayName": "9mrzxguixz",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-AD1BAE24D6C8B969FEB0AA4C6BE70BBD-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "mc",
+      "funcao": "Titular",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "historicoTemporadas": [],
+      "clube": "Sérvia"
     },
     "1198290463": {
       "robloxId": "1198290463",
@@ -4190,5 +4226,5 @@
       "clubes": 2
     }
   ],
-  "resultadosAtualizadosEm": "2026-12-19T15:09:45.263Z"
+  "resultadosAtualizadosEm": "2026-12-19T15:10:54.954Z"
 }
