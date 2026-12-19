@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-19T13:08:46.146Z",
-  "atualizadoEm": "2026-12-19T18:25:04.305Z",
+  "atualizadoEm": "2026-12-19T18:44:39.529Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -2088,6 +2088,24 @@
           },
           "historicoTemporadas": [],
           "clube": "Croácia"
+        },
+        {
+          "robloxId": "4653083094",
+          "username": "finosenores1033",
+          "displayName": "H_maldad",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-5F1A9F61537EB070C9FED2CCF42CB754-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "CB",
+          "funcao": "Titular",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "historicoTemporadas": [],
+          "clube": "Croácia"
         }
       ]
     },
@@ -4068,6 +4086,24 @@
       "historicoTemporadas": [],
       "clube": "Croácia"
     },
+    "4653083094": {
+      "robloxId": "4653083094",
+      "username": "finosenores1033",
+      "displayName": "H_maldad",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-5F1A9F61537EB070C9FED2CCF42CB754-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "CB",
+      "funcao": "Titular",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "historicoTemporadas": [],
+      "clube": "Croácia"
+    },
     "7692688728": {
       "robloxId": "7692688728",
       "username": "michaeleiskius",
@@ -4406,5 +4442,5 @@
       "clubes": 2
     }
   ],
-  "resultadosAtualizadosEm": "2026-12-19T18:25:04.443Z"
+  "resultadosAtualizadosEm": "2026-12-19T18:44:39.672Z"
 }
