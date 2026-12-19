@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-19T13:08:46.146Z",
-  "atualizadoEm": "2026-12-19T14:18:08.510Z",
+  "atualizadoEm": "2026-12-19T14:39:23.197Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -1347,55 +1347,6 @@
         }
       ]
     },
-    "crocia": {
-      "nome": "Croácia",
-      "local": "",
-      "estadio": "Stadion Maksimir",
-      "jogos": [],
-      "manager": {
-        "username": "Gab26rielAlves",
-        "displayName": "Duck",
-        "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-007C033CAD7B2BA5A12D11BC15647ADD-Png/150/150/AvatarHeadshot/Png/noFilter"
-      },
-      "jogadores": [
-        {
-          "robloxId": "212265504",
-          "username": "SuperGabrielPvp",
-          "displayName": "Blade",
-          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-A6963B8D8A76B9059DD0D3F1047A1C29-Png/150/150/AvatarHeadshot/Png/noFilter",
-          "posicao": "st",
-          "funcao": "Titular",
-          "estatisticas": {
-            "goals": 0,
-            "assists": 0,
-            "cleansheets": 0,
-            "motm": 0,
-            "mentions": 0,
-            "matches": 0
-          },
-          "historicoTemporadas": [],
-          "clube": "Croácia"
-        },
-        {
-          "robloxId": "4773978669",
-          "username": "TPS_AX0",
-          "displayName": "ARKTPSEZ",
-          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-2054AFD6B181042B584B116556E71222-Png/150/150/AvatarHeadshot/Png/noFilter",
-          "posicao": "m",
-          "funcao": "Titular",
-          "estatisticas": {
-            "goals": 0,
-            "assists": 0,
-            "cleansheets": 0,
-            "motm": 0,
-            "mentions": 0,
-            "matches": 0
-          },
-          "historicoTemporadas": [],
-          "clube": "Croácia"
-        }
-      ]
-    },
     "srvia": {
       "nome": "Sérvia",
       "local": "",
@@ -2121,6 +2072,37 @@
           "clube": "Alemanha"
         }
       ]
+    },
+    "crocia": {
+      "nome": "Croácia",
+      "local": "",
+      "estadio": "Stadion Maksimir",
+      "jogos": [],
+      "manager": {
+        "username": "iKaunnix",
+        "displayName": "iKaunnix",
+        "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-7CF32FCC4A5F8E6F2FEA31EF7587AF99-Png/150/150/AvatarHeadshot/Png/noFilter"
+      },
+      "jogadores": [
+        {
+          "robloxId": "12156766079",
+          "username": "BrvnofaIcao",
+          "displayName": "Starxzone",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-FDA5C2645DBD6D6BDA4DA976650B12BD-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "St",
+          "funcao": "Titular",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "historicoTemporadas": [],
+          "clube": "Croácia"
+        }
+      ]
     }
   },
   "jogadores": {
@@ -2141,24 +2123,6 @@
       },
       "historicoTemporadas": [],
       "clube": "França"
-    },
-    "212265504": {
-      "robloxId": "212265504",
-      "username": "SuperGabrielPvp",
-      "displayName": "Blade",
-      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-A6963B8D8A76B9059DD0D3F1047A1C29-Png/150/150/AvatarHeadshot/Png/noFilter",
-      "posicao": "st",
-      "funcao": "Titular",
-      "estatisticas": {
-        "goals": 0,
-        "assists": 0,
-        "cleansheets": 0,
-        "motm": 0,
-        "mentions": 0,
-        "matches": 0
-      },
-      "historicoTemporadas": [],
-      "clube": "Croácia"
     },
     "244879256": {
       "robloxId": "244879256",
@@ -3528,24 +3492,6 @@
       "historicoTemporadas": [],
       "clube": "Espanha"
     },
-    "4773978669": {
-      "robloxId": "4773978669",
-      "username": "TPS_AX0",
-      "displayName": "ARKTPSEZ",
-      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-2054AFD6B181042B584B116556E71222-Png/150/150/AvatarHeadshot/Png/noFilter",
-      "posicao": "m",
-      "funcao": "Titular",
-      "estatisticas": {
-        "goals": 0,
-        "assists": 0,
-        "cleansheets": 0,
-        "motm": 0,
-        "mentions": 0,
-        "matches": 0
-      },
-      "historicoTemporadas": [],
-      "clube": "Croácia"
-    },
     "10642499200": {
       "robloxId": "10642499200",
       "username": "guiskhsiaa",
@@ -3977,6 +3923,24 @@
       },
       "historicoTemporadas": [],
       "clube": "Alemanha"
+    },
+    "12156766079": {
+      "robloxId": "12156766079",
+      "username": "BrvnofaIcao",
+      "displayName": "Starxzone",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-FDA5C2645DBD6D6BDA4DA976650B12BD-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "St",
+      "funcao": "Titular",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "historicoTemporadas": [],
+      "clube": "Croácia"
     }
   },
   "partidas": [
@@ -4226,5 +4190,5 @@
       "clubes": 2
     }
   ],
-  "resultadosAtualizadosEm": "2026-12-19T14:18:08.640Z"
+  "resultadosAtualizadosEm": "2026-12-19T14:39:23.328Z"
 }
