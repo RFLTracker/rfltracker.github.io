@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-19T10:57:56.868Z",
-  "atualizadoEm": "2026-12-19T12:04:41.561Z",
+  "atualizadoEm": "2026-12-19T12:04:59.318Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -1783,7 +1783,7 @@
             "cleansheets": 0,
             "motm": 0,
             "mentions": 0,
-            "matches": 0
+            "matches": 1
           },
           "historicoTemporadas": [],
           "clube": "França"
@@ -2659,7 +2659,7 @@
         "cleansheets": 0,
         "motm": 0,
         "mentions": 0,
-        "matches": 0
+        "matches": 1
       },
       "historicoTemporadas": [],
       "clube": "França"
@@ -4190,5 +4190,5 @@
       "clubes": 2
     }
   ],
-  "resultadosAtualizadosEm": "2026-12-19T12:04:41.664Z"
+  "resultadosAtualizadosEm": "2026-12-19T12:04:59.434Z"
 }
