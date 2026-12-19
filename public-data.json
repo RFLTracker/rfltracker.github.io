@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-18T21:41:44.211Z",
-  "atualizadoEm": "2026-12-19T00:45:35.715Z",
+  "atualizadoEm": "2026-12-19T03:04:07.475Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -3909,6 +3909,41 @@
   },
   "partidas": [
     {
+      "event_id": "discord-1583681277431644301",
+      "match_id": "1583681277431644301",
+      "date": "2026-12-19T03:04:03.356Z",
+      "home_team": "França",
+      "away_team": "Suécia",
+      "home_score": 1,
+      "away_score": 4,
+      "competition": "Eurocopa",
+      "phase": "Fase de grupos",
+      "stadium": "Signa iduna park",
+      "officials": "<@1583462679404744805> <@1582167678632726529>",
+      "leg": "",
+      "scoreboard_id": "1-4",
+      "events": [
+        {
+          "player": "a9_0b",
+          "club": "França",
+          "event_type": "goal",
+          "value": 1
+        },
+        {
+          "player": "midmagiiic jazordss jpxcs65",
+          "club": "Suécia",
+          "event_type": "goal",
+          "value": 1
+        },
+        {
+          "player": "Daviflyer jpsxcs65 jazordss midmagiiic",
+          "club": "Suécia",
+          "event_type": "assist",
+          "value": 1
+        }
+      ]
+    },
+    {
       "event_id": "discord-1583617779041304698",
       "match_id": "1583617779041304698",
       "date": "2026-12-18T22:51:47.707Z",
@@ -3976,15 +4011,148 @@
           ]
         }
       ]
+    },
+    "eurocopa": {
+      "name": "Eurocopa",
+      "matches": [
+        {
+          "event_id": "discord-1583681277431644301",
+          "match_id": "1583681277431644301",
+          "date": "2026-12-19T03:04:03.356Z",
+          "home_team": "França",
+          "away_team": "Suécia",
+          "home_score": 1,
+          "away_score": 4,
+          "competition": "Eurocopa",
+          "phase": "Fase de grupos",
+          "stadium": "Signa iduna park",
+          "officials": "<@1583462679404744805> <@1582167678632726529>",
+          "leg": "",
+          "scoreboard_id": "1-4",
+          "events": [
+            {
+              "player": "a9_0b",
+              "club": "França",
+              "event_type": "goal",
+              "value": 1
+            },
+            {
+              "player": "midmagiiic jazordss jpxcs65",
+              "club": "Suécia",
+              "event_type": "goal",
+              "value": 1
+            },
+            {
+              "player": "Daviflyer jpsxcs65 jazordss midmagiiic",
+              "club": "Suécia",
+              "event_type": "assist",
+              "value": 1
+            }
+          ]
+        }
+      ],
+      "table": [
+        {
+          "team": "Suécia",
+          "played": 1,
+          "wins": 1,
+          "draws": 0,
+          "losses": 0,
+          "goalsFor": 4,
+          "goalsAgainst": 1,
+          "goalDifference": 3,
+          "points": 3,
+          "last5": [
+            "W"
+          ]
+        },
+        {
+          "team": "França",
+          "played": 1,
+          "wins": 0,
+          "draws": 0,
+          "losses": 1,
+          "goalsFor": 1,
+          "goalsAgainst": 4,
+          "goalDifference": -3,
+          "points": 0,
+          "last5": [
+            "L"
+          ]
+        }
+      ]
     }
   },
-  "rankingResultados": [],
+  "rankingResultados": [
+    {
+      "player": "a9_0b",
+      "goals": 1,
+      "assists": 0,
+      "events": [
+        {
+          "competition": "Eurocopa",
+          "match_id": "1583681277431644301",
+          "date": "2026-12-19T03:04:03.356Z",
+          "club": "França",
+          "type": "goal"
+        }
+      ],
+      "robloxId": null,
+      "username": "a9_0b",
+      "displayName": "a9_0b",
+      "foto": null,
+      "clube": null
+    },
+    {
+      "player": "midmagiiic jazordss jpxcs65",
+      "goals": 1,
+      "assists": 0,
+      "events": [
+        {
+          "competition": "Eurocopa",
+          "match_id": "1583681277431644301",
+          "date": "2026-12-19T03:04:03.356Z",
+          "club": "Suécia",
+          "type": "goal"
+        }
+      ],
+      "robloxId": null,
+      "username": "midmagiiic jazordss jpxcs65",
+      "displayName": "midmagiiic jazordss jpxcs65",
+      "foto": null,
+      "clube": null
+    },
+    {
+      "player": "Daviflyer jpsxcs65 jazordss midmagiiic",
+      "goals": 0,
+      "assists": 1,
+      "events": [
+        {
+          "competition": "Eurocopa",
+          "match_id": "1583681277431644301",
+          "date": "2026-12-19T03:04:03.356Z",
+          "club": "Suécia",
+          "type": "assist"
+        }
+      ],
+      "robloxId": null,
+      "username": "Daviflyer jpsxcs65 jazordss midmagiiic",
+      "displayName": "Daviflyer jpsxcs65 jazordss midmagiiic",
+      "foto": null,
+      "clube": null
+    }
+  ],
   "competicoes": [
     {
       "nome": "Fase de grupos",
       "partidas": 1,
       "clubes": 2
+    },
+    {
+      "nome": "Eurocopa",
+      "partidas": 1,
+      "clubes": 2
     }
   ],
-  "resultadosAtualizadosEm": "2026-12-19T00:45:35.878Z"
+  "resultadosAtualizadosEm": "2026-12-19T03:04:07.639Z"
 }
