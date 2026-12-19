@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-19T13:08:46.146Z",
-  "atualizadoEm": "2026-12-19T17:27:44.110Z",
+  "atualizadoEm": "2026-12-19T18:16:13.069Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -1038,6 +1038,24 @@
           "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-DB1DA2009DD13B9743E0D81613B2E4DA-Png/150/150/AvatarHeadshot/Png/noFilter",
           "posicao": "",
           "funcao": "",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "historicoTemporadas": [],
+          "clube": "Suiça"
+        },
+        {
+          "robloxId": "1165466307",
+          "username": "gustavoferrar1",
+          "displayName": "Lastbytav",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-39DB08D91DD2A49557ABA6CD2C6C2895-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "gk",
+          "funcao": "Titular",
           "estatisticas": {
             "goals": 0,
             "assists": 0,
@@ -2285,6 +2303,24 @@
       },
       "historicoTemporadas": [],
       "clube": "Alemanha"
+    },
+    "1165466307": {
+      "robloxId": "1165466307",
+      "username": "gustavoferrar1",
+      "displayName": "Lastbytav",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-39DB08D91DD2A49557ABA6CD2C6C2895-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "gk",
+      "funcao": "Titular",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "historicoTemporadas": [],
+      "clube": "Suiça"
     },
     "1185177924": {
       "robloxId": "1185177924",
@@ -4334,5 +4370,5 @@
       "clubes": 2
     }
   ],
-  "resultadosAtualizadosEm": "2026-12-19T17:27:44.401Z"
+  "resultadosAtualizadosEm": "2026-12-19T18:16:13.207Z"
 }
