@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-19T03:10:11.375Z",
-  "atualizadoEm": "2026-12-19T03:12:48.783Z",
+  "atualizadoEm": "2026-12-19T03:24:47.090Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -2083,6 +2083,24 @@
           },
           "historicoTemporadas": [],
           "clube": "Alemanha"
+        },
+        {
+          "robloxId": "9906710833",
+          "username": "contanormal155",
+          "displayName": "pecinhahahaha",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-20B0C29CD5ED1BF9CF37F3A5B20AFD10-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "CDM",
+          "funcao": "Titular",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "historicoTemporadas": [],
+          "clube": "Alemanha"
         }
       ]
     }
@@ -3905,6 +3923,24 @@
       },
       "historicoTemporadas": [],
       "clube": "Alemanha"
+    },
+    "9906710833": {
+      "robloxId": "9906710833",
+      "username": "contanormal155",
+      "displayName": "pecinhahahaha",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-20B0C29CD5ED1BF9CF37F3A5B20AFD10-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "CDM",
+      "funcao": "Titular",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "historicoTemporadas": [],
+      "clube": "Alemanha"
     }
   },
   "partidas": [
@@ -4154,5 +4190,5 @@
       "clubes": 2
     }
   ],
-  "resultadosAtualizadosEm": "2026-12-19T03:12:48.894Z"
+  "resultadosAtualizadosEm": "2026-12-19T03:24:47.235Z"
 }
