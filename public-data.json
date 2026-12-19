@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-19T22:12:17.202Z",
-  "atualizadoEm": "2026-12-19T22:17:50.746Z",
+  "atualizadoEm": "2026-12-19T22:22:43.724Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -1383,37 +1383,6 @@
         }
       ]
     },
-    "noruega": {
-      "nome": "Noruega",
-      "local": "",
-      "estadio": "Ullevaal Stadion",
-      "jogos": [],
-      "manager": {
-        "username": "mzfee_07",
-        "displayName": "mzfe",
-        "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-1DCF16273094983D2F9346E6809B462A-Png/150/150/AvatarHeadshot/Png/noFilter"
-      },
-      "jogadores": [
-        {
-          "robloxId": "7711993293",
-          "username": "felipasso101",
-          "displayName": "onzalt",
-          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-14D4D1BAA65D9EE635D6FEF74219C548-Png/150/150/AvatarHeadshot/Png/noFilter",
-          "posicao": "cb",
-          "funcao": "Titular",
-          "estatisticas": {
-            "goals": 0,
-            "assists": 0,
-            "cleansheets": 0,
-            "motm": 0,
-            "mentions": 0,
-            "matches": 0
-          },
-          "historicoTemporadas": [],
-          "clube": "Noruega"
-        }
-      ]
-    },
     "romnia": {
       "nome": "Romênia",
       "local": "",
@@ -2045,7 +2014,7 @@
           "username": "beastmpsgui",
           "displayName": "9mrzxguixz",
           "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-BDDD02A34A0C3299F4CC39FAD0902F17-Png/150/150/AvatarHeadshot/Png/noFilter",
-          "posicao": "Mc",
+          "posicao": "MC",
           "funcao": "Titular",
           "estatisticas": {
             "goals": 0,
@@ -2309,7 +2278,7 @@
       "username": "beastmpsgui",
       "displayName": "9mrzxguixz",
       "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-BDDD02A34A0C3299F4CC39FAD0902F17-Png/150/150/AvatarHeadshot/Png/noFilter",
-      "posicao": "Mc",
+      "posicao": "MC",
       "funcao": "Titular",
       "estatisticas": {
         "goals": 0,
@@ -3618,24 +3587,6 @@
       "historicoTemporadas": [],
       "clube": "Espanha"
     },
-    "7711993293": {
-      "robloxId": "7711993293",
-      "username": "felipasso101",
-      "displayName": "onzalt",
-      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-14D4D1BAA65D9EE635D6FEF74219C548-Png/150/150/AvatarHeadshot/Png/noFilter",
-      "posicao": "cb",
-      "funcao": "Titular",
-      "estatisticas": {
-        "goals": 0,
-        "assists": 0,
-        "cleansheets": 0,
-        "motm": 0,
-        "mentions": 0,
-        "matches": 0
-      },
-      "historicoTemporadas": [],
-      "clube": "Noruega"
-    },
     "5013928326": {
       "robloxId": "5013928326",
       "username": "shandog774",
@@ -4520,5 +4471,5 @@
       "clubes": 4
     }
   ],
-  "resultadosAtualizadosEm": "2026-12-19T22:17:51.049Z"
+  "resultadosAtualizadosEm": "2026-12-19T22:22:44.212Z"
 }
