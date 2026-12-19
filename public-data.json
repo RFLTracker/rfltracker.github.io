@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-19T03:10:11.375Z",
-  "atualizadoEm": "2026-12-19T03:10:15.056Z",
+  "atualizadoEm": "2026-12-19T03:10:31.183Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -295,7 +295,7 @@
             "cleansheets": 0,
             "motm": 0,
             "mentions": 0,
-            "matches": 0
+            "matches": 1
           },
           "historicoTemporadas": [],
           "clube": "Suécia"
@@ -313,7 +313,7 @@
             "cleansheets": 0,
             "motm": 0,
             "mentions": 0,
-            "matches": 0
+            "matches": 1
           },
           "historicoTemporadas": [],
           "clube": "Suécia"
@@ -331,7 +331,7 @@
             "cleansheets": 0,
             "motm": 0,
             "mentions": 0,
-            "matches": 1
+            "matches": 2
           },
           "historicoTemporadas": [],
           "clube": "Suécia"
@@ -349,7 +349,7 @@
             "cleansheets": 0,
             "motm": 0,
             "mentions": 0,
-            "matches": 0
+            "matches": 1
           },
           "historicoTemporadas": [],
           "clube": "Suécia"
@@ -367,7 +367,7 @@
             "cleansheets": 0,
             "motm": 0,
             "mentions": 0,
-            "matches": 0
+            "matches": 1
           },
           "historicoTemporadas": [],
           "clube": "Suécia"
@@ -385,7 +385,7 @@
             "cleansheets": 0,
             "motm": 0,
             "mentions": 0,
-            "matches": 0
+            "matches": 1
           },
           "historicoTemporadas": [],
           "clube": "Suécia"
@@ -403,7 +403,7 @@
             "cleansheets": 0,
             "motm": 0,
             "mentions": 0,
-            "matches": 0
+            "matches": 1
           },
           "historicoTemporadas": [],
           "clube": "Suécia"
@@ -2299,7 +2299,7 @@
         "cleansheets": 0,
         "motm": 0,
         "mentions": 0,
-        "matches": 0
+        "matches": 1
       },
       "historicoTemporadas": [],
       "clube": "Suécia"
@@ -2317,7 +2317,7 @@
         "cleansheets": 0,
         "motm": 0,
         "mentions": 0,
-        "matches": 0
+        "matches": 1
       },
       "historicoTemporadas": [],
       "clube": "Suécia"
@@ -2389,7 +2389,7 @@
         "cleansheets": 0,
         "motm": 0,
         "mentions": 0,
-        "matches": 0
+        "matches": 1
       },
       "historicoTemporadas": [],
       "clube": "Suécia"
@@ -2605,7 +2605,7 @@
         "cleansheets": 0,
         "motm": 0,
         "mentions": 0,
-        "matches": 0
+        "matches": 1
       },
       "historicoTemporadas": [],
       "clube": "Suécia"
@@ -2875,7 +2875,7 @@
         "cleansheets": 0,
         "motm": 0,
         "mentions": 0,
-        "matches": 1
+        "matches": 2
       },
       "historicoTemporadas": [],
       "clube": "Suécia"
@@ -2893,7 +2893,7 @@
         "cleansheets": 0,
         "motm": 0,
         "mentions": 0,
-        "matches": 0
+        "matches": 1
       },
       "historicoTemporadas": [],
       "clube": "Suécia"
@@ -2911,7 +2911,7 @@
         "cleansheets": 0,
         "motm": 0,
         "mentions": 0,
-        "matches": 0
+        "matches": 1
       },
       "historicoTemporadas": [],
       "clube": "Suécia"
@@ -4154,5 +4154,5 @@
       "clubes": 2
     }
   ],
-  "resultadosAtualizadosEm": "2026-12-19T03:10:15.184Z"
+  "resultadosAtualizadosEm": "2026-12-19T03:10:31.282Z"
 }
