@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-19T13:08:46.146Z",
-  "atualizadoEm": "2026-12-19T16:18:09.178Z",
+  "atualizadoEm": "2026-12-19T17:27:44.110Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -2155,6 +2155,24 @@
           },
           "historicoTemporadas": [],
           "clube": "Sérvia"
+        },
+        {
+          "robloxId": "5523896544",
+          "username": "Henrique11951",
+          "displayName": "zylloe",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-DB8AD15243F221C05830732B2D5C3EEF-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "cb",
+          "funcao": "Titular",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "historicoTemporadas": [],
+          "clube": "Sérvia"
         }
       ]
     }
@@ -4049,6 +4067,24 @@
       },
       "historicoTemporadas": [],
       "clube": "Sérvia"
+    },
+    "5523896544": {
+      "robloxId": "5523896544",
+      "username": "Henrique11951",
+      "displayName": "zylloe",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-DB8AD15243F221C05830732B2D5C3EEF-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "cb",
+      "funcao": "Titular",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "historicoTemporadas": [],
+      "clube": "Sérvia"
     }
   },
   "partidas": [
@@ -4298,5 +4334,5 @@
       "clubes": 2
     }
   ],
-  "resultadosAtualizadosEm": "2026-12-19T16:18:09.317Z"
+  "resultadosAtualizadosEm": "2026-12-19T17:27:44.401Z"
 }
