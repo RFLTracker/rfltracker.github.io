@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-19T13:08:46.146Z",
-  "atualizadoEm": "2026-12-19T14:50:19.728Z",
+  "atualizadoEm": "2026-12-19T14:55:06.056Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -2065,7 +2065,26 @@
         "displayName": "blond",
         "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-E7C5AC0EF5B5EB14A49C30CFC7BF252C-Png/150/150/AvatarHeadshot/Png/noFilter"
       },
-      "jogadores": []
+      "jogadores": [
+        {
+          "robloxId": "7692688728",
+          "username": "michaeleiskius",
+          "displayName": "michaUwU",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-C1DAAC34178F4BA81F6ED5BDFA443E20-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "mc",
+          "funcao": "Titular",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "historicoTemporadas": [],
+          "clube": "Sérvia"
+        }
+      ]
     }
   },
   "jogadores": {
@@ -3868,6 +3887,24 @@
       },
       "historicoTemporadas": [],
       "clube": "Croácia"
+    },
+    "7692688728": {
+      "robloxId": "7692688728",
+      "username": "michaeleiskius",
+      "displayName": "michaUwU",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-C1DAAC34178F4BA81F6ED5BDFA443E20-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "mc",
+      "funcao": "Titular",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "historicoTemporadas": [],
+      "clube": "Sérvia"
     }
   },
   "partidas": [
@@ -4117,5 +4154,5 @@
       "clubes": 2
     }
   ],
-  "resultadosAtualizadosEm": "2026-12-19T14:50:19.864Z"
+  "resultadosAtualizadosEm": "2026-12-19T14:55:06.334Z"
 }
