@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-19T03:10:11.375Z",
-  "atualizadoEm": "2026-12-19T03:11:53.658Z",
+  "atualizadoEm": "2026-12-19T03:12:08.406Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -363,7 +363,7 @@
           "funcao": "",
           "estatisticas": {
             "goals": 2,
-            "assists": 0,
+            "assists": 1,
             "cleansheets": 0,
             "motm": 0,
             "mentions": 0,
@@ -2907,7 +2907,7 @@
       "funcao": "",
       "estatisticas": {
         "goals": 2,
-        "assists": 0,
+        "assists": 1,
         "cleansheets": 0,
         "motm": 0,
         "mentions": 0,
@@ -4154,5 +4154,5 @@
       "clubes": 2
     }
   ],
-  "resultadosAtualizadosEm": "2026-12-19T03:11:53.770Z"
+  "resultadosAtualizadosEm": "2026-12-19T03:12:08.531Z"
 }
