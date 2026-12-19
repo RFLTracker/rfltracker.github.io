@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-19T13:08:46.146Z",
-  "atualizadoEm": "2026-12-19T13:08:49.705Z",
+  "atualizadoEm": "2026-12-19T14:18:08.510Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -2101,6 +2101,24 @@
           },
           "historicoTemporadas": [],
           "clube": "Alemanha"
+        },
+        {
+          "robloxId": "7361049379",
+          "username": "nobras214",
+          "displayName": "Guilherme_mps",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-1C8C0D1AD1A62F62A3BBD9104E838AF5-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "GK",
+          "funcao": "Titular",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "historicoTemporadas": [],
+          "clube": "Alemanha"
         }
       ]
     }
@@ -3941,6 +3959,24 @@
       },
       "historicoTemporadas": [],
       "clube": "Alemanha"
+    },
+    "7361049379": {
+      "robloxId": "7361049379",
+      "username": "nobras214",
+      "displayName": "Guilherme_mps",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-1C8C0D1AD1A62F62A3BBD9104E838AF5-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "GK",
+      "funcao": "Titular",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "historicoTemporadas": [],
+      "clube": "Alemanha"
     }
   },
   "partidas": [
@@ -4190,5 +4226,5 @@
       "clubes": 2
     }
   ],
-  "resultadosAtualizadosEm": "2026-12-19T13:08:49.821Z"
+  "resultadosAtualizadosEm": "2026-12-19T14:18:08.640Z"
 }
