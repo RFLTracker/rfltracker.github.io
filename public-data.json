@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-19T22:12:17.202Z",
-  "atualizadoEm": "2026-12-19T22:16:41.635Z",
+  "atualizadoEm": "2026-12-19T22:17:50.746Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -4089,6 +4089,47 @@
   },
   "partidas": [
     {
+      "event_id": "discord-1583971622048505907",
+      "match_id": "1583971622048505907",
+      "date": "2026-12-19T22:17:45.762Z",
+      "home_team": "Croácia",
+      "away_team": "Suiça",
+      "home_score": 1,
+      "away_score": 4,
+      "competition": "Eurocopa",
+      "phase": "Fase de grupo",
+      "stadium": "Seila",
+      "officials": "<@1582167678632726529> <@1583462679404744805>",
+      "leg": "",
+      "scoreboard_id": "1-4",
+      "events": [
+        {
+          "player": "Garrincha",
+          "club": "Croácia",
+          "event_type": "goal",
+          "value": 1
+        },
+        {
+          "player": "Raeder",
+          "club": "Suiça",
+          "event_type": "goal",
+          "value": 1
+        },
+        {
+          "player": "cry",
+          "club": "Croácia",
+          "event_type": "assist",
+          "value": 1
+        },
+        {
+          "player": "blzinn",
+          "club": "Suiça",
+          "event_type": "assist",
+          "value": 1
+        }
+      ]
+    },
+    {
       "event_id": "discord-1583681277431644301",
       "match_id": "1583681277431644301",
       "date": "2026-12-19T03:04:03.356Z",
@@ -4229,6 +4270,47 @@
               "value": 1
             }
           ]
+        },
+        {
+          "event_id": "discord-1583971622048505907",
+          "match_id": "1583971622048505907",
+          "date": "2026-12-19T22:17:45.762Z",
+          "home_team": "Croácia",
+          "away_team": "Suiça",
+          "home_score": 1,
+          "away_score": 4,
+          "competition": "Eurocopa",
+          "phase": "Fase de grupo",
+          "stadium": "Seila",
+          "officials": "<@1582167678632726529> <@1583462679404744805>",
+          "leg": "",
+          "scoreboard_id": "1-4",
+          "events": [
+            {
+              "player": "Garrincha",
+              "club": "Croácia",
+              "event_type": "goal",
+              "value": 1
+            },
+            {
+              "player": "Raeder",
+              "club": "Suiça",
+              "event_type": "goal",
+              "value": 1
+            },
+            {
+              "player": "cry",
+              "club": "Croácia",
+              "event_type": "assist",
+              "value": 1
+            },
+            {
+              "player": "blzinn",
+              "club": "Suiça",
+              "event_type": "assist",
+              "value": 1
+            }
+          ]
         }
       ],
       "table": [
@@ -4244,6 +4326,34 @@
           "points": 3,
           "last5": [
             "W"
+          ]
+        },
+        {
+          "team": "Suiça",
+          "played": 1,
+          "wins": 1,
+          "draws": 0,
+          "losses": 0,
+          "goalsFor": 4,
+          "goalsAgainst": 1,
+          "goalDifference": 3,
+          "points": 3,
+          "last5": [
+            "W"
+          ]
+        },
+        {
+          "team": "Croácia",
+          "played": 1,
+          "wins": 0,
+          "draws": 0,
+          "losses": 1,
+          "goalsFor": 1,
+          "goalsAgainst": 4,
+          "goalDifference": -3,
+          "points": 0,
+          "last5": [
+            "L"
           ]
         },
         {
@@ -4303,6 +4413,44 @@
       "clube": null
     },
     {
+      "player": "Garrincha",
+      "goals": 1,
+      "assists": 0,
+      "events": [
+        {
+          "competition": "Eurocopa",
+          "match_id": "1583971622048505907",
+          "date": "2026-12-19T22:17:45.762Z",
+          "club": "Croácia",
+          "type": "goal"
+        }
+      ],
+      "robloxId": null,
+      "username": "Garrincha",
+      "displayName": "Garrincha",
+      "foto": null,
+      "clube": null
+    },
+    {
+      "player": "Raeder",
+      "goals": 1,
+      "assists": 0,
+      "events": [
+        {
+          "competition": "Eurocopa",
+          "match_id": "1583971622048505907",
+          "date": "2026-12-19T22:17:45.762Z",
+          "club": "Suiça",
+          "type": "goal"
+        }
+      ],
+      "robloxId": null,
+      "username": "Raeder",
+      "displayName": "Raeder",
+      "foto": null,
+      "clube": null
+    },
+    {
       "player": "Daviflyer jpsxcs65 jazordss midmagiiic",
       "goals": 0,
       "assists": 1,
@@ -4320,6 +4468,44 @@
       "displayName": "Daviflyer jpsxcs65 jazordss midmagiiic",
       "foto": null,
       "clube": null
+    },
+    {
+      "player": "cry",
+      "goals": 0,
+      "assists": 1,
+      "events": [
+        {
+          "competition": "Eurocopa",
+          "match_id": "1583971622048505907",
+          "date": "2026-12-19T22:17:45.762Z",
+          "club": "Croácia",
+          "type": "assist"
+        }
+      ],
+      "robloxId": null,
+      "username": "cry",
+      "displayName": "cry",
+      "foto": null,
+      "clube": null
+    },
+    {
+      "player": "blzinn",
+      "goals": 0,
+      "assists": 1,
+      "events": [
+        {
+          "competition": "Eurocopa",
+          "match_id": "1583971622048505907",
+          "date": "2026-12-19T22:17:45.762Z",
+          "club": "Suiça",
+          "type": "assist"
+        }
+      ],
+      "robloxId": null,
+      "username": "blzinn",
+      "displayName": "blzinn",
+      "foto": null,
+      "clube": null
     }
   ],
   "competicoes": [
@@ -4330,9 +4516,9 @@
     },
     {
       "nome": "Eurocopa",
-      "partidas": 1,
-      "clubes": 2
+      "partidas": 2,
+      "clubes": 4
     }
   ],
-  "resultadosAtualizadosEm": "2026-12-19T22:16:41.763Z"
+  "resultadosAtualizadosEm": "2026-12-19T22:17:51.049Z"
 }
