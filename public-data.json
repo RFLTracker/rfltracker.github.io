@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-19T13:08:46.146Z",
-  "atualizadoEm": "2026-12-19T19:57:54.050Z",
+  "atualizadoEm": "2026-12-19T20:53:30.921Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -1055,6 +1055,24 @@
           "displayName": "Lastbytav",
           "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-39DB08D91DD2A49557ABA6CD2C6C2895-Png/150/150/AvatarHeadshot/Png/noFilter",
           "posicao": "gk",
+          "funcao": "Titular",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "historicoTemporadas": [],
+          "clube": "Suiça"
+        },
+        {
+          "robloxId": "10395410761",
+          "username": "Spiker_x7",
+          "displayName": "Lobo_PCS",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-0BE96D8C1A8BFE62E925D6FDDC487390-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "mc",
           "funcao": "Titular",
           "estatisticas": {
             "goals": 0,
@@ -3384,6 +3402,24 @@
       "historicoTemporadas": [],
       "clube": "Suiça"
     },
+    "10395410761": {
+      "robloxId": "10395410761",
+      "username": "Spiker_x7",
+      "displayName": "Lobo_PCS",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-0BE96D8C1A8BFE62E925D6FDDC487390-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "mc",
+      "funcao": "Titular",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "historicoTemporadas": [],
+      "clube": "Suiça"
+    },
     "9040725423": {
       "robloxId": "9040725423",
       "username": "KAICDOIDAO9",
@@ -4262,5 +4298,5 @@
       "clubes": 2
     }
   ],
-  "resultadosAtualizadosEm": "2026-12-19T19:57:54.176Z"
+  "resultadosAtualizadosEm": "2026-12-19T20:53:31.070Z"
 }
