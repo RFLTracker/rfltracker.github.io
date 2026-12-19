@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-18T21:41:44.211Z",
-  "atualizadoEm": "2026-12-18T23:11:04.759Z",
+  "atualizadoEm": "2026-12-19T00:45:35.715Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -1811,6 +1811,24 @@
           "username": "zeryzxxxx",
           "displayName": "kapeta",
           "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-08A752C84743784C67AC56D929F6B86B-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "cb,mc,st",
+          "funcao": "Titular",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "historicoTemporadas": [],
+          "clube": "França"
+        },
+        {
+          "robloxId": "8171575927",
+          "username": "stormzadazxc",
+          "displayName": "twister",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-80D4DC3D29A41435AD1D2913FA2FD6BD-Png/150/150/AvatarHeadshot/Png/noFilter",
           "posicao": "cb,mc,st",
           "funcao": "Titular",
           "estatisticas": {
@@ -3744,6 +3762,24 @@
       "historicoTemporadas": [],
       "clube": "França"
     },
+    "8171575927": {
+      "robloxId": "8171575927",
+      "username": "stormzadazxc",
+      "displayName": "twister",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-80D4DC3D29A41435AD1D2913FA2FD6BD-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "cb,mc,st",
+      "funcao": "Titular",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "historicoTemporadas": [],
+      "clube": "França"
+    },
     "12105323667": {
       "robloxId": "12105323667",
       "username": "GuifireVl",
@@ -3950,5 +3986,5 @@
       "clubes": 2
     }
   ],
-  "resultadosAtualizadosEm": "2026-12-18T23:11:04.882Z"
+  "resultadosAtualizadosEm": "2026-12-19T00:45:35.878Z"
 }
