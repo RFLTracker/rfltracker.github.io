@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-19T13:08:46.146Z",
-  "atualizadoEm": "2026-12-19T14:55:21.148Z",
+  "atualizadoEm": "2026-12-19T15:09:45.124Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -1951,24 +1951,6 @@
           "clube": "Alemanha"
         },
         {
-          "robloxId": "1185177924",
-          "username": "beastmpsgui",
-          "displayName": "9mrzxguixz",
-          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-24D01678CDD85DE6A22109EBDF50BDB7-Png/150/150/AvatarHeadshot/Png/noFilter",
-          "posicao": "MC",
-          "funcao": "Titular",
-          "estatisticas": {
-            "goals": 0,
-            "assists": 0,
-            "cleansheets": 0,
-            "motm": 0,
-            "mentions": 0,
-            "matches": 0
-          },
-          "historicoTemporadas": [],
-          "clube": "Alemanha"
-        },
-        {
           "robloxId": "9906710833",
           "username": "contanormal155",
           "displayName": "pecinhahahaha",
@@ -2101,6 +2083,24 @@
           },
           "historicoTemporadas": [],
           "clube": "Sérvia"
+        },
+        {
+          "robloxId": "12156766079",
+          "username": "BrvnofaIcao",
+          "displayName": "Starxzone",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-BEAF38D56B333E020B1ECDB007AB622B-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "",
+          "funcao": "",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "historicoTemporadas": [],
+          "clube": "Sérvia"
         }
       ]
     }
@@ -2202,24 +2202,6 @@
       "displayName": "Felioe",
       "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-39C551E53EC9071319823321851A071F-Png/150/150/AvatarHeadshot/Png/noFilter",
       "posicao": "Ataque",
-      "funcao": "Titular",
-      "estatisticas": {
-        "goals": 0,
-        "assists": 0,
-        "cleansheets": 0,
-        "motm": 0,
-        "mentions": 0,
-        "matches": 0
-      },
-      "historicoTemporadas": [],
-      "clube": "Alemanha"
-    },
-    "1185177924": {
-      "robloxId": "1185177924",
-      "username": "beastmpsgui",
-      "displayName": "9mrzxguixz",
-      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-24D01678CDD85DE6A22109EBDF50BDB7-Png/150/150/AvatarHeadshot/Png/noFilter",
-      "posicao": "MC",
       "funcao": "Titular",
       "estatisticas": {
         "goals": 0,
@@ -3941,6 +3923,24 @@
       },
       "historicoTemporadas": [],
       "clube": "Sérvia"
+    },
+    "12156766079": {
+      "robloxId": "12156766079",
+      "username": "BrvnofaIcao",
+      "displayName": "Starxzone",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-BEAF38D56B333E020B1ECDB007AB622B-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "",
+      "funcao": "",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "historicoTemporadas": [],
+      "clube": "Sérvia"
     }
   },
   "partidas": [
@@ -4190,5 +4190,5 @@
       "clubes": 2
     }
   ],
-  "resultadosAtualizadosEm": "2026-12-19T14:55:21.266Z"
+  "resultadosAtualizadosEm": "2026-12-19T15:09:45.263Z"
 }
