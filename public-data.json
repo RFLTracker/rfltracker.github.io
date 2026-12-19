@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-19T13:08:46.146Z",
-  "atualizadoEm": "2026-12-19T14:41:45.956Z",
+  "atualizadoEm": "2026-12-19T14:50:19.728Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -2018,24 +2018,6 @@
       },
       "jogadores": [
         {
-          "robloxId": "12156766079",
-          "username": "BrvnofaIcao",
-          "displayName": "Starxzone",
-          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-FDA5C2645DBD6D6BDA4DA976650B12BD-Png/150/150/AvatarHeadshot/Png/noFilter",
-          "posicao": "St",
-          "funcao": "Titular",
-          "estatisticas": {
-            "goals": 0,
-            "assists": 0,
-            "cleansheets": 0,
-            "motm": 0,
-            "mentions": 0,
-            "matches": 0
-          },
-          "historicoTemporadas": [],
-          "clube": "Croácia"
-        },
-        {
           "robloxId": "8124024661",
           "username": "bisnaguinhonordeste",
           "displayName": "Txzkk",
@@ -2052,8 +2034,38 @@
           },
           "historicoTemporadas": [],
           "clube": "Croácia"
+        },
+        {
+          "robloxId": "12223474272",
+          "username": "19Yurta",
+          "displayName": "19Yurta",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-7FC731F669826D19F5A62A6CE20A601E-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "MC",
+          "funcao": "Reserva",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "historicoTemporadas": [],
+          "clube": "Croácia"
         }
       ]
+    },
+    "srvia": {
+      "nome": "Sérvia",
+      "local": "",
+      "estadio": "",
+      "jogos": [],
+      "manager": {
+        "username": "tanjiro12q",
+        "displayName": "blond",
+        "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-E7C5AC0EF5B5EB14A49C30CFC7BF252C-Png/150/150/AvatarHeadshot/Png/noFilter"
+      },
+      "jogadores": []
     }
   },
   "jogadores": {
@@ -3821,13 +3833,13 @@
       "historicoTemporadas": [],
       "clube": "Alemanha"
     },
-    "12156766079": {
-      "robloxId": "12156766079",
-      "username": "BrvnofaIcao",
-      "displayName": "Starxzone",
-      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-FDA5C2645DBD6D6BDA4DA976650B12BD-Png/150/150/AvatarHeadshot/Png/noFilter",
-      "posicao": "St",
-      "funcao": "Titular",
+    "8124024661": {
+      "robloxId": "8124024661",
+      "username": "bisnaguinhonordeste",
+      "displayName": "Txzkk",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-2B312DAE34610E2F6587C0B98CC7A060-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "B",
+      "funcao": "Reserva",
       "estatisticas": {
         "goals": 0,
         "assists": 0,
@@ -3839,12 +3851,12 @@
       "historicoTemporadas": [],
       "clube": "Croácia"
     },
-    "8124024661": {
-      "robloxId": "8124024661",
-      "username": "bisnaguinhonordeste",
-      "displayName": "Txzkk",
-      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-2B312DAE34610E2F6587C0B98CC7A060-Png/150/150/AvatarHeadshot/Png/noFilter",
-      "posicao": "B",
+    "12223474272": {
+      "robloxId": "12223474272",
+      "username": "19Yurta",
+      "displayName": "19Yurta",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-7FC731F669826D19F5A62A6CE20A601E-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "MC",
       "funcao": "Reserva",
       "estatisticas": {
         "goals": 0,
@@ -4105,5 +4117,5 @@
       "clubes": 2
     }
   ],
-  "resultadosAtualizadosEm": "2026-12-19T14:41:46.090Z"
+  "resultadosAtualizadosEm": "2026-12-19T14:50:19.864Z"
 }
