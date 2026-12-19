@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-19T13:08:46.146Z",
-  "atualizadoEm": "2026-12-19T18:54:14.590Z",
+  "atualizadoEm": "2026-12-19T18:57:06.330Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -2245,6 +2245,24 @@
           },
           "historicoTemporadas": [],
           "clube": "Sérvia"
+        },
+        {
+          "robloxId": "1785322713",
+          "username": "ddtico",
+          "displayName": "Sun",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-B068AF175AE9ACCB07F59C2B549AEEE0-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "st",
+          "funcao": "Titular",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "historicoTemporadas": [],
+          "clube": "Sérvia"
         }
       ]
     }
@@ -2573,6 +2591,24 @@
       },
       "historicoTemporadas": [],
       "clube": "Portugal"
+    },
+    "1785322713": {
+      "robloxId": "1785322713",
+      "username": "ddtico",
+      "displayName": "Sun",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-B068AF175AE9ACCB07F59C2B549AEEE0-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "st",
+      "funcao": "Titular",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "historicoTemporadas": [],
+      "clube": "Sérvia"
     },
     "1820137688": {
       "robloxId": "1820137688",
@@ -4478,5 +4514,5 @@
       "clubes": 2
     }
   ],
-  "resultadosAtualizadosEm": "2026-12-19T18:54:14.742Z"
+  "resultadosAtualizadosEm": "2026-12-19T18:57:06.514Z"
 }
