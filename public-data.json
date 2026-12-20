@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-19T22:12:17.202Z",
-  "atualizadoEm": "2026-12-20T03:42:52.112Z",
+  "atualizadoEm": "2026-12-20T05:16:09.478Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -759,6 +759,24 @@
           "displayName": "cletus",
           "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-CB11D54AB6664EB059A4A054B71E82CC-Png/150/150/AvatarHeadshot/Png/noFilter",
           "posicao": "CB",
+          "funcao": "Titular",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "historicoTemporadas": [],
+          "clube": "Inglaterra"
+        },
+        {
+          "robloxId": "7963992883",
+          "username": "Brayanzin523",
+          "displayName": "Nerdola",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-C2787D0F5372F6F8005085D3E410EBEE-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "MC",
           "funcao": "Titular",
           "estatisticas": {
             "goals": 0,
@@ -3317,6 +3335,24 @@
       "historicoTemporadas": [],
       "clube": "Inglaterra"
     },
+    "7963992883": {
+      "robloxId": "7963992883",
+      "username": "Brayanzin523",
+      "displayName": "Nerdola",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-C2787D0F5372F6F8005085D3E410EBEE-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "MC",
+      "funcao": "Titular",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "historicoTemporadas": [],
+      "clube": "Inglaterra"
+    },
     "7160732314": {
       "robloxId": "7160732314",
       "username": "PACERO_FIEL",
@@ -4651,5 +4687,5 @@
       "clubes": 4
     }
   ],
-  "resultadosAtualizadosEm": "2026-12-20T03:42:52.306Z"
+  "resultadosAtualizadosEm": "2026-12-20T05:16:09.695Z"
 }
