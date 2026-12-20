@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-19T22:12:17.202Z",
-  "atualizadoEm": "2026-12-20T19:26:03.071Z",
+  "atualizadoEm": "2026-12-20T22:00:51.142Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -776,7 +776,7 @@
           "username": "ksjsjsisdsodjdjjdd",
           "displayName": "Luca",
           "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-8B7D596890776BF64AA0E85D3F3A1085-Png/150/150/AvatarHeadshot/Png/noFilter",
-          "posicao": "ATK",
+          "posicao": "MC",
           "funcao": "Titular",
           "estatisticas": {
             "goals": 0,
@@ -2312,18 +2312,6 @@
         }
       ]
     },
-    "crocia": {
-      "nome": "Croácia",
-      "local": "",
-      "estadio": "Stadion Maksimir",
-      "jogos": [],
-      "manager": {
-        "username": "picanha_tcs",
-        "displayName": "Tred",
-        "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-A716BEF9C4C6843278E9F78C8CB5B931-Png/150/150/AvatarHeadshot/Png/noFilter"
-      },
-      "jogadores": []
-    },
     "noruega": {
       "nome": "Noruega",
       "local": "",
@@ -3568,7 +3556,7 @@
       "username": "ksjsjsisdsodjdjjdd",
       "displayName": "Luca",
       "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-8B7D596890776BF64AA0E85D3F3A1085-Png/150/150/AvatarHeadshot/Png/noFilter",
-      "posicao": "ATK",
+      "posicao": "MC",
       "funcao": "Titular",
       "estatisticas": {
         "goals": 0,
@@ -4987,5 +4975,5 @@
       "clubes": 4
     }
   ],
-  "resultadosAtualizadosEm": "2026-12-20T19:26:03.282Z"
+  "resultadosAtualizadosEm": "2026-12-20T22:00:51.364Z"
 }
