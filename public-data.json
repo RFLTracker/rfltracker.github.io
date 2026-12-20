@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-19T22:12:17.202Z",
-  "atualizadoEm": "2026-12-20T15:35:50.012Z",
+  "atualizadoEm": "2026-12-20T16:03:03.958Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -2322,6 +2322,24 @@
           },
           "historicoTemporadas": [],
           "clube": "Noruega"
+        },
+        {
+          "robloxId": "897367899",
+          "username": "AbnerTestBr",
+          "displayName": "AbnerTestBr",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-2BB27BF4F32A9ACDACD8D8492C0A0777-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "mc",
+          "funcao": "Titular",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "historicoTemporadas": [],
+          "clube": "Noruega"
         }
       ]
     },
@@ -2410,6 +2428,24 @@
       },
       "historicoTemporadas": [],
       "clube": "Turquia"
+    },
+    "897367899": {
+      "robloxId": "897367899",
+      "username": "AbnerTestBr",
+      "displayName": "AbnerTestBr",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-2BB27BF4F32A9ACDACD8D8492C0A0777-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "mc",
+      "funcao": "Titular",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "historicoTemporadas": [],
+      "clube": "Noruega"
     },
     "907926255": {
       "robloxId": "907926255",
@@ -4843,5 +4879,5 @@
       "clubes": 4
     }
   ],
-  "resultadosAtualizadosEm": "2026-12-20T15:35:50.261Z"
+  "resultadosAtualizadosEm": "2026-12-20T16:03:04.165Z"
 }
