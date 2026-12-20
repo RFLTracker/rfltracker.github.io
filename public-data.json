@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-19T22:12:17.202Z",
-  "atualizadoEm": "2026-12-20T16:03:03.958Z",
+  "atualizadoEm": "2026-12-20T17:58:49.670Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -543,24 +543,6 @@
           "clube": "Turquia"
         },
         {
-          "robloxId": "5570253522",
-          "username": "Xx_AlucinnxX",
-          "displayName": "JvstinLivingInFrance",
-          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-1E71C2A9B6C19D4C75C2FDCD00607199-Png/150/150/AvatarHeadshot/Png/noFilter",
-          "posicao": "st",
-          "funcao": "Titular",
-          "estatisticas": {
-            "goals": 0,
-            "assists": 0,
-            "cleansheets": 0,
-            "motm": 0,
-            "mentions": 0,
-            "matches": 0
-          },
-          "historicoTemporadas": [],
-          "clube": "Turquia"
-        },
-        {
           "robloxId": "12188440822",
           "username": "DUDUardo_2015",
           "displayName": "DUDUardo_2015",
@@ -640,9 +622,9 @@
       "estadio": "Wembley Stadium",
       "jogos": [],
       "manager": {
-        "username": "jottatcs4",
-        "displayName": "jotta",
-        "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-EFD30C521F6C60E9CF180018E72DAC62-Png/150/150/AvatarHeadshot/Png/noFilter"
+        "username": "Jottayw37",
+        "displayName": "Jotta",
+        "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-80B2011980FC5FA89B4AD362553DD9AF-Png/150/150/AvatarHeadshot/Png/noFilter"
       },
       "jogadores": [
         {
@@ -2224,6 +2206,24 @@
           },
           "historicoTemporadas": [],
           "clube": "Alemanha"
+        },
+        {
+          "robloxId": "3016898100",
+          "username": "shysksa",
+          "displayName": "shingling",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-5E7ACC4D7E4640D9CBC0A0788E890E2E-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "ataque",
+          "funcao": "Titular",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "historicoTemporadas": [],
+          "clube": "Alemanha"
         }
       ]
     },
@@ -2294,55 +2294,6 @@
         }
       ]
     },
-    "noruega": {
-      "nome": "Noruega",
-      "local": "",
-      "estadio": "Ullevaal Stadion",
-      "jogos": [],
-      "manager": {
-        "username": "Enzo_reibaixado",
-        "displayName": "uio",
-        "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-0A10AC13B248C3CDA8A2EA0C9CC236B6-Png/150/150/AvatarHeadshot/Png/noFilter"
-      },
-      "jogadores": [
-        {
-          "robloxId": "11924078981",
-          "username": "realidade933",
-          "displayName": "realidade933",
-          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-465E015D8ED1E82523E479FF9F4417B2-Png/150/150/AvatarHeadshot/Png/noFilter",
-          "posicao": "Gk",
-          "funcao": "Titular",
-          "estatisticas": {
-            "goals": 0,
-            "assists": 0,
-            "cleansheets": 0,
-            "motm": 0,
-            "mentions": 0,
-            "matches": 0
-          },
-          "historicoTemporadas": [],
-          "clube": "Noruega"
-        },
-        {
-          "robloxId": "897367899",
-          "username": "AbnerTestBr",
-          "displayName": "AbnerTestBr",
-          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-2BB27BF4F32A9ACDACD8D8492C0A0777-Png/150/150/AvatarHeadshot/Png/noFilter",
-          "posicao": "mc",
-          "funcao": "Titular",
-          "estatisticas": {
-            "goals": 0,
-            "assists": 0,
-            "cleansheets": 0,
-            "motm": 0,
-            "mentions": 0,
-            "matches": 0
-          },
-          "historicoTemporadas": [],
-          "clube": "Noruega"
-        }
-      ]
-    },
     "crocia": {
       "nome": "Croácia",
       "local": "",
@@ -2352,6 +2303,18 @@
         "username": "picanha_tcs",
         "displayName": "Tred",
         "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-A716BEF9C4C6843278E9F78C8CB5B931-Png/150/150/AvatarHeadshot/Png/noFilter"
+      },
+      "jogadores": []
+    },
+    "noruega": {
+      "nome": "Noruega",
+      "local": "",
+      "estadio": "Ullevaal Stadion",
+      "jogos": [],
+      "manager": {
+        "username": "ARTugjavdi",
+        "displayName": "Arthur_jr",
+        "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-23E3EB347D58468F21A2B7853C57478B-Png/150/150/AvatarHeadshot/Png/noFilter"
       },
       "jogadores": []
     }
@@ -2428,24 +2391,6 @@
       },
       "historicoTemporadas": [],
       "clube": "Turquia"
-    },
-    "897367899": {
-      "robloxId": "897367899",
-      "username": "AbnerTestBr",
-      "displayName": "AbnerTestBr",
-      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-2BB27BF4F32A9ACDACD8D8492C0A0777-Png/150/150/AvatarHeadshot/Png/noFilter",
-      "posicao": "mc",
-      "funcao": "Titular",
-      "estatisticas": {
-        "goals": 0,
-        "assists": 0,
-        "cleansheets": 0,
-        "motm": 0,
-        "mentions": 0,
-        "matches": 0
-      },
-      "historicoTemporadas": [],
-      "clube": "Noruega"
     },
     "907926255": {
       "robloxId": "907926255",
@@ -2915,6 +2860,24 @@
       "historicoTemporadas": [],
       "clube": "Suiça"
     },
+    "3016898100": {
+      "robloxId": "3016898100",
+      "username": "shysksa",
+      "displayName": "shingling",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-5E7ACC4D7E4640D9CBC0A0788E890E2E-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "ataque",
+      "funcao": "Titular",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "historicoTemporadas": [],
+      "clube": "Alemanha"
+    },
     "3068032903": {
       "robloxId": "3068032903",
       "username": "Daviveigalucas96",
@@ -3335,24 +3298,6 @@
       "displayName": "JustVinizx011",
       "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-819666E01CA61D7AD297712E6214F4DE-Png/150/150/AvatarHeadshot/Png/noFilter",
       "posicao": "cm",
-      "funcao": "Titular",
-      "estatisticas": {
-        "goals": 0,
-        "assists": 0,
-        "cleansheets": 0,
-        "motm": 0,
-        "mentions": 0,
-        "matches": 0
-      },
-      "historicoTemporadas": [],
-      "clube": "Turquia"
-    },
-    "5570253522": {
-      "robloxId": "5570253522",
-      "username": "Xx_AlucinnxX",
-      "displayName": "JvstinLivingInFrance",
-      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-1E71C2A9B6C19D4C75C2FDCD00607199-Png/150/150/AvatarHeadshot/Png/noFilter",
-      "posicao": "st",
       "funcao": "Titular",
       "estatisticas": {
         "goals": 0,
@@ -4426,24 +4371,6 @@
       },
       "historicoTemporadas": [],
       "clube": "Sérvia"
-    },
-    "11924078981": {
-      "robloxId": "11924078981",
-      "username": "realidade933",
-      "displayName": "realidade933",
-      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-465E015D8ED1E82523E479FF9F4417B2-Png/150/150/AvatarHeadshot/Png/noFilter",
-      "posicao": "Gk",
-      "funcao": "Titular",
-      "estatisticas": {
-        "goals": 0,
-        "assists": 0,
-        "cleansheets": 0,
-        "motm": 0,
-        "mentions": 0,
-        "matches": 0
-      },
-      "historicoTemporadas": [],
-      "clube": "Noruega"
     }
   },
   "partidas": [
@@ -4879,5 +4806,5 @@
       "clubes": 4
     }
   ],
-  "resultadosAtualizadosEm": "2026-12-20T16:03:04.165Z"
+  "resultadosAtualizadosEm": "2026-12-20T17:58:49.905Z"
 }
