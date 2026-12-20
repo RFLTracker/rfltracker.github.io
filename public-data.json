@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-19T22:12:17.202Z",
-  "atualizadoEm": "2026-12-20T13:34:03.743Z",
+  "atualizadoEm": "2026-12-20T13:39:41.012Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -2214,7 +2214,26 @@
         "displayName": "uio",
         "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-0A10AC13B248C3CDA8A2EA0C9CC236B6-Png/150/150/AvatarHeadshot/Png/noFilter"
       },
-      "jogadores": []
+      "jogadores": [
+        {
+          "robloxId": "11924078981",
+          "username": "realidade933",
+          "displayName": "realidade933",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-465E015D8ED1E82523E479FF9F4417B2-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "Gk",
+          "funcao": "Titular",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "historicoTemporadas": [],
+          "clube": "Noruega"
+        }
+      ]
     },
     "crocia": {
       "nome": "Croácia",
@@ -4191,6 +4210,24 @@
       },
       "historicoTemporadas": [],
       "clube": "Sérvia"
+    },
+    "11924078981": {
+      "robloxId": "11924078981",
+      "username": "realidade933",
+      "displayName": "realidade933",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-465E015D8ED1E82523E479FF9F4417B2-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "Gk",
+      "funcao": "Titular",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "historicoTemporadas": [],
+      "clube": "Noruega"
     }
   },
   "partidas": [
@@ -4626,5 +4663,5 @@
       "clubes": 4
     }
   ],
-  "resultadosAtualizadosEm": "2026-12-20T13:34:03.948Z"
+  "resultadosAtualizadosEm": "2026-12-20T13:39:41.221Z"
 }
