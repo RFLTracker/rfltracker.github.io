@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-19T22:12:17.202Z",
-  "atualizadoEm": "2026-12-20T14:17:59.345Z",
+  "atualizadoEm": "2026-12-20T14:55:16.323Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -777,6 +777,24 @@
           "displayName": "Nerdola",
           "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-C2787D0F5372F6F8005085D3E410EBEE-Png/150/150/AvatarHeadshot/Png/noFilter",
           "posicao": "MC",
+          "funcao": "Titular",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "historicoTemporadas": [],
+          "clube": "Inglaterra"
+        },
+        {
+          "robloxId": "5200370280",
+          "username": "ksjsjsisdsodjdjjdd",
+          "displayName": "Luca",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-8B7D596890776BF64AA0E85D3F3A1085-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "ATK",
           "funcao": "Titular",
           "estatisticas": {
             "goals": 0,
@@ -3365,6 +3383,24 @@
       "historicoTemporadas": [],
       "clube": "Inglaterra"
     },
+    "5200370280": {
+      "robloxId": "5200370280",
+      "username": "ksjsjsisdsodjdjjdd",
+      "displayName": "Luca",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-8B7D596890776BF64AA0E85D3F3A1085-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "ATK",
+      "funcao": "Titular",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "historicoTemporadas": [],
+      "clube": "Inglaterra"
+    },
     "7160732314": {
       "robloxId": "7160732314",
       "username": "PACERO_FIEL",
@@ -4699,5 +4735,5 @@
       "clubes": 4
     }
   ],
-  "resultadosAtualizadosEm": "2026-12-20T14:17:59.586Z"
+  "resultadosAtualizadosEm": "2026-12-20T14:55:16.526Z"
 }
