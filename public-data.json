@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-19T22:12:17.202Z",
-  "atualizadoEm": "2026-12-20T19:10:00.767Z",
+  "atualizadoEm": "2026-12-20T19:10:20.154Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -2352,6 +2352,24 @@
           },
           "historicoTemporadas": [],
           "clube": "Noruega"
+        },
+        {
+          "robloxId": "485817055",
+          "username": "ZvzinOfc",
+          "displayName": "ZvzinLP",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-BE9F738B44AC1F9FE2486A9CD95A0035-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "st",
+          "funcao": "Titular",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "historicoTemporadas": [],
+          "clube": "Noruega"
         }
       ]
     }
@@ -2392,6 +2410,24 @@
       },
       "historicoTemporadas": [],
       "clube": "Itália"
+    },
+    "485817055": {
+      "robloxId": "485817055",
+      "username": "ZvzinOfc",
+      "displayName": "ZvzinLP",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-BE9F738B44AC1F9FE2486A9CD95A0035-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "st",
+      "funcao": "Titular",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "historicoTemporadas": [],
+      "clube": "Noruega"
     },
     "785161938": {
       "robloxId": "785161938",
@@ -4879,5 +4915,5 @@
       "clubes": 4
     }
   ],
-  "resultadosAtualizadosEm": "2026-12-20T19:10:00.979Z"
+  "resultadosAtualizadosEm": "2026-12-20T19:10:20.303Z"
 }
