@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-19T22:12:17.202Z",
-  "atualizadoEm": "2026-12-20T17:59:51.369Z",
+  "atualizadoEm": "2026-12-20T19:10:00.767Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -2334,7 +2334,26 @@
         "displayName": "Arthur_jr",
         "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-23E3EB347D58468F21A2B7853C57478B-Png/150/150/AvatarHeadshot/Png/noFilter"
       },
-      "jogadores": []
+      "jogadores": [
+        {
+          "robloxId": "7603333348",
+          "username": "abneu7",
+          "displayName": "tomeladao",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-96DE405845CB94BE3889EE461FDA6687-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "mc",
+          "funcao": "Titular",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "historicoTemporadas": [],
+          "clube": "Noruega"
+        }
+      ]
     }
   },
   "jogadores": {
@@ -4407,6 +4426,24 @@
       },
       "historicoTemporadas": [],
       "clube": "Sérvia"
+    },
+    "7603333348": {
+      "robloxId": "7603333348",
+      "username": "abneu7",
+      "displayName": "tomeladao",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-96DE405845CB94BE3889EE461FDA6687-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "mc",
+      "funcao": "Titular",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "historicoTemporadas": [],
+      "clube": "Noruega"
     }
   },
   "partidas": [
@@ -4842,5 +4879,5 @@
       "clubes": 4
     }
   ],
-  "resultadosAtualizadosEm": "2026-12-20T17:59:51.586Z"
+  "resultadosAtualizadosEm": "2026-12-20T19:10:00.979Z"
 }
