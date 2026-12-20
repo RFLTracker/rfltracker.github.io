@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-19T22:12:17.202Z",
-  "atualizadoEm": "2026-12-20T14:55:16.323Z",
+  "atualizadoEm": "2026-12-20T15:02:03.724Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -795,6 +795,24 @@
           "displayName": "Luca",
           "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-8B7D596890776BF64AA0E85D3F3A1085-Png/150/150/AvatarHeadshot/Png/noFilter",
           "posicao": "ATK",
+          "funcao": "Titular",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "historicoTemporadas": [],
+          "clube": "Inglaterra"
+        },
+        {
+          "robloxId": "1889128776",
+          "username": "Fe77786352",
+          "displayName": "borelha",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-8E7821B2B47069F1E539C661F3AA5150-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "GK",
           "funcao": "Titular",
           "estatisticas": {
             "goals": 0,
@@ -2644,6 +2662,24 @@
       },
       "historicoTemporadas": [],
       "clube": "Alemanha"
+    },
+    "1889128776": {
+      "robloxId": "1889128776",
+      "username": "Fe77786352",
+      "displayName": "borelha",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-8E7821B2B47069F1E539C661F3AA5150-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "GK",
+      "funcao": "Titular",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "historicoTemporadas": [],
+      "clube": "Inglaterra"
     },
     "2050985057": {
       "robloxId": "2050985057",
@@ -4735,5 +4771,5 @@
       "clubes": 4
     }
   ],
-  "resultadosAtualizadosEm": "2026-12-20T14:55:16.526Z"
+  "resultadosAtualizadosEm": "2026-12-20T15:02:04.103Z"
 }
