@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-19T22:12:17.202Z",
-  "atualizadoEm": "2026-12-20T13:39:41.012Z",
+  "atualizadoEm": "2026-12-20T14:17:59.345Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -1374,6 +1374,24 @@
           "displayName": "18Lenda",
           "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-69372F3344EFAF79F2061348E9D1383F-Png/150/150/AvatarHeadshot/Png/noFilter",
           "posicao": "mc/atk",
+          "funcao": "Titular",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "historicoTemporadas": [],
+          "clube": "Portugal"
+        },
+        {
+          "robloxId": "8901351376",
+          "username": "capibary362",
+          "displayName": "rip_pinguim",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-5BA38B8B5596B4F92AC098F1DD170CEA-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "gk",
           "funcao": "Titular",
           "estatisticas": {
             "goals": 0,
@@ -3743,6 +3761,24 @@
       "historicoTemporadas": [],
       "clube": "Portugal"
     },
+    "8901351376": {
+      "robloxId": "8901351376",
+      "username": "capibary362",
+      "displayName": "rip_pinguim",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-5BA38B8B5596B4F92AC098F1DD170CEA-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "gk",
+      "funcao": "Titular",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "historicoTemporadas": [],
+      "clube": "Portugal"
+    },
     "8022695345": {
       "robloxId": "8022695345",
       "username": "arthuzin9800",
@@ -4663,5 +4699,5 @@
       "clubes": 4
     }
   ],
-  "resultadosAtualizadosEm": "2026-12-20T13:39:41.221Z"
+  "resultadosAtualizadosEm": "2026-12-20T14:17:59.586Z"
 }
