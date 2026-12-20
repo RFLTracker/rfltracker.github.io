@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-19T22:12:17.202Z",
-  "atualizadoEm": "2026-12-20T15:13:00.098Z",
+  "atualizadoEm": "2026-12-20T15:35:50.012Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -2206,6 +2206,24 @@
           },
           "historicoTemporadas": [],
           "clube": "Alemanha"
+        },
+        {
+          "robloxId": "10917097268",
+          "username": "Nayxnzp",
+          "displayName": "Nayxnzp",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-3367F5AB660B70F42C1CBFC125B1A909-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "Ataque",
+          "funcao": "Titular",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "historicoTemporadas": [],
+          "clube": "Alemanha"
         }
       ]
     },
@@ -4301,6 +4319,24 @@
       "historicoTemporadas": [],
       "clube": "Alemanha"
     },
+    "10917097268": {
+      "robloxId": "10917097268",
+      "username": "Nayxnzp",
+      "displayName": "Nayxnzp",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-3367F5AB660B70F42C1CBFC125B1A909-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "Ataque",
+      "funcao": "Titular",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "historicoTemporadas": [],
+      "clube": "Alemanha"
+    },
     "11487935948": {
       "robloxId": "11487935948",
       "username": "bobadiIIa",
@@ -4807,5 +4843,5 @@
       "clubes": 4
     }
   ],
-  "resultadosAtualizadosEm": "2026-12-20T15:13:00.393Z"
+  "resultadosAtualizadosEm": "2026-12-20T15:35:50.261Z"
 }
