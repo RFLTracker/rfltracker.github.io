@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-19T22:12:17.202Z",
-  "atualizadoEm": "2026-12-20T19:10:20.154Z",
+  "atualizadoEm": "2026-12-20T19:10:31.343Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -2370,6 +2370,24 @@
           },
           "historicoTemporadas": [],
           "clube": "Noruega"
+        },
+        {
+          "robloxId": "7571610868",
+          "username": "Amorim_2k01",
+          "displayName": "Amfatzii",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-D4DC20BCEF3B54AEBD0BD6D752F425F7-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "cb",
+          "funcao": "Titular",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "historicoTemporadas": [],
+          "clube": "Noruega"
         }
       ]
     }
@@ -4480,6 +4498,24 @@
       },
       "historicoTemporadas": [],
       "clube": "Noruega"
+    },
+    "7571610868": {
+      "robloxId": "7571610868",
+      "username": "Amorim_2k01",
+      "displayName": "Amfatzii",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-D4DC20BCEF3B54AEBD0BD6D752F425F7-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "cb",
+      "funcao": "Titular",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "historicoTemporadas": [],
+      "clube": "Noruega"
     }
   },
   "partidas": [
@@ -4915,5 +4951,5 @@
       "clubes": 4
     }
   ],
-  "resultadosAtualizadosEm": "2026-12-20T19:10:20.303Z"
+  "resultadosAtualizadosEm": "2026-12-20T19:10:31.481Z"
 }
