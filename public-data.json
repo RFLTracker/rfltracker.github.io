@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-19T22:12:17.202Z",
-  "atualizadoEm": "2026-12-20T22:00:51.142Z",
+  "atualizadoEm": "2026-12-20T22:29:47.215Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -813,6 +813,24 @@
           "displayName": "HenriMps",
           "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-A7F3455EC4155573D2B3691A600CDA0E-Png/150/150/AvatarHeadshot/Png/noFilter",
           "posicao": "CB",
+          "funcao": "Titular",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "historicoTemporadas": [],
+          "clube": "Inglaterra"
+        },
+        {
+          "robloxId": "12194406322",
+          "username": "Nice_Tcs",
+          "displayName": "Nice_Tcs",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-6E62BC80ED921E8EE1EC50607974665B-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "GK",
           "funcao": "Titular",
           "estatisticas": {
             "goals": 0,
@@ -3569,6 +3587,24 @@
       "historicoTemporadas": [],
       "clube": "Inglaterra"
     },
+    "12194406322": {
+      "robloxId": "12194406322",
+      "username": "Nice_Tcs",
+      "displayName": "Nice_Tcs",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-6E62BC80ED921E8EE1EC50607974665B-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "GK",
+      "funcao": "Titular",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "historicoTemporadas": [],
+      "clube": "Inglaterra"
+    },
     "7160732314": {
       "robloxId": "7160732314",
       "username": "PACERO_FIEL",
@@ -4975,5 +5011,5 @@
       "clubes": 4
     }
   ],
-  "resultadosAtualizadosEm": "2026-12-20T22:00:51.364Z"
+  "resultadosAtualizadosEm": "2026-12-20T22:29:47.427Z"
 }
