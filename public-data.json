@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-19T22:12:17.202Z",
-  "atualizadoEm": "2026-12-20T00:56:20.164Z",
+  "atualizadoEm": "2026-12-20T03:01:35.077Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -723,6 +723,24 @@
           "displayName": "Dourado",
           "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-389DFF5E6D4A5466396EF033FE1719C2-Png/150/150/AvatarHeadshot/Png/noFilter",
           "posicao": "GK",
+          "funcao": "Titular",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "historicoTemporadas": [],
+          "clube": "Inglaterra"
+        },
+        {
+          "robloxId": "12108187949",
+          "username": "llalvees",
+          "displayName": "virgil_alv",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-0A210644BE029D66AAA1E7F477686232-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "CB",
           "funcao": "Titular",
           "estatisticas": {
             "goals": 0,
@@ -3245,6 +3263,24 @@
       "historicoTemporadas": [],
       "clube": "Inglaterra"
     },
+    "12108187949": {
+      "robloxId": "12108187949",
+      "username": "llalvees",
+      "displayName": "virgil_alv",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-0A210644BE029D66AAA1E7F477686232-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "CB",
+      "funcao": "Titular",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "historicoTemporadas": [],
+      "clube": "Inglaterra"
+    },
     "7160732314": {
       "robloxId": "7160732314",
       "username": "PACERO_FIEL",
@@ -4579,5 +4615,5 @@
       "clubes": 4
     }
   ],
-  "resultadosAtualizadosEm": "2026-12-20T00:56:20.372Z"
+  "resultadosAtualizadosEm": "2026-12-20T03:01:35.280Z"
 }
