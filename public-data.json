@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-19T22:12:17.202Z",
-  "atualizadoEm": "2026-12-20T17:58:49.670Z",
+  "atualizadoEm": "2026-12-20T17:59:51.369Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -2224,6 +2224,24 @@
           },
           "historicoTemporadas": [],
           "clube": "Alemanha"
+        },
+        {
+          "robloxId": "8264850732",
+          "username": "KAISER_MISTO567",
+          "displayName": "paozitu_W",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-543AD47C0DCB1F4DC92E40474546890D-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "GK",
+          "funcao": "Titular",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "historicoTemporadas": [],
+          "clube": "Alemanha"
         }
       ]
     },
@@ -4318,6 +4336,24 @@
       "historicoTemporadas": [],
       "clube": "Alemanha"
     },
+    "8264850732": {
+      "robloxId": "8264850732",
+      "username": "KAISER_MISTO567",
+      "displayName": "paozitu_W",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-543AD47C0DCB1F4DC92E40474546890D-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "GK",
+      "funcao": "Titular",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "historicoTemporadas": [],
+      "clube": "Alemanha"
+    },
     "11487935948": {
       "robloxId": "11487935948",
       "username": "bobadiIIa",
@@ -4806,5 +4842,5 @@
       "clubes": 4
     }
   ],
-  "resultadosAtualizadosEm": "2026-12-20T17:58:49.905Z"
+  "resultadosAtualizadosEm": "2026-12-20T17:59:51.586Z"
 }
