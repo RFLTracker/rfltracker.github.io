@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-19T22:12:17.202Z",
-  "atualizadoEm": "2026-12-20T05:16:09.478Z",
+  "atualizadoEm": "2026-12-20T12:51:12.700Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -2101,91 +2101,6 @@
         }
       ]
     },
-    "crocia": {
-      "nome": "Croácia",
-      "local": "",
-      "estadio": "Stadion Maksimir",
-      "jogos": [],
-      "manager": {
-        "username": "iKaunnix",
-        "displayName": "iKaunnix",
-        "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-7CF32FCC4A5F8E6F2FEA31EF7587AF99-Png/150/150/AvatarHeadshot/Png/noFilter"
-      },
-      "jogadores": [
-        {
-          "robloxId": "8124024661",
-          "username": "bisnaguinhonordeste",
-          "displayName": "Txzkk",
-          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-2B312DAE34610E2F6587C0B98CC7A060-Png/150/150/AvatarHeadshot/Png/noFilter",
-          "posicao": "B",
-          "funcao": "Reserva",
-          "estatisticas": {
-            "goals": 0,
-            "assists": 0,
-            "cleansheets": 0,
-            "motm": 0,
-            "mentions": 0,
-            "matches": 1
-          },
-          "historicoTemporadas": [],
-          "clube": "Croácia"
-        },
-        {
-          "robloxId": "12223474272",
-          "username": "19Yurta",
-          "displayName": "19Yurta",
-          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-7FC731F669826D19F5A62A6CE20A601E-Png/150/150/AvatarHeadshot/Png/noFilter",
-          "posicao": "MC",
-          "funcao": "Reserva",
-          "estatisticas": {
-            "goals": 0,
-            "assists": 0,
-            "cleansheets": 0,
-            "motm": 0,
-            "mentions": 0,
-            "matches": 1
-          },
-          "historicoTemporadas": [],
-          "clube": "Croácia"
-        },
-        {
-          "robloxId": "10905770639",
-          "username": "Cristopher_Falcao",
-          "displayName": "Christopher",
-          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-14B3AE859788AD6B706AFDBDDB6681A2-Png/150/150/AvatarHeadshot/Png/noFilter",
-          "posicao": "ATA",
-          "funcao": "Titular",
-          "estatisticas": {
-            "goals": 0,
-            "assists": 0,
-            "cleansheets": 0,
-            "motm": 0,
-            "mentions": 0,
-            "matches": 1
-          },
-          "historicoTemporadas": [],
-          "clube": "Croácia"
-        },
-        {
-          "robloxId": "4653083094",
-          "username": "finosenores1033",
-          "displayName": "H_maldad",
-          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-5F1A9F61537EB070C9FED2CCF42CB754-Png/150/150/AvatarHeadshot/Png/noFilter",
-          "posicao": "CB",
-          "funcao": "Titular",
-          "estatisticas": {
-            "goals": 0,
-            "assists": 0,
-            "cleansheets": 0,
-            "motm": 0,
-            "mentions": 0,
-            "matches": 1
-          },
-          "historicoTemporadas": [],
-          "clube": "Croácia"
-        }
-      ]
-    },
     "srvia": {
       "nome": "Sérvia",
       "local": "",
@@ -2252,6 +2167,18 @@
           "clube": "Sérvia"
         }
       ]
+    },
+    "noruega": {
+      "nome": "Noruega",
+      "local": "",
+      "estadio": "Ullevaal Stadion",
+      "jogos": [],
+      "manager": {
+        "username": "Enzo_reibaixado",
+        "displayName": "uio",
+        "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-0A10AC13B248C3CDA8A2EA0C9CC236B6-Png/150/150/AvatarHeadshot/Png/noFilter"
+      },
+      "jogadores": []
     }
   },
   "jogadores": {
@@ -4127,78 +4054,6 @@
       "historicoTemporadas": [],
       "clube": "Alemanha"
     },
-    "8124024661": {
-      "robloxId": "8124024661",
-      "username": "bisnaguinhonordeste",
-      "displayName": "Txzkk",
-      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-2B312DAE34610E2F6587C0B98CC7A060-Png/150/150/AvatarHeadshot/Png/noFilter",
-      "posicao": "B",
-      "funcao": "Reserva",
-      "estatisticas": {
-        "goals": 0,
-        "assists": 0,
-        "cleansheets": 0,
-        "motm": 0,
-        "mentions": 0,
-        "matches": 1
-      },
-      "historicoTemporadas": [],
-      "clube": "Croácia"
-    },
-    "12223474272": {
-      "robloxId": "12223474272",
-      "username": "19Yurta",
-      "displayName": "19Yurta",
-      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-7FC731F669826D19F5A62A6CE20A601E-Png/150/150/AvatarHeadshot/Png/noFilter",
-      "posicao": "MC",
-      "funcao": "Reserva",
-      "estatisticas": {
-        "goals": 0,
-        "assists": 0,
-        "cleansheets": 0,
-        "motm": 0,
-        "mentions": 0,
-        "matches": 1
-      },
-      "historicoTemporadas": [],
-      "clube": "Croácia"
-    },
-    "10905770639": {
-      "robloxId": "10905770639",
-      "username": "Cristopher_Falcao",
-      "displayName": "Christopher",
-      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-14B3AE859788AD6B706AFDBDDB6681A2-Png/150/150/AvatarHeadshot/Png/noFilter",
-      "posicao": "ATA",
-      "funcao": "Titular",
-      "estatisticas": {
-        "goals": 0,
-        "assists": 0,
-        "cleansheets": 0,
-        "motm": 0,
-        "mentions": 0,
-        "matches": 1
-      },
-      "historicoTemporadas": [],
-      "clube": "Croácia"
-    },
-    "4653083094": {
-      "robloxId": "4653083094",
-      "username": "finosenores1033",
-      "displayName": "H_maldad",
-      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-5F1A9F61537EB070C9FED2CCF42CB754-Png/150/150/AvatarHeadshot/Png/noFilter",
-      "posicao": "CB",
-      "funcao": "Titular",
-      "estatisticas": {
-        "goals": 0,
-        "assists": 0,
-        "cleansheets": 0,
-        "motm": 0,
-        "mentions": 0,
-        "matches": 1
-      },
-      "historicoTemporadas": [],
-      "clube": "Croácia"
-    },
     "11487935948": {
       "robloxId": "11487935948",
       "username": "bobadiIIa",
@@ -4687,5 +4542,5 @@
       "clubes": 4
     }
   ],
-  "resultadosAtualizadosEm": "2026-12-20T05:16:09.695Z"
+  "resultadosAtualizadosEm": "2026-12-20T12:51:12.963Z"
 }
