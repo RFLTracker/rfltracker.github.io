@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-19T22:12:17.202Z",
-  "atualizadoEm": "2026-12-20T19:10:31.343Z",
+  "atualizadoEm": "2026-12-20T19:26:03.071Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -2388,6 +2388,24 @@
           },
           "historicoTemporadas": [],
           "clube": "Noruega"
+        },
+        {
+          "robloxId": "12201466151",
+          "username": "geladeiraogoat",
+          "displayName": "gelado",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-02CBA0CE8215D77AF7777AD69F467E4C-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "gk",
+          "funcao": "Titular",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "historicoTemporadas": [],
+          "clube": "Noruega"
         }
       ]
     }
@@ -4516,6 +4534,24 @@
       },
       "historicoTemporadas": [],
       "clube": "Noruega"
+    },
+    "12201466151": {
+      "robloxId": "12201466151",
+      "username": "geladeiraogoat",
+      "displayName": "gelado",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-02CBA0CE8215D77AF7777AD69F467E4C-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "gk",
+      "funcao": "Titular",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "historicoTemporadas": [],
+      "clube": "Noruega"
     }
   },
   "partidas": [
@@ -4951,5 +4987,5 @@
       "clubes": 4
     }
   ],
-  "resultadosAtualizadosEm": "2026-12-20T19:10:31.481Z"
+  "resultadosAtualizadosEm": "2026-12-20T19:26:03.282Z"
 }
