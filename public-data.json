@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-19T22:12:17.202Z",
-  "atualizadoEm": "2026-12-20T15:02:03.724Z",
+  "atualizadoEm": "2026-12-20T15:13:00.098Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -813,6 +813,24 @@
           "displayName": "borelha",
           "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-8E7821B2B47069F1E539C661F3AA5150-Png/150/150/AvatarHeadshot/Png/noFilter",
           "posicao": "GK",
+          "funcao": "Titular",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "historicoTemporadas": [],
+          "clube": "Inglaterra"
+        },
+        {
+          "robloxId": "2391272471",
+          "username": "Gustavo_909070",
+          "displayName": "HenriMps",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-A7F3455EC4155573D2B3691A600CDA0E-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "CB",
           "funcao": "Titular",
           "estatisticas": {
             "goals": 0,
@@ -2752,6 +2770,24 @@
       },
       "historicoTemporadas": [],
       "clube": "Espanha"
+    },
+    "2391272471": {
+      "robloxId": "2391272471",
+      "username": "Gustavo_909070",
+      "displayName": "HenriMps",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-A7F3455EC4155573D2B3691A600CDA0E-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "CB",
+      "funcao": "Titular",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "historicoTemporadas": [],
+      "clube": "Inglaterra"
     },
     "2672242580": {
       "robloxId": "2672242580",
@@ -4771,5 +4807,5 @@
       "clubes": 4
     }
   ],
-  "resultadosAtualizadosEm": "2026-12-20T15:02:04.103Z"
+  "resultadosAtualizadosEm": "2026-12-20T15:13:00.393Z"
 }
