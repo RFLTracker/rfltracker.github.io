@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-19T22:12:17.202Z",
-  "atualizadoEm": "2026-12-20T12:51:47.688Z",
+  "atualizadoEm": "2026-12-20T13:22:09.711Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -2098,6 +2098,24 @@
           },
           "historicoTemporadas": [],
           "clube": "Alemanha"
+        },
+        {
+          "robloxId": "4799031637",
+          "username": "EdwardNewgate200303",
+          "displayName": "FarmadordeAuraMPS",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-8217D6A2E2CF16BA21FA2B37A486F709-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "Ataque",
+          "funcao": "Reserva",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "historicoTemporadas": [],
+          "clube": "Alemanha"
         }
       ]
     },
@@ -2177,6 +2195,18 @@
         "username": "Enzo_reibaixado",
         "displayName": "uio",
         "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-0A10AC13B248C3CDA8A2EA0C9CC236B6-Png/150/150/AvatarHeadshot/Png/noFilter"
+      },
+      "jogadores": []
+    },
+    "crocia": {
+      "nome": "Croácia",
+      "local": "",
+      "estadio": "Stadion Maksimir",
+      "jogos": [],
+      "manager": {
+        "username": "picanha_tcs",
+        "displayName": "Tred",
+        "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-A716BEF9C4C6843278E9F78C8CB5B931-Png/150/150/AvatarHeadshot/Png/noFilter"
       },
       "jogadores": []
     }
@@ -4054,6 +4084,24 @@
       "historicoTemporadas": [],
       "clube": "Alemanha"
     },
+    "4799031637": {
+      "robloxId": "4799031637",
+      "username": "EdwardNewgate200303",
+      "displayName": "FarmadordeAuraMPS",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-8217D6A2E2CF16BA21FA2B37A486F709-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "Ataque",
+      "funcao": "Reserva",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "historicoTemporadas": [],
+      "clube": "Alemanha"
+    },
     "11487935948": {
       "robloxId": "11487935948",
       "username": "bobadiIIa",
@@ -4542,5 +4590,5 @@
       "clubes": 4
     }
   ],
-  "resultadosAtualizadosEm": "2026-12-20T12:51:47.841Z"
+  "resultadosAtualizadosEm": "2026-12-20T13:22:09.927Z"
 }
