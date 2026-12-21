@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-19T22:12:17.202Z",
-  "atualizadoEm": "2026-12-21T19:35:35.899Z",
+  "atualizadoEm": "2026-12-21T19:44:10.965Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -842,109 +842,6 @@
           },
           "historicoTemporadas": [],
           "clube": "Inglaterra"
-        }
-      ]
-    },
-    "dinamarca": {
-      "nome": "Dinamarca",
-      "local": "",
-      "estadio": "Parken Stadium",
-      "jogos": [],
-      "manager": {
-        "username": "ANTHONY2002C",
-        "displayName": "mcotti",
-        "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-AD5B9A60E2A04DC7173FBD16E387F8FC-Png/150/150/AvatarHeadshot/Png/noFilter"
-      },
-      "jogadores": [
-        {
-          "robloxId": "7160732314",
-          "username": "PACERO_FIEL",
-          "displayName": "696",
-          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-F1F77A4F0E56B40B9F5DD5728F595310-Png/150/150/AvatarHeadshot/Png/noFilter",
-          "posicao": "sla",
-          "funcao": "Titular",
-          "estatisticas": {
-            "goals": 0,
-            "assists": 0,
-            "cleansheets": 0,
-            "motm": 0,
-            "mentions": 0,
-            "matches": 0
-          },
-          "historicoTemporadas": [],
-          "clube": "Dinamarca"
-        },
-        {
-          "robloxId": "12205496085",
-          "username": "m3nezez_tcs",
-          "displayName": "m3nezez_tcs",
-          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-7909B631C0345A5283AF358A2F328DF8-Png/150/150/AvatarHeadshot/Png/noFilter",
-          "posicao": "goleiro",
-          "funcao": "Titular",
-          "estatisticas": {
-            "goals": 0,
-            "assists": 0,
-            "cleansheets": 0,
-            "motm": 0,
-            "mentions": 0,
-            "matches": 0
-          },
-          "historicoTemporadas": [],
-          "clube": "Dinamarca"
-        },
-        {
-          "robloxId": "5051610562",
-          "username": "Joao_88715",
-          "displayName": "Joao_88715",
-          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-64061DC3C582DC015EB84B8E7EDAB379-Png/150/150/AvatarHeadshot/Png/noFilter",
-          "posicao": "zagueiro",
-          "funcao": "Titular",
-          "estatisticas": {
-            "goals": 0,
-            "assists": 0,
-            "cleansheets": 0,
-            "motm": 0,
-            "mentions": 0,
-            "matches": 0
-          },
-          "historicoTemporadas": [],
-          "clube": "Dinamarca"
-        },
-        {
-          "robloxId": "11725136222",
-          "username": "Wbotnpc",
-          "displayName": "Wbotnpc",
-          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-4A08C7551FCE2DEE2D59D72265501BF1-Png/150/150/AvatarHeadshot/Png/noFilter",
-          "posicao": "cb",
-          "funcao": "Titular",
-          "estatisticas": {
-            "goals": 0,
-            "assists": 0,
-            "cleansheets": 0,
-            "motm": 0,
-            "mentions": 0,
-            "matches": 0
-          },
-          "historicoTemporadas": [],
-          "clube": "Dinamarca"
-        },
-        {
-          "robloxId": "1820137688",
-          "username": "rosvestido",
-          "displayName": "ROBE",
-          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-9E8F1FB79B27CD4426BB0A89239EA10E-Png/150/150/AvatarHeadshot/Png/noFilter",
-          "posicao": "cb",
-          "funcao": "Titular",
-          "estatisticas": {
-            "goals": 0,
-            "assists": 0,
-            "cleansheets": 0,
-            "motm": 0,
-            "mentions": 0,
-            "matches": 0
-          },
-          "historicoTemporadas": [],
-          "clube": "Dinamarca"
         }
       ]
     },
@@ -2376,6 +2273,24 @@
           },
           "historicoTemporadas": [],
           "clube": "Romenia"
+        },
+        {
+          "robloxId": "1268802567",
+          "username": "mnypotjd",
+          "displayName": "D6STEON",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-FF2561D6E75A1C4C5AAE6748EB2C1408-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "cb",
+          "funcao": "Titular",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "historicoTemporadas": [],
+          "clube": "Romenia"
         }
       ]
     },
@@ -2646,6 +2561,24 @@
       "historicoTemporadas": [],
       "clube": "Turquia"
     },
+    "1268802567": {
+      "robloxId": "1268802567",
+      "username": "mnypotjd",
+      "displayName": "D6STEON",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-FF2561D6E75A1C4C5AAE6748EB2C1408-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "cb",
+      "funcao": "Titular",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "historicoTemporadas": [],
+      "clube": "Romenia"
+    },
     "1349732870": {
       "robloxId": "1349732870",
       "username": "felipebotaa",
@@ -2825,24 +2758,6 @@
       },
       "historicoTemporadas": [],
       "clube": "Portugal"
-    },
-    "1820137688": {
-      "robloxId": "1820137688",
-      "username": "rosvestido",
-      "displayName": "ROBE",
-      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-9E8F1FB79B27CD4426BB0A89239EA10E-Png/150/150/AvatarHeadshot/Png/noFilter",
-      "posicao": "cb",
-      "funcao": "Titular",
-      "estatisticas": {
-        "goals": 0,
-        "assists": 0,
-        "cleansheets": 0,
-        "motm": 0,
-        "mentions": 0,
-        "matches": 0
-      },
-      "historicoTemporadas": [],
-      "clube": "Dinamarca"
     },
     "1875299237": {
       "robloxId": "1875299237",
@@ -3689,78 +3604,6 @@
       },
       "historicoTemporadas": [],
       "clube": "Inglaterra"
-    },
-    "7160732314": {
-      "robloxId": "7160732314",
-      "username": "PACERO_FIEL",
-      "displayName": "696",
-      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-F1F77A4F0E56B40B9F5DD5728F595310-Png/150/150/AvatarHeadshot/Png/noFilter",
-      "posicao": "sla",
-      "funcao": "Titular",
-      "estatisticas": {
-        "goals": 0,
-        "assists": 0,
-        "cleansheets": 0,
-        "motm": 0,
-        "mentions": 0,
-        "matches": 0
-      },
-      "historicoTemporadas": [],
-      "clube": "Dinamarca"
-    },
-    "12205496085": {
-      "robloxId": "12205496085",
-      "username": "m3nezez_tcs",
-      "displayName": "m3nezez_tcs",
-      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-7909B631C0345A5283AF358A2F328DF8-Png/150/150/AvatarHeadshot/Png/noFilter",
-      "posicao": "goleiro",
-      "funcao": "Titular",
-      "estatisticas": {
-        "goals": 0,
-        "assists": 0,
-        "cleansheets": 0,
-        "motm": 0,
-        "mentions": 0,
-        "matches": 0
-      },
-      "historicoTemporadas": [],
-      "clube": "Dinamarca"
-    },
-    "5051610562": {
-      "robloxId": "5051610562",
-      "username": "Joao_88715",
-      "displayName": "Joao_88715",
-      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-64061DC3C582DC015EB84B8E7EDAB379-Png/150/150/AvatarHeadshot/Png/noFilter",
-      "posicao": "zagueiro",
-      "funcao": "Titular",
-      "estatisticas": {
-        "goals": 0,
-        "assists": 0,
-        "cleansheets": 0,
-        "motm": 0,
-        "mentions": 0,
-        "matches": 0
-      },
-      "historicoTemporadas": [],
-      "clube": "Dinamarca"
-    },
-    "11725136222": {
-      "robloxId": "11725136222",
-      "username": "Wbotnpc",
-      "displayName": "Wbotnpc",
-      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-4A08C7551FCE2DEE2D59D72265501BF1-Png/150/150/AvatarHeadshot/Png/noFilter",
-      "posicao": "cb",
-      "funcao": "Titular",
-      "estatisticas": {
-        "goals": 0,
-        "assists": 0,
-        "cleansheets": 0,
-        "motm": 0,
-        "mentions": 0,
-        "matches": 0
-      },
-      "historicoTemporadas": [],
-      "clube": "Dinamarca"
     },
     "10473283046": {
       "robloxId": "10473283046",
@@ -5096,5 +4939,5 @@
       "clubes": 4
     }
   ],
-  "resultadosAtualizadosEm": "2026-12-21T19:35:36.094Z"
+  "resultadosAtualizadosEm": "2026-12-21T19:44:11.178Z"
 }
