@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-19T22:12:17.202Z",
-  "atualizadoEm": "2026-12-21T02:30:24.293Z",
+  "atualizadoEm": "2026-12-21T02:38:42.838Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -2353,6 +2353,24 @@
           },
           "historicoTemporadas": [],
           "clube": "Croácia"
+        },
+        {
+          "robloxId": "5570253522",
+          "username": "Xx_AlucinnxX",
+          "displayName": "JvstinLivingInFrance",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-9D5C2C3FB3364877708DEE95371F2DDD-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "MC/CDM",
+          "funcao": "Reserva",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "historicoTemporadas": [],
+          "clube": "Croácia"
         }
       ]
     }
@@ -4445,6 +4463,24 @@
       },
       "historicoTemporadas": [],
       "clube": "Romenia"
+    },
+    "5570253522": {
+      "robloxId": "5570253522",
+      "username": "Xx_AlucinnxX",
+      "displayName": "JvstinLivingInFrance",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-9D5C2C3FB3364877708DEE95371F2DDD-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "MC/CDM",
+      "funcao": "Reserva",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "historicoTemporadas": [],
+      "clube": "Croácia"
     }
   },
   "partidas": [
@@ -4880,5 +4916,5 @@
       "clubes": 4
     }
   ],
-  "resultadosAtualizadosEm": "2026-12-21T02:30:24.596Z"
+  "resultadosAtualizadosEm": "2026-12-21T02:38:43.088Z"
 }
