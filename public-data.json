@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-19T22:12:17.202Z",
-  "atualizadoEm": "2026-12-21T00:52:37.187Z",
+  "atualizadoEm": "2026-12-21T01:03:17.398Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -2304,6 +2304,24 @@
           },
           "historicoTemporadas": [],
           "clube": "Romenia"
+        },
+        {
+          "robloxId": "2411394325",
+          "username": "Lorenzopro124466",
+          "displayName": "fenomenoblessedbygod",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-259B15FE6446D9BD48B5381B702ACB4D-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "ST",
+          "funcao": "Titular",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "historicoTemporadas": [],
+          "clube": "Romenia"
         }
       ]
     }
@@ -2812,6 +2830,24 @@
       },
       "historicoTemporadas": [],
       "clube": "Inglaterra"
+    },
+    "2411394325": {
+      "robloxId": "2411394325",
+      "username": "Lorenzopro124466",
+      "displayName": "fenomenoblessedbygod",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-259B15FE6446D9BD48B5381B702ACB4D-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "ST",
+      "funcao": "Titular",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "historicoTemporadas": [],
+      "clube": "Romenia"
     },
     "2672242580": {
       "robloxId": "2672242580",
@@ -4795,5 +4831,5 @@
       "clubes": 4
     }
   ],
-  "resultadosAtualizadosEm": "2026-12-21T00:52:37.386Z"
+  "resultadosAtualizadosEm": "2026-12-21T01:03:17.591Z"
 }
