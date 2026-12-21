@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-19T22:12:17.202Z",
-  "atualizadoEm": "2026-12-21T19:44:10.965Z",
+  "atualizadoEm": "2026-12-21T21:03:25.856Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -2116,6 +2116,24 @@
           },
           "historicoTemporadas": [],
           "clube": "Noruega"
+        },
+        {
+          "robloxId": "2034371103",
+          "username": "davi01rosa",
+          "displayName": "Needles",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-60AA64CD2137368DFC954948C17BF678-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "assistente manager",
+          "funcao": "Reserva",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "historicoTemporadas": [],
+          "clube": "Noruega"
         }
       ]
     },
@@ -2794,6 +2812,24 @@
       },
       "historicoTemporadas": [],
       "clube": "Inglaterra"
+    },
+    "2034371103": {
+      "robloxId": "2034371103",
+      "username": "davi01rosa",
+      "displayName": "Needles",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-60AA64CD2137368DFC954948C17BF678-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "assistente manager",
+      "funcao": "Reserva",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "historicoTemporadas": [],
+      "clube": "Noruega"
     },
     "2050985057": {
       "robloxId": "2050985057",
@@ -4939,5 +4975,5 @@
       "clubes": 4
     }
   ],
-  "resultadosAtualizadosEm": "2026-12-21T19:44:11.178Z"
+  "resultadosAtualizadosEm": "2026-12-21T21:03:26.085Z"
 }
