@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-19T22:12:17.202Z",
-  "atualizadoEm": "2026-12-21T16:22:58.384Z",
+  "atualizadoEm": "2026-12-21T19:35:35.899Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -2443,6 +2443,24 @@
           },
           "historicoTemporadas": [],
           "clube": "Croácia"
+        },
+        {
+          "robloxId": "8176143000",
+          "username": "tangerina_neyma",
+          "displayName": "tange",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-AA607E393FF70CA383120E14BC2C51ED-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "cdm",
+          "funcao": "Titular",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "historicoTemporadas": [],
+          "clube": "Croácia"
         }
       ]
     }
@@ -4625,6 +4643,24 @@
       },
       "historicoTemporadas": [],
       "clube": "Croácia"
+    },
+    "8176143000": {
+      "robloxId": "8176143000",
+      "username": "tangerina_neyma",
+      "displayName": "tange",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-AA607E393FF70CA383120E14BC2C51ED-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "cdm",
+      "funcao": "Titular",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "historicoTemporadas": [],
+      "clube": "Croácia"
     }
   },
   "partidas": [
@@ -5060,5 +5096,5 @@
       "clubes": 4
     }
   ],
-  "resultadosAtualizadosEm": "2026-12-21T16:22:58.595Z"
+  "resultadosAtualizadosEm": "2026-12-21T19:35:36.094Z"
 }
