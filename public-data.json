@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-19T22:12:17.202Z",
-  "atualizadoEm": "2026-12-20T22:29:47.215Z",
+  "atualizadoEm": "2026-12-21T00:09:57.536Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -1527,199 +1527,6 @@
         }
       ]
     },
-    "romnia": {
-      "nome": "Romênia",
-      "local": "",
-      "estadio": "",
-      "jogos": [],
-      "manager": {
-        "username": "jwjdjahdbs",
-        "displayName": "Mega",
-        "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-32C4F9DC1EF00AB0DF55C3D6E01E8AA2-Png/150/150/AvatarHeadshot/Png/noFilter"
-      },
-      "jogadores": [
-        {
-          "robloxId": "3763348754",
-          "username": "CAIOVEIGA5",
-          "displayName": "Caiomelhorcbdotcs",
-          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-538B278AF1B886CC673F65A75370B8BD-Png/150/150/AvatarHeadshot/Png/noFilter",
-          "posicao": "cb",
-          "funcao": "Titular",
-          "estatisticas": {
-            "goals": 0,
-            "assists": 0,
-            "cleansheets": 0,
-            "motm": 0,
-            "mentions": 0,
-            "matches": 0
-          },
-          "historicoTemporadas": [],
-          "clube": "Romênia"
-        },
-        {
-          "robloxId": "5013928326",
-          "username": "shandog774",
-          "displayName": "Muka",
-          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-D681990A87AA800E4A98E771C84F42C8-Png/150/150/AvatarHeadshot/Png/noFilter",
-          "posicao": "Mc",
-          "funcao": "Titular",
-          "estatisticas": {
-            "goals": 0,
-            "assists": 0,
-            "cleansheets": 0,
-            "motm": 0,
-            "mentions": 0,
-            "matches": 0
-          },
-          "historicoTemporadas": [],
-          "clube": "Romênia"
-        },
-        {
-          "robloxId": "3068032903",
-          "username": "Daviveigalucas96",
-          "displayName": "Daviveigalucas96",
-          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-4E805B09898DD3623623D7EE828F49A8-Png/150/150/AvatarHeadshot/Png/noFilter",
-          "posicao": "Pd",
-          "funcao": "Titular",
-          "estatisticas": {
-            "goals": 0,
-            "assists": 0,
-            "cleansheets": 0,
-            "motm": 0,
-            "mentions": 0,
-            "matches": 0
-          },
-          "historicoTemporadas": [],
-          "clube": "Romênia"
-        },
-        {
-          "robloxId": "12177125896",
-          "username": "hvxcore",
-          "displayName": "hvxcore",
-          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-E5571F575EEA8686C2F8ABA316655976-Png/150/150/AvatarHeadshot/Png/noFilter",
-          "posicao": "cb",
-          "funcao": "Titular",
-          "estatisticas": {
-            "goals": 0,
-            "assists": 0,
-            "cleansheets": 0,
-            "motm": 0,
-            "mentions": 0,
-            "matches": 0
-          },
-          "historicoTemporadas": [],
-          "clube": "Romênia"
-        },
-        {
-          "robloxId": "4749919383",
-          "username": "rip_leo0183",
-          "displayName": "UDummy",
-          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-2BEC6DB9AAB65D044BBDD10616426016-Png/150/150/AvatarHeadshot/Png/noFilter",
-          "posicao": "cb",
-          "funcao": "Titular",
-          "estatisticas": {
-            "goals": 0,
-            "assists": 0,
-            "cleansheets": 0,
-            "motm": 0,
-            "mentions": 0,
-            "matches": 0
-          },
-          "historicoTemporadas": [],
-          "clube": "Romênia"
-        },
-        {
-          "robloxId": "4375439533",
-          "username": "Bananadoce162gotoso",
-          "displayName": "Unknown",
-          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-B698A11EC2279670D528305FCE1A8EFB-Png/150/150/AvatarHeadshot/Png/noFilter",
-          "posicao": "gk",
-          "funcao": "Titular",
-          "estatisticas": {
-            "goals": 0,
-            "assists": 0,
-            "cleansheets": 0,
-            "motm": 0,
-            "mentions": 0,
-            "matches": 0
-          },
-          "historicoTemporadas": [],
-          "clube": "Romênia"
-        },
-        {
-          "robloxId": "9534789642",
-          "username": "tharles818",
-          "displayName": "tharles_dj",
-          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-2E516D83578B3278098CB41583707842-Png/150/150/AvatarHeadshot/Png/noFilter",
-          "posicao": "cb",
-          "funcao": "Reserva",
-          "estatisticas": {
-            "goals": 0,
-            "assists": 0,
-            "cleansheets": 0,
-            "motm": 0,
-            "mentions": 0,
-            "matches": 0
-          },
-          "historicoTemporadas": [],
-          "clube": "Romênia"
-        },
-        {
-          "robloxId": "5849613177",
-          "username": "Sasuke375e",
-          "displayName": "BORUTINHO",
-          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-E464DA2CBA6DB841637F27903909700D-Png/150/150/AvatarHeadshot/Png/noFilter",
-          "posicao": "cb",
-          "funcao": "Titular",
-          "estatisticas": {
-            "goals": 0,
-            "assists": 0,
-            "cleansheets": 0,
-            "motm": 0,
-            "mentions": 0,
-            "matches": 0
-          },
-          "historicoTemporadas": [],
-          "clube": "Romênia"
-        },
-        {
-          "robloxId": "7840207255",
-          "username": "plagghost",
-          "displayName": "Plag",
-          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-AE5018E351B20A1CB09F4893B3684D25-Png/150/150/AvatarHeadshot/Png/noFilter",
-          "posicao": "mc",
-          "funcao": "Titular",
-          "estatisticas": {
-            "goals": 0,
-            "assists": 0,
-            "cleansheets": 0,
-            "motm": 0,
-            "mentions": 0,
-            "matches": 0
-          },
-          "historicoTemporadas": [],
-          "clube": "Romênia"
-        },
-        {
-          "robloxId": "10818123737",
-          "username": "Rav3n_H3ro95",
-          "displayName": "Jm_dograu",
-          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-443BD6802E0D35E134C351743C5EB920-Png/150/150/AvatarHeadshot/Png/noFilter",
-          "posicao": "Meio-campo",
-          "funcao": "Titular",
-          "estatisticas": {
-            "goals": 0,
-            "assists": 0,
-            "cleansheets": 0,
-            "motm": 0,
-            "mentions": 0,
-            "matches": 0
-          },
-          "historicoTemporadas": [],
-          "clube": "Romênia"
-        }
-      ]
-    },
     "frana": {
       "nome": "França",
       "local": "",
@@ -2414,6 +2221,37 @@
           "clube": "Noruega"
         }
       ]
+    },
+    "romenia": {
+      "nome": "Romenia",
+      "local": "",
+      "estadio": "",
+      "jogos": [],
+      "manager": {
+        "username": "LockSideAnimator",
+        "displayName": "LockSideAnimator",
+        "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-121A5FB7FD3DA8C27FF142A048671904-Png/150/150/AvatarHeadshot/Png/noFilter"
+      },
+      "jogadores": [
+        {
+          "robloxId": "9851637569",
+          "username": "Zezinhocontarev",
+          "displayName": "Santos",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-4551CDB5756B8DCC08C5B9460B8265F2-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "gk",
+          "funcao": "Titular",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "historicoTemporadas": [],
+          "clube": "Romenia"
+        }
+      ]
     }
   },
   "jogadores": {
@@ -2993,24 +2831,6 @@
       "historicoTemporadas": [],
       "clube": "Alemanha"
     },
-    "3068032903": {
-      "robloxId": "3068032903",
-      "username": "Daviveigalucas96",
-      "displayName": "Daviveigalucas96",
-      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-4E805B09898DD3623623D7EE828F49A8-Png/150/150/AvatarHeadshot/Png/noFilter",
-      "posicao": "Pd",
-      "funcao": "Titular",
-      "estatisticas": {
-        "goals": 0,
-        "assists": 0,
-        "cleansheets": 0,
-        "motm": 0,
-        "mentions": 0,
-        "matches": 0
-      },
-      "historicoTemporadas": [],
-      "clube": "Romênia"
-    },
     "3203453773": {
       "robloxId": "3203453773",
       "username": "rickprogames00",
@@ -3118,24 +2938,6 @@
       },
       "historicoTemporadas": [],
       "clube": "França"
-    },
-    "3763348754": {
-      "robloxId": "3763348754",
-      "username": "CAIOVEIGA5",
-      "displayName": "Caiomelhorcbdotcs",
-      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-538B278AF1B886CC673F65A75370B8BD-Png/150/150/AvatarHeadshot/Png/noFilter",
-      "posicao": "cb",
-      "funcao": "Titular",
-      "estatisticas": {
-        "goals": 0,
-        "assists": 0,
-        "cleansheets": 0,
-        "motm": 0,
-        "mentions": 0,
-        "matches": 0
-      },
-      "historicoTemporadas": [],
-      "clube": "Romênia"
     },
     "4119732858": {
       "robloxId": "4119732858",
@@ -4037,150 +3839,6 @@
       "historicoTemporadas": [],
       "clube": "Espanha"
     },
-    "5013928326": {
-      "robloxId": "5013928326",
-      "username": "shandog774",
-      "displayName": "Muka",
-      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-D681990A87AA800E4A98E771C84F42C8-Png/150/150/AvatarHeadshot/Png/noFilter",
-      "posicao": "Mc",
-      "funcao": "Titular",
-      "estatisticas": {
-        "goals": 0,
-        "assists": 0,
-        "cleansheets": 0,
-        "motm": 0,
-        "mentions": 0,
-        "matches": 0
-      },
-      "historicoTemporadas": [],
-      "clube": "Romênia"
-    },
-    "12177125896": {
-      "robloxId": "12177125896",
-      "username": "hvxcore",
-      "displayName": "hvxcore",
-      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-E5571F575EEA8686C2F8ABA316655976-Png/150/150/AvatarHeadshot/Png/noFilter",
-      "posicao": "cb",
-      "funcao": "Titular",
-      "estatisticas": {
-        "goals": 0,
-        "assists": 0,
-        "cleansheets": 0,
-        "motm": 0,
-        "mentions": 0,
-        "matches": 0
-      },
-      "historicoTemporadas": [],
-      "clube": "Romênia"
-    },
-    "4749919383": {
-      "robloxId": "4749919383",
-      "username": "rip_leo0183",
-      "displayName": "UDummy",
-      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-2BEC6DB9AAB65D044BBDD10616426016-Png/150/150/AvatarHeadshot/Png/noFilter",
-      "posicao": "cb",
-      "funcao": "Titular",
-      "estatisticas": {
-        "goals": 0,
-        "assists": 0,
-        "cleansheets": 0,
-        "motm": 0,
-        "mentions": 0,
-        "matches": 0
-      },
-      "historicoTemporadas": [],
-      "clube": "Romênia"
-    },
-    "4375439533": {
-      "robloxId": "4375439533",
-      "username": "Bananadoce162gotoso",
-      "displayName": "Unknown",
-      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-B698A11EC2279670D528305FCE1A8EFB-Png/150/150/AvatarHeadshot/Png/noFilter",
-      "posicao": "gk",
-      "funcao": "Titular",
-      "estatisticas": {
-        "goals": 0,
-        "assists": 0,
-        "cleansheets": 0,
-        "motm": 0,
-        "mentions": 0,
-        "matches": 0
-      },
-      "historicoTemporadas": [],
-      "clube": "Romênia"
-    },
-    "9534789642": {
-      "robloxId": "9534789642",
-      "username": "tharles818",
-      "displayName": "tharles_dj",
-      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-2E516D83578B3278098CB41583707842-Png/150/150/AvatarHeadshot/Png/noFilter",
-      "posicao": "cb",
-      "funcao": "Reserva",
-      "estatisticas": {
-        "goals": 0,
-        "assists": 0,
-        "cleansheets": 0,
-        "motm": 0,
-        "mentions": 0,
-        "matches": 0
-      },
-      "historicoTemporadas": [],
-      "clube": "Romênia"
-    },
-    "5849613177": {
-      "robloxId": "5849613177",
-      "username": "Sasuke375e",
-      "displayName": "BORUTINHO",
-      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-E464DA2CBA6DB841637F27903909700D-Png/150/150/AvatarHeadshot/Png/noFilter",
-      "posicao": "cb",
-      "funcao": "Titular",
-      "estatisticas": {
-        "goals": 0,
-        "assists": 0,
-        "cleansheets": 0,
-        "motm": 0,
-        "mentions": 0,
-        "matches": 0
-      },
-      "historicoTemporadas": [],
-      "clube": "Romênia"
-    },
-    "7840207255": {
-      "robloxId": "7840207255",
-      "username": "plagghost",
-      "displayName": "Plag",
-      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-AE5018E351B20A1CB09F4893B3684D25-Png/150/150/AvatarHeadshot/Png/noFilter",
-      "posicao": "mc",
-      "funcao": "Titular",
-      "estatisticas": {
-        "goals": 0,
-        "assists": 0,
-        "cleansheets": 0,
-        "motm": 0,
-        "mentions": 0,
-        "matches": 0
-      },
-      "historicoTemporadas": [],
-      "clube": "Romênia"
-    },
-    "10818123737": {
-      "robloxId": "10818123737",
-      "username": "Rav3n_H3ro95",
-      "displayName": "Jm_dograu",
-      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-443BD6802E0D35E134C351743C5EB920-Png/150/150/AvatarHeadshot/Png/noFilter",
-      "posicao": "Meio-campo",
-      "funcao": "Titular",
-      "estatisticas": {
-        "goals": 0,
-        "assists": 0,
-        "cleansheets": 0,
-        "motm": 0,
-        "mentions": 0,
-        "matches": 0
-      },
-      "historicoTemporadas": [],
-      "clube": "Romênia"
-    },
     "5212896725": {
       "robloxId": "5212896725",
       "username": "batatamuybueno",
@@ -4576,6 +4234,24 @@
       },
       "historicoTemporadas": [],
       "clube": "Noruega"
+    },
+    "9851637569": {
+      "robloxId": "9851637569",
+      "username": "Zezinhocontarev",
+      "displayName": "Santos",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-4551CDB5756B8DCC08C5B9460B8265F2-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "gk",
+      "funcao": "Titular",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "historicoTemporadas": [],
+      "clube": "Romenia"
     }
   },
   "partidas": [
@@ -5011,5 +4687,5 @@
       "clubes": 4
     }
   ],
-  "resultadosAtualizadosEm": "2026-12-20T22:29:47.427Z"
+  "resultadosAtualizadosEm": "2026-12-21T00:09:57.754Z"
 }
