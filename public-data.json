@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-19T22:12:17.202Z",
-  "atualizadoEm": "2026-12-21T00:09:57.536Z",
+  "atualizadoEm": "2026-12-21T00:32:01.893Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -2250,6 +2250,24 @@
           },
           "historicoTemporadas": [],
           "clube": "Romenia"
+        },
+        {
+          "robloxId": "11305710829",
+          "username": "ZyvenCf",
+          "displayName": "ZyvenCf",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-76851F1050948929C8FA9F4E5540059E-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "ST",
+          "funcao": "Titular",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "historicoTemporadas": [],
+          "clube": "Romenia"
         }
       ]
     }
@@ -4252,6 +4270,24 @@
       },
       "historicoTemporadas": [],
       "clube": "Romenia"
+    },
+    "11305710829": {
+      "robloxId": "11305710829",
+      "username": "ZyvenCf",
+      "displayName": "ZyvenCf",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-76851F1050948929C8FA9F4E5540059E-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "ST",
+      "funcao": "Titular",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "historicoTemporadas": [],
+      "clube": "Romenia"
     }
   },
   "partidas": [
@@ -4687,5 +4723,5 @@
       "clubes": 4
     }
   ],
-  "resultadosAtualizadosEm": "2026-12-21T00:09:57.754Z"
+  "resultadosAtualizadosEm": "2026-12-21T00:32:02.158Z"
 }
