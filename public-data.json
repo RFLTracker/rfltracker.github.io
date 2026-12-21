@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-19T22:12:17.202Z",
-  "atualizadoEm": "2026-12-21T16:15:36.570Z",
+  "atualizadoEm": "2026-12-21T16:22:58.384Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -2358,6 +2358,24 @@
           },
           "historicoTemporadas": [],
           "clube": "Romenia"
+        },
+        {
+          "robloxId": "10874225892",
+          "username": "Duott_ysx2",
+          "displayName": "Duott_ysx2",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-E2953E1035B1C014F85B16701173186A-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "gk",
+          "funcao": "Titular",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "historicoTemporadas": [],
+          "clube": "Romenia"
         }
       ]
     },
@@ -4554,6 +4572,24 @@
       "historicoTemporadas": [],
       "clube": "Romenia"
     },
+    "10874225892": {
+      "robloxId": "10874225892",
+      "username": "Duott_ysx2",
+      "displayName": "Duott_ysx2",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-E2953E1035B1C014F85B16701173186A-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "gk",
+      "funcao": "Titular",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "historicoTemporadas": [],
+      "clube": "Romenia"
+    },
     "5570253522": {
       "robloxId": "5570253522",
       "username": "Xx_AlucinnxX",
@@ -5024,5 +5060,5 @@
       "clubes": 4
     }
   ],
-  "resultadosAtualizadosEm": "2026-12-21T16:15:36.828Z"
+  "resultadosAtualizadosEm": "2026-12-21T16:22:58.595Z"
 }
