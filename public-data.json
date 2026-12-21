@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-19T22:12:17.202Z",
-  "atualizadoEm": "2026-12-21T01:03:17.398Z",
+  "atualizadoEm": "2026-12-21T02:30:24.293Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -2324,6 +2324,37 @@
           "clube": "Romenia"
         }
       ]
+    },
+    "crocia": {
+      "nome": "Croácia",
+      "local": "",
+      "estadio": "Stadion Maksimir",
+      "jogos": [],
+      "manager": {
+        "username": "malitzmx",
+        "displayName": "14vandaval",
+        "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-130714F0CEE7438C81FD63C36C045180-Png/150/150/AvatarHeadshot/Png/noFilter"
+      },
+      "jogadores": [
+        {
+          "robloxId": "2994915498",
+          "username": "PEDROCAS_KSKSK",
+          "displayName": "royal_7",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-CF1058C3F4B52937F91D876C0BED6459-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "CB",
+          "funcao": "Reserva",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "historicoTemporadas": [],
+          "clube": "Croácia"
+        }
+      ]
     }
   },
   "jogadores": {
@@ -2902,6 +2933,24 @@
       },
       "historicoTemporadas": [],
       "clube": "Hungria"
+    },
+    "2994915498": {
+      "robloxId": "2994915498",
+      "username": "PEDROCAS_KSKSK",
+      "displayName": "royal_7",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-CF1058C3F4B52937F91D876C0BED6459-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "CB",
+      "funcao": "Reserva",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "historicoTemporadas": [],
+      "clube": "Croácia"
     },
     "3014421036": {
       "robloxId": "3014421036",
@@ -4831,5 +4880,5 @@
       "clubes": 4
     }
   ],
-  "resultadosAtualizadosEm": "2026-12-21T01:03:17.591Z"
+  "resultadosAtualizadosEm": "2026-12-21T02:30:24.596Z"
 }
