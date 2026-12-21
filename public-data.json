@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-19T22:12:17.202Z",
-  "atualizadoEm": "2026-12-21T02:42:48.417Z",
+  "atualizadoEm": "2026-12-21T16:12:46.484Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -2322,6 +2322,24 @@
           },
           "historicoTemporadas": [],
           "clube": "Romenia"
+        },
+        {
+          "robloxId": "3923267778",
+          "username": "SDVffhaxjoao",
+          "displayName": "SDV_LovePrss",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-F26985519B4865E27EC1FD36071F181C-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "ST",
+          "funcao": "Titular",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "historicoTemporadas": [],
+          "clube": "Romenia"
         }
       ]
     },
@@ -3131,6 +3149,24 @@
       },
       "historicoTemporadas": [],
       "clube": "França"
+    },
+    "3923267778": {
+      "robloxId": "3923267778",
+      "username": "SDVffhaxjoao",
+      "displayName": "SDV_LovePrss",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-F26985519B4865E27EC1FD36071F181C-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "ST",
+      "funcao": "Titular",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "historicoTemporadas": [],
+      "clube": "Romenia"
     },
     "4119732858": {
       "robloxId": "4119732858",
@@ -4952,5 +4988,5 @@
       "clubes": 4
     }
   ],
-  "resultadosAtualizadosEm": "2026-12-21T02:42:48.620Z"
+  "resultadosAtualizadosEm": "2026-12-21T16:12:46.731Z"
 }
