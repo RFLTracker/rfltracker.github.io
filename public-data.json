@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-19T22:12:17.202Z",
-  "atualizadoEm": "2026-12-21T21:03:25.856Z",
+  "atualizadoEm": "2026-12-21T22:11:44.553Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -2309,6 +2309,24 @@
           },
           "historicoTemporadas": [],
           "clube": "Romenia"
+        },
+        {
+          "robloxId": "1416166535",
+          "username": "UN53513349",
+          "displayName": "Ninja",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-15968FF68B3565196E6DF8FDBA5CB2DB-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "cb",
+          "funcao": "Titular",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "historicoTemporadas": [],
+          "clube": "Romenia"
         }
       ]
     },
@@ -2614,6 +2632,24 @@
       },
       "historicoTemporadas": [],
       "clube": "Portugal"
+    },
+    "1416166535": {
+      "robloxId": "1416166535",
+      "username": "UN53513349",
+      "displayName": "Ninja",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-15968FF68B3565196E6DF8FDBA5CB2DB-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "cb",
+      "funcao": "Titular",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "historicoTemporadas": [],
+      "clube": "Romenia"
     },
     "1470031462": {
       "robloxId": "1470031462",
@@ -4975,5 +5011,5 @@
       "clubes": 4
     }
   ],
-  "resultadosAtualizadosEm": "2026-12-21T21:03:26.085Z"
+  "resultadosAtualizadosEm": "2026-12-21T22:11:44.752Z"
 }
