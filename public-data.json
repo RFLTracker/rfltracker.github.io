@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-22T10:35:51.396Z",
-  "atualizadoEm": "2026-12-22T10:35:55.098Z",
+  "atualizadoEm": "2026-12-22T17:55:05.219Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -1424,163 +1424,6 @@
         }
       ]
     },
-    "frana": {
-      "nome": "França",
-      "local": "",
-      "estadio": "",
-      "jogos": [],
-      "manager": {
-        "username": "SadXuerliX",
-        "displayName": "Sad",
-        "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-860CAA750C2AB2E98B4F4F1E43689AD7-Png/150/150/AvatarHeadshot/Png/noFilter"
-      },
-      "jogadores": [
-        {
-          "robloxId": "2366678268",
-          "username": "Vtblegalsupremo1",
-          "displayName": "Vtb",
-          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-98D3EA828261E5C00BF8E006E43AAC37-Png/150/150/AvatarHeadshot/Png/noFilter",
-          "posicao": "gk",
-          "funcao": "Reserva",
-          "estatisticas": {
-            "goals": 0,
-            "assists": 0,
-            "cleansheets": 0,
-            "motm": 0,
-            "mentions": 0,
-            "matches": 0
-          },
-          "historicoTemporadas": [],
-          "clube": "França"
-        },
-        {
-          "robloxId": "1532352835",
-          "username": "zaque2653",
-          "displayName": "arthurzx",
-          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-C22D6E805AD085F88719EAF5B84986CB-Png/150/150/AvatarHeadshot/Png/noFilter",
-          "posicao": "cb,mc,st",
-          "funcao": "Titular",
-          "estatisticas": {
-            "goals": 0,
-            "assists": 0,
-            "cleansheets": 0,
-            "motm": 0,
-            "mentions": 0,
-            "matches": 1
-          },
-          "historicoTemporadas": [],
-          "clube": "França"
-        },
-        {
-          "robloxId": "3678943757",
-          "username": "Pedro157254",
-          "displayName": "Alberto",
-          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-37A1CED276E263335498E19F6464793A-Png/150/150/AvatarHeadshot/Png/noFilter",
-          "posicao": "cb",
-          "funcao": "Titular",
-          "estatisticas": {
-            "goals": 0,
-            "assists": 0,
-            "cleansheets": 0,
-            "motm": 0,
-            "mentions": 0,
-            "matches": 1
-          },
-          "historicoTemporadas": [],
-          "clube": "França"
-        },
-        {
-          "robloxId": "22912486",
-          "username": "1111shadow",
-          "displayName": "shadow",
-          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-26C4C872ED2C42DCF38F27CCE2B6CA57-Png/150/150/AvatarHeadshot/Png/noFilter",
-          "posicao": "st",
-          "funcao": "Titular",
-          "estatisticas": {
-            "goals": 0,
-            "assists": 0,
-            "cleansheets": 0,
-            "motm": 0,
-            "mentions": 0,
-            "matches": 0
-          },
-          "historicoTemporadas": [],
-          "clube": "França"
-        },
-        {
-          "robloxId": "3411762692",
-          "username": "geovanni9101",
-          "displayName": "Sattz7x",
-          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-ED27FE406740F8DFE777DD8F0B29FB29-Png/150/150/AvatarHeadshot/Png/noFilter",
-          "posicao": "Cb",
-          "funcao": "Reserva",
-          "estatisticas": {
-            "goals": 0,
-            "assists": 0,
-            "cleansheets": 0,
-            "motm": 0,
-            "mentions": 0,
-            "matches": 1
-          },
-          "historicoTemporadas": [],
-          "clube": "França"
-        },
-        {
-          "robloxId": "5212896725",
-          "username": "batatamuybueno",
-          "displayName": "batatamuybueno",
-          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-85411671ADEF2BEC607D33D0ECCBD94B-Png/150/150/AvatarHeadshot/Png/noFilter",
-          "posicao": "cb",
-          "funcao": "Reserva",
-          "estatisticas": {
-            "goals": 0,
-            "assists": 0,
-            "cleansheets": 0,
-            "motm": 0,
-            "mentions": 0,
-            "matches": 0
-          },
-          "historicoTemporadas": [],
-          "clube": "França"
-        },
-        {
-          "robloxId": "10369252689",
-          "username": "zeryzxxxx",
-          "displayName": "kapeta",
-          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-08A752C84743784C67AC56D929F6B86B-Png/150/150/AvatarHeadshot/Png/noFilter",
-          "posicao": "cb,mc,st",
-          "funcao": "Titular",
-          "estatisticas": {
-            "goals": 0,
-            "assists": 0,
-            "cleansheets": 0,
-            "motm": 0,
-            "mentions": 0,
-            "matches": 0
-          },
-          "historicoTemporadas": [],
-          "clube": "França"
-        },
-        {
-          "robloxId": "8171575927",
-          "username": "stormzadazxc",
-          "displayName": "twister",
-          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-80D4DC3D29A41435AD1D2913FA2FD6BD-Png/150/150/AvatarHeadshot/Png/noFilter",
-          "posicao": "cb,mc,st",
-          "funcao": "Titular",
-          "estatisticas": {
-            "goals": 0,
-            "assists": 0,
-            "cleansheets": 0,
-            "motm": 0,
-            "mentions": 0,
-            "matches": 1
-          },
-          "historicoTemporadas": [],
-          "clube": "França"
-        }
-      ]
-    },
     "hungria": {
       "nome": "Hungria",
       "local": "",
@@ -2450,27 +2293,40 @@
           "clube": "Croácia"
         }
       ]
+    },
+    "dinamarca": {
+      "nome": "Dinamarca",
+      "local": "",
+      "estadio": "Parken Stadium",
+      "jogos": [],
+      "manager": {
+        "username": "7Bruceli",
+        "displayName": "7Bruce",
+        "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-736FE785124E33A181E084A37E06CCF6-Png/150/150/AvatarHeadshot/Png/noFilter"
+      },
+      "jogadores": [
+        {
+          "robloxId": "11229514443",
+          "username": "XenoXiX_19",
+          "displayName": "ImmortalS4ndy",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-4DAB974A85256789D9B9115C6976181F-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "mc",
+          "funcao": "Titular",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "historicoTemporadas": [],
+          "clube": "Dinamarca"
+        }
+      ]
     }
   },
   "jogadores": {
-    "22912486": {
-      "robloxId": "22912486",
-      "username": "1111shadow",
-      "displayName": "shadow",
-      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-26C4C872ED2C42DCF38F27CCE2B6CA57-Png/150/150/AvatarHeadshot/Png/noFilter",
-      "posicao": "st",
-      "funcao": "Titular",
-      "estatisticas": {
-        "goals": 0,
-        "assists": 0,
-        "cleansheets": 0,
-        "motm": 0,
-        "mentions": 0,
-        "matches": 0
-      },
-      "historicoTemporadas": [],
-      "clube": "França"
-    },
     "244879256": {
       "robloxId": "244879256",
       "username": "arnodio",
@@ -2741,24 +2597,6 @@
       "historicoTemporadas": [],
       "clube": "Suécia"
     },
-    "1532352835": {
-      "robloxId": "1532352835",
-      "username": "zaque2653",
-      "displayName": "arthurzx",
-      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-C22D6E805AD085F88719EAF5B84986CB-Png/150/150/AvatarHeadshot/Png/noFilter",
-      "posicao": "cb,mc,st",
-      "funcao": "Titular",
-      "estatisticas": {
-        "goals": 0,
-        "assists": 0,
-        "cleansheets": 0,
-        "motm": 0,
-        "mentions": 0,
-        "matches": 1
-      },
-      "historicoTemporadas": [],
-      "clube": "França"
-    },
     "1602328988": {
       "robloxId": "1602328988",
       "username": "capeloo354",
@@ -2956,24 +2794,6 @@
       },
       "historicoTemporadas": [],
       "clube": "Alemanha"
-    },
-    "2366678268": {
-      "robloxId": "2366678268",
-      "username": "Vtblegalsupremo1",
-      "displayName": "Vtb",
-      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-98D3EA828261E5C00BF8E006E43AAC37-Png/150/150/AvatarHeadshot/Png/noFilter",
-      "posicao": "gk",
-      "funcao": "Reserva",
-      "estatisticas": {
-        "goals": 0,
-        "assists": 0,
-        "cleansheets": 0,
-        "motm": 0,
-        "mentions": 0,
-        "matches": 0
-      },
-      "historicoTemporadas": [],
-      "clube": "França"
     },
     "2375499125": {
       "robloxId": "2375499125",
@@ -3173,24 +2993,6 @@
       "historicoTemporadas": [],
       "clube": "Itália"
     },
-    "3411762692": {
-      "robloxId": "3411762692",
-      "username": "geovanni9101",
-      "displayName": "Sattz7x",
-      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-ED27FE406740F8DFE777DD8F0B29FB29-Png/150/150/AvatarHeadshot/Png/noFilter",
-      "posicao": "Cb",
-      "funcao": "Reserva",
-      "estatisticas": {
-        "goals": 0,
-        "assists": 0,
-        "cleansheets": 0,
-        "motm": 0,
-        "mentions": 0,
-        "matches": 1
-      },
-      "historicoTemporadas": [],
-      "clube": "França"
-    },
     "3479361583": {
       "robloxId": "3479361583",
       "username": "MRT_Noob9",
@@ -3226,24 +3028,6 @@
       },
       "historicoTemporadas": [],
       "clube": "Hungria"
-    },
-    "3678943757": {
-      "robloxId": "3678943757",
-      "username": "Pedro157254",
-      "displayName": "Alberto",
-      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-37A1CED276E263335498E19F6464793A-Png/150/150/AvatarHeadshot/Png/noFilter",
-      "posicao": "cb",
-      "funcao": "Titular",
-      "estatisticas": {
-        "goals": 0,
-        "assists": 0,
-        "cleansheets": 0,
-        "motm": 0,
-        "mentions": 0,
-        "matches": 1
-      },
-      "historicoTemporadas": [],
-      "clube": "França"
     },
     "3923267778": {
       "robloxId": "3923267778",
@@ -4091,60 +3875,6 @@
       "historicoTemporadas": [],
       "clube": "Espanha"
     },
-    "5212896725": {
-      "robloxId": "5212896725",
-      "username": "batatamuybueno",
-      "displayName": "batatamuybueno",
-      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-85411671ADEF2BEC607D33D0ECCBD94B-Png/150/150/AvatarHeadshot/Png/noFilter",
-      "posicao": "cb",
-      "funcao": "Reserva",
-      "estatisticas": {
-        "goals": 0,
-        "assists": 0,
-        "cleansheets": 0,
-        "motm": 0,
-        "mentions": 0,
-        "matches": 0
-      },
-      "historicoTemporadas": [],
-      "clube": "França"
-    },
-    "10369252689": {
-      "robloxId": "10369252689",
-      "username": "zeryzxxxx",
-      "displayName": "kapeta",
-      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-08A752C84743784C67AC56D929F6B86B-Png/150/150/AvatarHeadshot/Png/noFilter",
-      "posicao": "cb,mc,st",
-      "funcao": "Titular",
-      "estatisticas": {
-        "goals": 0,
-        "assists": 0,
-        "cleansheets": 0,
-        "motm": 0,
-        "mentions": 0,
-        "matches": 0
-      },
-      "historicoTemporadas": [],
-      "clube": "França"
-    },
-    "8171575927": {
-      "robloxId": "8171575927",
-      "username": "stormzadazxc",
-      "displayName": "twister",
-      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-80D4DC3D29A41435AD1D2913FA2FD6BD-Png/150/150/AvatarHeadshot/Png/noFilter",
-      "posicao": "cb,mc,st",
-      "funcao": "Titular",
-      "estatisticas": {
-        "goals": 0,
-        "assists": 0,
-        "cleansheets": 0,
-        "motm": 0,
-        "mentions": 0,
-        "matches": 1
-      },
-      "historicoTemporadas": [],
-      "clube": "França"
-    },
     "12105323667": {
       "robloxId": "12105323667",
       "username": "GuifireVl",
@@ -4648,6 +4378,24 @@
       },
       "historicoTemporadas": [],
       "clube": "Croácia"
+    },
+    "11229514443": {
+      "robloxId": "11229514443",
+      "username": "XenoXiX_19",
+      "displayName": "ImmortalS4ndy",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-4DAB974A85256789D9B9115C6976181F-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "mc",
+      "funcao": "Titular",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "historicoTemporadas": [],
+      "clube": "Dinamarca"
     }
   },
   "partidas": [
@@ -5083,5 +4831,5 @@
       "clubes": 4
     }
   ],
-  "resultadosAtualizadosEm": "2026-12-22T10:35:55.315Z"
+  "resultadosAtualizadosEm": "2026-12-22T17:55:05.413Z"
 }
