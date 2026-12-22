@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-19T22:12:17.202Z",
-  "atualizadoEm": "2026-12-22T00:59:42.418Z",
+  "atualizadoEm": "2026-12-22T01:12:53.734Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -2142,6 +2142,24 @@
           "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-CC5044BF9F6C91A7E032BCCCD2B3056B-Png/150/150/AvatarHeadshot/Png/noFilter",
           "posicao": "st",
           "funcao": "Titular",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "historicoTemporadas": [],
+          "clube": "Noruega"
+        },
+        {
+          "robloxId": "10849528028",
+          "username": "Silv3rrz2_Ofcx",
+          "displayName": "Silv3rzz",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-05CB2ECA217AB5CB94BC240BBD04D655-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "st",
+          "funcao": "Reserva",
           "estatisticas": {
             "goals": 0,
             "assists": 0,
@@ -4469,6 +4487,24 @@
       "historicoTemporadas": [],
       "clube": "Noruega"
     },
+    "10849528028": {
+      "robloxId": "10849528028",
+      "username": "Silv3rrz2_Ofcx",
+      "displayName": "Silv3rzz",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-05CB2ECA217AB5CB94BC240BBD04D655-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "st",
+      "funcao": "Reserva",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "historicoTemporadas": [],
+      "clube": "Noruega"
+    },
     "9851637569": {
       "robloxId": "9851637569",
       "username": "Zezinhocontarev",
@@ -5047,5 +5083,5 @@
       "clubes": 4
     }
   ],
-  "resultadosAtualizadosEm": "2026-12-22T00:59:42.648Z"
+  "resultadosAtualizadosEm": "2026-12-22T01:12:53.945Z"
 }
