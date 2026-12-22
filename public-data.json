@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-22T19:53:08.423Z",
-  "atualizadoEm": "2026-12-22T21:53:13.943Z",
+  "atualizadoEm": "2026-12-22T22:15:18.504Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -2371,6 +2371,24 @@
           },
           "historicoTemporadas": [],
           "clube": "França"
+        },
+        {
+          "robloxId": "11335586832",
+          "username": "KillerJr508",
+          "displayName": "KillerJr508",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-4E5E72431FC0C7402D65B5C27AA09AF1-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "ST",
+          "funcao": "Titular",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "historicoTemporadas": [],
+          "clube": "França"
         }
       ]
     }
@@ -4481,6 +4499,24 @@
       },
       "historicoTemporadas": [],
       "clube": "França"
+    },
+    "11335586832": {
+      "robloxId": "11335586832",
+      "username": "KillerJr508",
+      "displayName": "KillerJr508",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-4E5E72431FC0C7402D65B5C27AA09AF1-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "ST",
+      "funcao": "Titular",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "historicoTemporadas": [],
+      "clube": "França"
     }
   },
   "partidas": [
@@ -4916,5 +4952,5 @@
       "clubes": 4
     }
   ],
-  "resultadosAtualizadosEm": "2026-12-22T21:53:14.151Z"
+  "resultadosAtualizadosEm": "2026-12-22T22:15:18.800Z"
 }
