@@ -58,7 +58,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-22T19:53:08.423Z",
-  "atualizadoEm": "2026-12-22T19:53:13.035Z",
+  "atualizadoEm": "2026-12-22T21:53:13.943Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -2342,6 +2342,37 @@
           "clube": "Dinamarca"
         }
       ]
+    },
+    "frana": {
+      "nome": "França",
+      "local": "",
+      "estadio": "",
+      "jogos": [],
+      "manager": {
+        "username": "XxDarkNinja6767Xk",
+        "displayName": "Plaatini",
+        "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-97AF4B62AAC537D60AEE5E222BE5C5B1-Png/150/150/AvatarHeadshot/Png/noFilter"
+      },
+      "jogadores": [
+        {
+          "robloxId": "4317880367",
+          "username": "gaminhasamuel",
+          "displayName": "Angelzxskills",
+          "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-FED10C803C5AB14BB62A0138FB1ED60E-Png/150/150/AvatarHeadshot/Png/noFilter",
+          "posicao": "cb/st",
+          "funcao": "Titular",
+          "estatisticas": {
+            "goals": 0,
+            "assists": 0,
+            "cleansheets": 0,
+            "motm": 0,
+            "mentions": 0,
+            "matches": 0
+          },
+          "historicoTemporadas": [],
+          "clube": "França"
+        }
+      ]
     }
   },
   "jogadores": {
@@ -4432,6 +4463,24 @@
       },
       "historicoTemporadas": [],
       "clube": "Dinamarca"
+    },
+    "4317880367": {
+      "robloxId": "4317880367",
+      "username": "gaminhasamuel",
+      "displayName": "Angelzxskills",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-FED10C803C5AB14BB62A0138FB1ED60E-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "posicao": "cb/st",
+      "funcao": "Titular",
+      "estatisticas": {
+        "goals": 0,
+        "assists": 0,
+        "cleansheets": 0,
+        "motm": 0,
+        "mentions": 0,
+        "matches": 0
+      },
+      "historicoTemporadas": [],
+      "clube": "França"
     }
   },
   "partidas": [
@@ -4867,5 +4916,5 @@
       "clubes": 4
     }
   ],
-  "resultadosAtualizadosEm": "2026-12-22T19:53:13.242Z"
+  "resultadosAtualizadosEm": "2026-12-22T21:53:14.151Z"
 }
