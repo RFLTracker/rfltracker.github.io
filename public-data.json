@@ -51,7 +51,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-23T11:34:38.643Z",
-  "atualizadoEm": "2026-12-23T13:50:51.597Z",
+  "atualizadoEm": "2026-12-23T13:56:51.451Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -4550,6 +4550,77 @@
   },
   "partidas": [
     {
+      "event_id": "discord-1585295086718033921",
+      "match_id": "1585295086718033921",
+      "date": "2026-12-23T13:56:47.496Z",
+      "home_team": "Sérvia",
+      "away_team": "Espanha",
+      "home_score": 2,
+      "away_score": 3,
+      "competition": "Eurocopa",
+      "phase": "GW1",
+      "stadium": "HOHELUFT",
+      "officials": "AstralZIKA",
+      "leg": "",
+      "scoreboard_id": "",
+      "events": [
+        {
+          "player": "Rnyzin9",
+          "club": "Sérvia",
+          "event_type": "goal",
+          "value": 1
+        },
+        {
+          "player": "Ty_KingOcaltsign777",
+          "club": "Sérvia",
+          "event_type": "goal",
+          "value": 1
+        },
+        {
+          "player": "Tonimps7",
+          "club": "Espanha",
+          "event_type": "goal",
+          "value": 1
+        },
+        {
+          "player": "Tonimps7",
+          "club": "Espanha",
+          "event_type": "goal",
+          "value": 1
+        },
+        {
+          "player": "W_Sidekk",
+          "club": "Espanha",
+          "event_type": "goal",
+          "value": 1
+        },
+        {
+          "player": "bobadila",
+          "club": "Sérvia",
+          "event_type": "assist",
+          "value": 1
+        },
+        {
+          "player": "Arrogante_804",
+          "club": "Sérvia",
+          "event_type": "assist",
+          "value": 1
+        },
+        {
+          "player": "oxlaydedaresenha",
+          "club": "Espanha",
+          "event_type": "assist",
+          "value": 1
+        },
+        {
+          "player": "Tonimps7",
+          "club": "Espanha",
+          "event_type": "assist",
+          "value": 1
+        }
+      ]
+    },
+    {
       "event_id": "discord-1585293059086749848",
       "match_id": "1585293059086749848",
       "date": "2026-12-23T13:48:46.625Z",
@@ -4890,6 +4961,77 @@
               "value": 1
             }
           ]
+        },
+        {
+          "event_id": "discord-1585295086718033921",
+          "match_id": "1585295086718033921",
+          "date": "2026-12-23T13:56:47.496Z",
+          "home_team": "Sérvia",
+          "away_team": "Espanha",
+          "home_score": 2,
+          "away_score": 3,
+          "competition": "Eurocopa",
+          "phase": "GW1",
+          "stadium": "HOHELUFT",
+          "officials": "AstralZIKA",
+          "leg": "",
+          "scoreboard_id": "",
+          "events": [
+            {
+              "player": "Rnyzin9",
+              "club": "Sérvia",
+              "event_type": "goal",
+              "value": 1
+            },
+            {
+              "player": "Ty_KingOcaltsign777",
+              "club": "Sérvia",
+              "event_type": "goal",
+              "value": 1
+            },
+            {
+              "player": "Tonimps7",
+              "club": "Espanha",
+              "event_type": "goal",
+              "value": 1
+            },
+            {
+              "player": "Tonimps7",
+              "club": "Espanha",
+              "event_type": "goal",
+              "value": 1
+            },
+            {
+              "player": "W_Sidekk",
+              "club": "Espanha",
+              "event_type": "goal",
+              "value": 1
+            },
+            {
+              "player": "bobadila",
+              "club": "Sérvia",
+              "event_type": "assist",
+              "value": 1
+            },
+            {
+              "player": "Arrogante_804",
+              "club": "Sérvia",
+              "event_type": "assist",
+              "value": 1
+            },
+            {
+              "player": "oxlaydedaresenha",
+              "club": "Espanha",
+              "event_type": "assist",
+              "value": 1
+            },
+            {
+              "player": "Tonimps7",
+              "club": "Espanha",
+              "event_type": "assist",
+              "value": 1
+            }
+          ]
         }
       ],
       "table": [
@@ -4933,6 +5075,34 @@
           "points": 3,
           "last5": [
             "W"
+          ]
+        },
+        {
+          "team": "Espanha",
+          "played": 1,
+          "wins": 1,
+          "draws": 0,
+          "losses": 0,
+          "goalsFor": 3,
+          "goalsAgainst": 2,
+          "goalDifference": 1,
+          "points": 3,
+          "last5": [
+            "W"
+          ]
+        },
+        {
+          "team": "Sérvia",
+          "played": 1,
+          "wins": 0,
+          "draws": 0,
+          "losses": 1,
+          "goalsFor": 2,
+          "goalsAgainst": 3,
+          "goalDifference": -1,
+          "points": 0,
+          "last5": [
+            "L"
           ]
         },
         {
@@ -5013,6 +5183,39 @@
       "displayName": "ZvzinLP",
       "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-BE9F738B44AC1F9FE2486A9CD95A0035-Png/150/150/AvatarHeadshot/Png/noFilter",
       "clube": "Noruega"
+    },
+    {
+      "player": "Tonimps7",
+      "goals": 2,
+      "assists": 1,
+      "events": [
+        {
+          "competition": "Eurocopa",
+          "match_id": "1585295086718033921",
+          "date": "2026-12-23T13:56:47.496Z",
+          "club": "Espanha",
+          "type": "goal"
+        },
+        {
+          "competition": "Eurocopa",
+          "match_id": "1585295086718033921",
+          "date": "2026-12-23T13:56:47.496Z",
+          "club": "Espanha",
+          "type": "goal"
+        },
+        {
+          "competition": "Eurocopa",
+          "match_id": "1585295086718033921",
+          "date": "2026-12-23T13:56:47.496Z",
+          "club": "Espanha",
+          "type": "assist"
+        }
+      ],
+      "robloxId": null,
+      "username": "Tonimps7",
+      "displayName": "Tonimps7",
+      "foto": null,
+      "clube": null
     },
     {
       "player": "7kbelo11",
@@ -5117,6 +5320,63 @@
       "clube": null
     },
     {
+      "player": "Rnyzin9",
+      "goals": 1,
+      "assists": 0,
+      "events": [
+        {
+          "competition": "Eurocopa",
+          "match_id": "1585295086718033921",
+          "date": "2026-12-23T13:56:47.496Z",
+          "club": "Sérvia",
+          "type": "goal"
+        }
+      ],
+      "robloxId": "11633269768",
+      "username": "Rnyzin9",
+      "displayName": "Rnyzin9",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-49829977FBF99282362583D9F3C270F7-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "clube": "Sérvia"
+    },
+    {
+      "player": "Ty_KingOcaltsign777",
+      "goals": 1,
+      "assists": 0,
+      "events": [
+        {
+          "competition": "Eurocopa",
+          "match_id": "1585295086718033921",
+          "date": "2026-12-23T13:56:47.496Z",
+          "club": "Sérvia",
+          "type": "goal"
+        }
+      ],
+      "robloxId": null,
+      "username": "Ty_KingOcaltsign777",
+      "displayName": "Ty_KingOcaltsign777",
+      "foto": null,
+      "clube": null
+    },
+    {
+      "player": "W_Sidekk",
+      "goals": 1,
+      "assists": 0,
+      "events": [
+        {
+          "competition": "Eurocopa",
+          "match_id": "1585295086718033921",
+          "date": "2026-12-23T13:56:47.496Z",
+          "club": "Espanha",
+          "type": "goal"
+        }
+      ],
+      "robloxId": null,
+      "username": "W_Sidekk",
+      "displayName": "W_Sidekk",
+      "foto": null,
+      "clube": null
+    },
+    {
       "player": "Abneu7",
       "goals": 0,
       "assists": 2,
@@ -5198,6 +5458,63 @@
       "displayName": "blzinn",
       "foto": null,
       "clube": null
+    },
+    {
+      "player": "bobadila",
+      "goals": 0,
+      "assists": 1,
+      "events": [
+        {
+          "competition": "Eurocopa",
+          "match_id": "1585295086718033921",
+          "date": "2026-12-23T13:56:47.496Z",
+          "club": "Sérvia",
+          "type": "assist"
+        }
+      ],
+      "robloxId": null,
+      "username": "bobadila",
+      "displayName": "bobadila",
+      "foto": null,
+      "clube": null
+    },
+    {
+      "player": "Arrogante_804",
+      "goals": 0,
+      "assists": 1,
+      "events": [
+        {
+          "competition": "Eurocopa",
+          "match_id": "1585295086718033921",
+          "date": "2026-12-23T13:56:47.496Z",
+          "club": "Sérvia",
+          "type": "assist"
+        }
+      ],
+      "robloxId": null,
+      "username": "Arrogante_804",
+      "displayName": "Arrogante_804",
+      "foto": null,
+      "clube": null
+    },
+    {
+      "player": "oxlaydedaresenha",
+      "goals": 0,
+      "assists": 1,
+      "events": [
+        {
+          "competition": "Eurocopa",
+          "match_id": "1585295086718033921",
+          "date": "2026-12-23T13:56:47.496Z",
+          "club": "Espanha",
+          "type": "assist"
+        }
+      ],
+      "robloxId": null,
+      "username": "oxlaydedaresenha",
+      "displayName": "oxlaydedaresenha",
+      "foto": null,
+      "clube": null
     }
   ],
   "competicoes": [
@@ -5208,9 +5525,9 @@
     },
     {
       "nome": "Eurocopa",
-      "partidas": 3,
-      "clubes": 6
+      "partidas": 4,
+      "clubes": 8
     }
   ],
-  "resultadosAtualizadosEm": "2026-12-23T13:50:51.745Z"
+  "resultadosAtualizadosEm": "2026-12-23T13:56:51.664Z"
 }
