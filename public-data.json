@@ -51,7 +51,7 @@
     }
   ],
   "fixturesAtualizadoEm": "2026-12-23T11:34:38.643Z",
-  "atualizadoEm": "2026-12-23T11:34:42.555Z",
+  "atualizadoEm": "2026-12-23T13:48:50.728Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -4550,6 +4550,65 @@
   },
   "partidas": [
     {
+      "event_id": "discord-1585293059086749848",
+      "match_id": "1585293059086749848",
+      "date": "2026-12-23T13:48:46.625Z",
+      "home_team": "Alemanha",
+      "away_team": "Noruega",
+      "home_score": 0,
+      "away_score": 4,
+      "competition": "EUROCOPA",
+      "phase": "GW1",
+      "stadium": "HOHELUFT",
+      "officials": "AstralZIKA",
+      "leg": "",
+      "scoreboard_id": "",
+      "events": [
+        {
+          "player": "ZvzinOfc",
+          "club": "Noruega",
+          "event_type": "goal",
+          "value": 1
+        },
+        {
+          "player": "ZvzinOfc",
+          "club": "Noruega",
+          "event_type": "goal",
+          "value": 1
+        },
+        {
+          "player": "ZvzinOfc",
+          "club": "Noruega",
+          "event_type": "goal",
+          "value": 1
+        },
+        {
+          "player": "7kbelo11",
+          "club": "Noruega",
+          "event_type": "goal",
+          "value": 1
+        },
+        {
+          "player": "Abneu7",
+          "club": "Noruega",
+          "event_type": "assist",
+          "value": 1
+        },
+        {
+          "player": "Abneu7",
+          "club": "Noruega",
+          "event_type": "assist",
+          "value": 1
+        },
+        {
+          "player": "7kbelo11",
+          "club": "Noruega",
+          "event_type": "assist",
+          "value": 1
+        }
+      ]
+    },
+    {
       "event_id": "discord-1583971622048505907",
       "match_id": "1583971622048505907",
       "date": "2026-12-19T22:17:45.762Z",
@@ -4772,9 +4831,82 @@
               "value": 1
             }
           ]
+        },
+        {
+          "event_id": "discord-1585293059086749848",
+          "match_id": "1585293059086749848",
+          "date": "2026-12-23T13:48:46.625Z",
+          "home_team": "Alemanha",
+          "away_team": "Noruega",
+          "home_score": 0,
+          "away_score": 4,
+          "competition": "EUROCOPA",
+          "phase": "GW1",
+          "stadium": "HOHELUFT",
+          "officials": "AstralZIKA",
+          "leg": "",
+          "scoreboard_id": "",
+          "events": [
+            {
+              "player": "ZvzinOfc",
+              "club": "Noruega",
+              "event_type": "goal",
+              "value": 1
+            },
+            {
+              "player": "ZvzinOfc",
+              "club": "Noruega",
+              "event_type": "goal",
+              "value": 1
+            },
+            {
+              "player": "ZvzinOfc",
+              "club": "Noruega",
+              "event_type": "goal",
+              "value": 1
+            },
+            {
+              "player": "7kbelo11",
+              "club": "Noruega",
+              "event_type": "goal",
+              "value": 1
+            },
+            {
+              "player": "Abneu7",
+              "club": "Noruega",
+              "event_type": "assist",
+              "value": 1
+            },
+            {
+              "player": "Abneu7",
+              "club": "Noruega",
+              "event_type": "assist",
+              "value": 1
+            },
+            {
+              "player": "7kbelo11",
+              "club": "Noruega",
+              "event_type": "assist",
+              "value": 1
+            }
+          ]
         }
       ],
       "table": [
+        {
+          "team": "Noruega",
+          "played": 1,
+          "wins": 1,
+          "draws": 0,
+          "losses": 0,
+          "goalsFor": 4,
+          "goalsAgainst": 0,
+          "goalDifference": 4,
+          "points": 3,
+          "last5": [
+            "W"
+          ]
+        },
         {
           "team": "Suécia",
           "played": 1,
@@ -4830,11 +4962,84 @@
           "last5": [
             "L"
           ]
+        },
+        {
+          "team": "Alemanha",
+          "played": 1,
+          "wins": 0,
+          "draws": 0,
+          "losses": 1,
+          "goalsFor": 0,
+          "goalsAgainst": 4,
+          "goalDifference": -4,
+          "points": 0,
+          "last5": [
+            "L"
+          ]
         }
       ]
     }
   },
   "rankingResultados": [
+    {
+      "player": "ZvzinOfc",
+      "goals": 3,
+      "assists": 0,
+      "events": [
+        {
+          "competition": "EUROCOPA",
+          "match_id": "1585293059086749848",
+          "date": "2026-12-23T13:48:46.625Z",
+          "club": "Noruega",
+          "type": "goal"
+        },
+        {
+          "competition": "EUROCOPA",
+          "match_id": "1585293059086749848",
+          "date": "2026-12-23T13:48:46.625Z",
+          "club": "Noruega",
+          "type": "goal"
+        },
+        {
+          "competition": "EUROCOPA",
+          "match_id": "1585293059086749848",
+          "date": "2026-12-23T13:48:46.625Z",
+          "club": "Noruega",
+          "type": "goal"
+        }
+      ],
+      "robloxId": "485817055",
+      "username": "ZvzinOfc",
+      "displayName": "ZvzinLP",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-BE9F738B44AC1F9FE2486A9CD95A0035-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "clube": "Noruega"
+    },
+    {
+      "player": "7kbelo11",
+      "goals": 1,
+      "assists": 1,
+      "events": [
+        {
+          "competition": "EUROCOPA",
+          "match_id": "1585293059086749848",
+          "date": "2026-12-23T13:48:46.625Z",
+          "club": "Noruega",
+          "type": "goal"
+        },
+        {
+          "competition": "EUROCOPA",
+          "match_id": "1585293059086749848",
+          "date": "2026-12-23T13:48:46.625Z",
+          "club": "Noruega",
+          "type": "assist"
+        }
+      ],
+      "robloxId": null,
+      "username": "7kbelo11",
+      "displayName": "7kbelo11",
+      "foto": null,
+      "clube": null
+    },
     {
       "player": "a9_0b",
       "goals": 1,
@@ -4912,6 +5117,32 @@
       "clube": null
     },
     {
+      "player": "Abneu7",
+      "goals": 0,
+      "assists": 2,
+      "events": [
+        {
+          "competition": "EUROCOPA",
+          "match_id": "1585293059086749848",
+          "date": "2026-12-23T13:48:46.625Z",
+          "club": "Noruega",
+          "type": "assist"
+        },
+        {
+          "competition": "EUROCOPA",
+          "match_id": "1585293059086749848",
+          "date": "2026-12-23T13:48:46.625Z",
+          "club": "Noruega",
+          "type": "assist"
+        }
+      ],
+      "robloxId": "7603333348",
+      "username": "abneu7",
+      "displayName": "tomeladao",
+      "foto": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-96DE405845CB94BE3889EE461FDA6687-Png/150/150/AvatarHeadshot/Png/noFilter",
+      "clube": "Noruega"
+    },
+    {
       "player": "Daviflyer jpsxcs65 jazordss midmagiiic",
       "goals": 0,
       "assists": 1,
@@ -4977,9 +5208,9 @@
     },
     {
       "nome": "Eurocopa",
-      "partidas": 2,
-      "clubes": 4
+      "partidas": 3,
+      "clubes": 6
     }
   ],
-  "resultadosAtualizadosEm": "2026-12-23T11:34:42.765Z"
+  "resultadosAtualizadosEm": "2026-12-23T13:48:50.963Z"
 }
