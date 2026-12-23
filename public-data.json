@@ -2,63 +2,56 @@
   "fixtures": [
     {
       "grupo": "A",
-      "casa": "França",
+      "casa": "Portugal",
       "fora": "Suécia",
-      "data": "18/12",
-      "horario": "16:00"
+      "data": "28/12",
+      "horario": "15:40"
     },
     {
       "grupo": "A",
       "casa": "Hungria",
-      "fora": "Portugal",
-      "data": "18/12",
-      "horario": "19:40"
+      "fora": "França",
+      "data": "28/12",
+      "horario": "19:00"
     },
     {
       "grupo": "B",
-      "casa": "Croácia",
+      "casa": "Espanha",
       "fora": "Suiça",
-      "data": "19/12",
-      "horario": "17:00"
+      "data": "29/12",
+      "horario": "16:00"
     },
     {
       "grupo": "B",
       "casa": "Sérvia",
-      "fora": "Espanha",
-      "data": "19/12",
-      "horario": "20:20"
+      "fora": "Croácia",
+      "data": "29/12",
+      "horario": "20:40"
     },
     {
       "grupo": "C",
-      "casa": "Alemanha",
+      "casa": "Inglaterra",
       "fora": "Noruega",
-      "data": "20/12",
-      "horario": "15:00"
+      "data": "30/12",
+      "horario": "17:00"
     },
     {
       "grupo": "C",
       "casa": "Romênia",
-      "fora": "Inglaterra",
-      "data": "20/12",
-      "horario": "19:30"
-    },
-    {
-      "grupo": "D",
-      "casa": "Dinamarca",
-      "fora": "Itália",
-      "data": "22/12",
-      "horario": "17:00"
+      "fora": "Alemanha",
+      "data": "30/12",
+      "horario": "20:40"
     },
     {
       "grupo": "D",
       "casa": "Holanda",
-      "fora": "Turquia",
-      "data": "22/12",
-      "horario": "19:40"
+      "fora": "Itália",
+      "data": "03/01",
+      "horario": "19:20"
     }
   ],
-  "fixturesAtualizadoEm": "2026-12-22T19:53:08.423Z",
-  "atualizadoEm": "2026-12-23T01:29:39.213Z",
+  "fixturesAtualizadoEm": "2026-12-23T11:34:38.643Z",
+  "atualizadoEm": "2026-12-23T11:34:42.555Z",
   "clubes": {
     "itlia": {
       "nome": "Itália",
@@ -4988,5 +4981,5 @@
       "clubes": 4
     }
   ],
-  "resultadosAtualizadosEm": "2026-12-23T01:29:39.430Z"
+  "resultadosAtualizadosEm": "2026-12-23T11:34:42.765Z"
 }
